@@ -1,6 +1,4 @@
-# vector-game-vault — PRIVATE COMPLETE ARCHIVE
-
-**🔒 PRIVATE — never publish, never make public.**
+# Vector — complete archive & offline edition
 
 This is the complete Vector (Nekki) preservation archive: the full playable game, all of its
 JavaScript as readable source, and everything needed to rebuild the install from scratch without
@@ -67,6 +65,31 @@ Verified: with all 67 decompiled modules swapped in, the game reaches **LEVEL 1-
 JavaScript errors**. `git checkout game/` puts the originals back.
 
 ---
+
+---
+
+## Visibility
+
+Currently **PUBLIC at Kheshav's direction** so Mohammad can fork it; it goes private again
+afterwards. Nothing here was published by the agent — the flip is Kheshav's call, both ways.
+
+## This is the only repo
+
+Earlier there were three (`vector-game-reference`, `vector-revival`, `vector-game-vault`). They are
+merged into **this one**. Nothing is missing:
+
+| Was | Now here as | Unique content absorbed |
+|---|---|---|
+| `vector-game-reference` | `game/` (superset) + `mirror-web.mjs` | the capture tool |
+| `vector-revival` | `play.py`, manifests, `docs/` + `LICENSE` | the licence file |
+| `vector-game-vault` | everything else | — |
+
+`game/` here holds **1,596 files vs the old reference's 802** — a strict superset, verified file by
+file (0 files existed only in the reference).
+
+**On the word "revival":** nothing was revived. The game is alive and being sold; this is a
+**preservation archive plus an offline player**, not a resurrection. That is why the repo is called
+a vault.
 
 ## What is in here
 
