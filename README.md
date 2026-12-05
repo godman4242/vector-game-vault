@@ -23,6 +23,12 @@ touching the internet. It exists so this game can still be played and studied if
 
 ---
 
+
+
+
+
+
+
 ## ▶ PLAY THE GAME — start here
 
 **Terminal, one command. You need Git and Python 3 (already on macOS and Linux).**
@@ -46,6 +52,19 @@ collaborator.
 
 Loading bar → **"PRESS ANY KEY"** → press any key → `Press a key: Jump — W or ↑` → **Space** twice →
 **LEVEL 1-1** with TIME / BONUSES / TRICKS / COINS.
+
+### Play the decompiled engine
+
+The `decompiled/` and `decompiled-named/` trees are readable copies of the engine, not used by the
+launcher by default. To run the game on the **readable, renamed** engine instead:
+
+```bash
+cp decompiled-named/*.js game/
+python3 play.py
+```
+
+Verified: with all 67 decompiled modules swapped in, the game reaches **LEVEL 1-1 with zero
+JavaScript errors**. `git checkout game/` puts the originals back.
 
 ---
 
@@ -169,3 +188,7 @@ recover original names: that information was destroyed by the minifier and never
 
 **What does not:** local variable and function names. Reading this code is possible but slow;
 it is a reverse-engineering job, not a code review.
+
+---
+
+

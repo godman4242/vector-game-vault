@@ -67,7 +67,7 @@ def install(paths):
         print("  %d game files ready." % len(paths))
         return True
 
-    print("  First run: downloading %d files (~30 MB) from %s" % (len(todo), ORIGIN))
+    print("  First run: downloading %d files (~66 MB) from %s" % (len(todo), ORIGIN))
     print("  One time only. Later runs are instant and need no network.\n")
 
     total = len(todo)
