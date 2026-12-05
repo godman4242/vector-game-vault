@@ -53,14 +53,16 @@ Loading bar → **"PRESS ANY KEY"** → press any key → `Press a key: Jump —
 
 | Path | What it is |
 |---|---|
-| `game/` | **1,388 files, 44 MB** — the complete game, byte-identical to the live build |
+| `game/` | **1,596 files, 66 MB** — the complete game: all 209 playable levels, 673 images (622 WebP + 51 SVG), 547 audio tracks, 66 JS modules |
 | `source-readable/` | All 66 JavaScript modules, formatted as readable source (**not** decompiled — see below) |
-| `manifest.txt` | The 1,388 file paths, generated from the game's own indexes |
-| `manifest-sha256.txt` | SHA-256 of every file — the integrity proof |
+| `manifest.txt` | The 1,596 file paths, generated from the game's own indexes |
+| `manifest-sha256.txt` | SHA-256 of all 1,596 files — the integrity proof |
 | `build-manifest.py` | How the manifest was derived (run it to regenerate) |
 | `play.py` | Zero-dependency launcher: static server + MIME types + COOP/COEP |
 | `docs/ARCHITECTURE.md` | How the game is built, measured from the real files |
 | `docs/CAPTURE-NOTES.md` | The capture method, the traps, and the numbers |
+| **`docs/SPEC-for-clean-room.md`** | **The behavioural spec — the ONLY thing that may cross to the rewrite** |
+| **`docs/MECHANICS-DATA.md`** | **Every measured number a rewriter needs, no code** |
 
 ### On "decompiled code"
 
@@ -105,6 +107,16 @@ So the practical order is:
 **Do not** hand this vault to the person doing the clean-room rewrite and call it clean. It will not
 be, and it will be obvious.
 
+### ✅ What you CAN hand over
+
+`docs/SPEC-for-clean-room.md` and `docs/MECHANICS-DATA.md`. Both were written *from* this archive and
+contain **no code, no identifiers, no file names and no data structures** — only described behaviour
+and measured numbers (209 levels, 130 move entries, six geometry measurements, the level-content
+budgets).
+
+Hand those two files to the clean-room author. Keep this repo closed to them. That is what makes the
+rewrite clean, and it is the only thing that does.
+
 ---
 
 ## Verify the archive is intact
@@ -123,6 +135,7 @@ failing line means the record was altered.
 | | |
 |---|---|
 | Source | `https://vector.game/` — the official live build, read-only |
+| Completeness | every asset named by the game's own indexes: 209/209 levels, 63/63 tricks, all items, all audio |
 | Captured | 2026-12-05 |
 | Method | static mirror + runtime completeness pass (see `docs/CAPTURE-NOTES.md`) |
 | Authentication | none. No account, no cookies, no tokens |
