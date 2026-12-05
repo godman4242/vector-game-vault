@@ -1,7 +1,7 @@
-# MECHANICS DATA — measured numbers for the clean-room rewrite
+# Mechanics data — measured numbers
 
-Companion to `SPEC-for-clean-room.md`. This file holds **numbers only** — no code, no identifiers,
-no structures. Extract from the archive, presented as behaviour.
+Companion to `GAME-DESIGN-SPEC.md`. This file holds **numbers only** — no code, no identifiers,
+no data structures. Measured from the shipped game, presented as behaviour.
 
 Every figure below was produced by reading the archive's own data files and indexes. The command
 that produces each one is named, so any number here can be re-derived and checked.

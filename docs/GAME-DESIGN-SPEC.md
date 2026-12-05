@@ -1,14 +1,12 @@
-# BEHAVIOURAL SPEC — Vector (Nekki)
+# Behavioural spec — Vector
 
-**This file is the ONLY thing that may cross from the archive to the clean-room rewrite.**
-It describes what the game *does*, in plain language and measured numbers. No code, no identifiers,
-no file names, no data structures from the original implementation.
+A plain-language description of how the game *behaves*: mechanics, numbers, timing, feel. Written
+without code — no identifiers, no file names, no data layouts — so it reads as a design document
+rather than a walkthrough of anyone's implementation.
 
-> **If you are the clean-room author: do not open `game/` or `source-readable/`.**
-> Reading the original source first makes your work a derivative, not a clean-room rewrite.
-> Everything you need is here or in `MECHANICS-DATA.md`.
+Useful if you want to understand the design, or to build something that plays the same way.
 
-Every number here is **measured from the archive**, and the method is named where it matters.
+Every number here is **measured from the shipped game**, and the method is named where it matters.
 Where something is an inference rather than a measurement, it says so explicitly.
 
 ---
@@ -65,7 +63,7 @@ Two things are worth noticing in that list:
    a hard landing and a soft landing are different contexts with different move pools. That is where
    the weight comes from.
 2. **There is a whole second family for a bike.** Mounted movement is a parallel context tree, not a
-   flag on the runner. If the rewrite skips vehicles, this costs nothing; if it adds them, copy the
+   flag on the runner. If you skip vehicles, this costs nothing; if you add them, follow the same
    pattern rather than special-casing.
 
 ### Moves are chosen by MEASURING GEOMETRY, not by obstacle type
@@ -104,7 +102,7 @@ special-casing.*
 on), vertical slope of the surface (77 — vertical slope), a safe-landing vertical allowance (53 — a safe vertical landing allowance), `cc` (47 —
 condition combination), `trig` (30 — trigger name), horizontal slope of the surface (12).
 
-**Why this matters for a rewrite:** if you model obstacles as typed objects with a switch statement,
+**Why this matters:** if you model obstacles as typed objects with a switch statement,
 you will need a new type for every variation and the game will feel brittle. If you model them as
 geometry you *measure*, 15 moves cover everything the original's 130 entries cover. Copy the
 measurement model, not the move list.
@@ -123,7 +121,7 @@ frames, not milliseconds, so treat that conversion as an inference, not a readin
 
 Long moves lock input until they finish. This is what gives decisions weight — you cannot mash out
 of a bad call. Blending states smoothly instead of switching discretely is the most common
-reimplementation bug: **the animation blends, the state does not.**
+mistake in a reimplementation: **the animation blends, the state does not.**
 
 ---
 
@@ -161,7 +159,7 @@ obstacle-answering families:
 
 Direction keys select the variant within a family.
 
-**A rewriter does not need 130 move entries.** 12–20 well-tuned moves covering the five families
+**You do not need 130 move entries.** 12–20 well-tuned moves covering the five families
 reproduces the feel. The rest is content volume. Spend the effort on windows and landing weight, not
 on move count.
 
@@ -211,7 +209,7 @@ retry loop is what makes a 90-second level replayable twenty times.
 
 ## 8. Presentation — what makes it feel good rather than merely work
 
-The parts a functionally-correct rewrite usually gets wrong:
+The parts a functionally correct version usually gets wrong:
 
 1. **Camera lag and lead.** The camera trails slightly and leads slightly. No lag feels rigid; no
    lead means the player cannot see what is coming.
@@ -235,8 +233,8 @@ district (15–20 levels) with trick-gating · the five presentation details in 
 events — reskins, not new geometry) · clip recorder and social sharing · accounts, leaderboards,
 cloud saves · harder mode (a parameter change on the same courses) · vehicles.
 
-**Where to spend effort:** timing windows and landing weight. A rewrite with every move but flat
-landings will be worse than one with 15 moves that feels right.
+**Where to spend effort:** timing windows and landing weight. Every move with flat landings will
+feel worse than 15 moves that land with weight.
 
 ---
 
@@ -246,25 +244,25 @@ No code, variable names, function names, or file names. No serialisation formats
 architecture internals, or asset dimensions. No implementation detail of how obstacles or levels are
 stored.
 
-`MECHANICS-DATA.md` carries the measured numbers so the rewrite can be tuned against reality.
+`MECHANICS-DATA.md` carries the measured numbers so a new build can be tuned against reality.
 Numbers are facts about behaviour; they are not expressions of the original's code.
 
 ---
 
-## 11. State of the code you are NOT being given (and why it matters)
+## 11. Note on reading the JavaScript
 
-If someone hands you the archive anyway, know what you are getting:
+If you also want to read the code, know what you are getting:
 
-- **It is the shipped build, minified.** 95.5% of declared identifiers are one or two characters.
-  No source maps exist — the original names were destroyed by the build and were never published.
-- **The readable copy is a reformat, not a deobfuscation.** Identical code, line breaks inserted.
-- **Everything behavioural is still legible**: 17,295 string literals, 3,671 property names, all 209
-  level files, all 271 tuning tables, all assets.
+- **It is the shipped build, minified.** 95.0% of declared identifiers are one or two characters.
+  No source maps exist — the original names were destroyed by the build and never published.
+- **The readable trees are reformats, not deobfuscations.** Same code, different formatting.
+- **Everything behavioural is still legible:** 17,295 string literals, 3,671 property names, all
+  209 level files, all 271 tuning tables, all assets.
 
-The reason this matters for you: **the archive is excellent as a data reference and poor as a code
-reference.** Use the numbers in `MECHANICS-DATA.md` — which came from the *data files*, not the code,
-and are fully trustworthy — rather than trying to reconstruct logic from mangled JavaScript.
+So the code is **excellent as a data reference and poor as a naming reference.** The numbers in
+`MECHANICS-DATA.md` came from the *data files*, not the code, which is why they are trustworthy:
+a minifier cannot mangle a JSON table.
 
-This is also why a clean-room rewrite is the right call rather than a de-minification effort: the
-information needed to recover the original isn't in the files, so any attempt to "restore" it would
-be invention wearing the costume of recovery.
+Reading the logic is possible but slow — a reverse-engineering job rather than a code review. The
+information needed to recover the original names is not in the files, so any attempt to "restore"
+them would be invention rather than recovery.
