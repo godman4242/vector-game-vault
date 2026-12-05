@@ -12,7 +12,7 @@ touching the internet. It exists so this game can still be played and studied if
 >
 > - **Do not edit the game.** `game/` is byte-identical to what Nekki serves, and
 >   `manifest-sha256.txt` proves it. If a file in `game/` differs from its hash, it is broken, not improved.
-> - **Do not "fix" or modernise the readable source.** `source-readable/` is the same code with
+> - **Do not "fix" or modernise the readable source.** `readable build/` is the same code with
 >   whitespace — nothing was renamed, rewritten or refactored, and nothing should be.
 > - **Do not clean up the junk.** The dead analytics endpoints, the unused modules, the odd duplicated
 >   data tables — they are evidence of how the thing was actually built. Keep them.
@@ -54,7 +54,7 @@ Loading bar → **"PRESS ANY KEY"** → press any key → `Press a key: Jump —
 | Path | What it is |
 |---|---|
 | `game/` | **1,596 files, 66 MB** — the complete game: all 209 playable levels, 673 images (622 WebP + 51 SVG), 547 audio tracks, 66 JS modules |
-| `source-readable/` | All 66 JavaScript modules, formatted as readable source (**not** decompiled — see below) |
+| `readable build/` | All 66 JavaScript modules, formatted as readable source (**not** decompiled — see below) |
 | `manifest.txt` | The 1,596 file paths, generated from the game's own indexes |
 | `manifest-sha256.txt` | SHA-256 of all 1,596 files — the integrity proof |
 | `build-manifest.py` | How the manifest was derived (run it to regenerate) |
@@ -69,7 +69,7 @@ Loading bar → **"PRESS ANY KEY"** → press any key → `Press a key: Jump —
 Worth stating plainly, because it matters for a clean-room rewrite:
 
 **Vector was not decompiled, because it did not need to be.** It ships plain ES modules — readable
-JavaScript, just formatted as very long lines. `source-readable/` is the **same code with line breaks
+JavaScript, just formatted as very long lines. `readable build/` is the **same code with line breaks
 added**. Nothing was reconstructed, renamed or inferred.
 
 That makes it *better* as a reference than a decompile (a decompiler guesses; this is the actual
@@ -94,12 +94,12 @@ the new work. They have to be kept apart or the new work inherits the old work's
 | Purpose | Preserve what exists | Build something new |
 
 **The rule that makes it clean:** the person writing the new code works from a **written description
-of behaviour**, not from `source-readable/`. Reading the original source and then writing "your own"
+of behaviour**, not from `readable build/`. Reading the original source and then writing "your own"
 version is not clean-room — it is copying with extra steps, and it will not survive scrutiny.
 
 So the practical order is:
 
-1. Someone studies `source-readable/` and writes a **spec** in plain language — mechanics, numbers,
+1. Someone studies `readable build/` and writes a **spec** in plain language — mechanics, numbers,
    level layouts, control feel. No code, no identifiers, no structure copied.
 2. That spec is handed to the person writing the clean-room version.
 3. They write it without ever opening this repo.
@@ -148,3 +148,24 @@ substitute for a licence. If Nekki asks for it to be removed, it comes down.
 
 Official free-to-play version: **https://vector.game/** — if you enjoy it, play it there and support
 the studio.
+
+---
+## ⚠️ What this code is NOT
+
+**This is the shipped build, not the author's source.** Measured: **95.5% of declared names are
+1–2 characters** (`a`, `b`, `e`, `t`) — the build is **minified**, which mangles every name a
+human would recognise. **No source maps exist** (checked: 404 on the live origin).
+
+The `readable build/` folder is the **same code with line breaks inserted** — verified
+byte-identical after stripping whitespace. It is *not* deobfuscated, and no tool can fully
+recover original names: that information was destroyed by the minifier and never shipped.
+
+**What survives and IS usable:**
+- **17,295 string literals** — engine and audio event names like `pickupFlash`, `sineOut`
+- **3,671 readable property names** across the engine
+- **All 209 level files** — fully readable JSON geometry
+- **271 JSON data files** — every tuning table, readable
+- **673 images + 547 audio files** — the complete asset set
+
+**What does not:** local variable and function names. Reading this code is possible but slow;
+it is a reverse-engineering job, not a code review.

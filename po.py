@@ -23,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ORIGIN = "https://offline.invalid/"
+ORIGIN = "http://127.0.0.1:1/"
 GAME_DIR = os.path.join(HERE, "game")
 MANIFEST = os.path.join(HERE, "manifest.txt")
 GAME_URL_PATH = "/game/"

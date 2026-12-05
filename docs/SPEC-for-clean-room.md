@@ -248,3 +248,23 @@ stored.
 
 `MECHANICS-DATA.md` carries the measured numbers so the rewrite can be tuned against reality.
 Numbers are facts about behaviour; they are not expressions of the original's code.
+
+---
+
+## 11. State of the code you are NOT being given (and why it matters)
+
+If someone hands you the archive anyway, know what you are getting:
+
+- **It is the shipped build, minified.** 95.5% of declared identifiers are one or two characters.
+  No source maps exist — the original names were destroyed by the build and were never published.
+- **The readable copy is a reformat, not a deobfuscation.** Identical code, line breaks inserted.
+- **Everything behavioural is still legible**: 17,295 string literals, 3,671 property names, all 209
+  level files, all 271 tuning tables, all assets.
+
+The reason this matters for you: **the archive is excellent as a data reference and poor as a code
+reference.** Use the numbers in `MECHANICS-DATA.md` — which came from the *data files*, not the code,
+and are fully trustworthy — rather than trying to reconstruct logic from mangled JavaScript.
+
+This is also why a clean-room rewrite is the right call rather than a de-minification effort: the
+information needed to recover the original isn't in the files, so any attempt to "restore" it would
+be invention wearing the costume of recovery.
