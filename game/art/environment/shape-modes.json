@@ -1,0 +1,31 @@
+{
+ "source": {
+  "commit": "33a5f95196f40a2b8bc86280c606061e3d25e8c5"
+ },
+ "systems": {
+  "47a6e4bc2f3c8df469c0c421584e3082:945105764434900071": {
+   "effect": "VFX_Pyramids_SandClouds-7c04535f399f",
+   "mode": "burstSpread",
+   "name": "VFX_Pyramids_SandClouds",
+   "spread": 0.0
+  },
+  "78a9cec95e05adc47941d0141f4b1034:6590861169961329265": {
+   "effect": "VFX_Pyramids_Sandfall-8fac10437945",
+   "mode": "burstSpread",
+   "name": "VFX_Pyramids_Sandfall",
+   "spread": 0.0
+  },
+  "79fcf8145db89c346962c57e7990a548:4956135620101808408": {
+   "effect": "VFX_Location_SFMAY_DoorCrash-4818837d1169",
+   "mode": "burstSpread",
+   "name": "VFX_Location_SFMAY_DoorCrash",
+   "spread": 0.0
+  },
+  "79fcf8145db89c346962c57e7990a548:5816056901566206515": {
+   "effect": "VFX_Location_SFMAY_DoorCrash-4818837d1169",
+   "mode": "burstSpread",
+   "name": "PartsDoor",
+   "spread": 0.0
+  }
+ }
+}

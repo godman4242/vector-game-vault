@@ -1,0 +1,349 @@
+{
+ "id": "DOWNTOWN_STORY_10/finale",
+ "level": "DOWNTOWN_STORY_10",
+ "kind": "finale",
+ "fps": 60,
+ "start": {
+  "on": "enter",
+  "rect": [
+   36759,
+   1612,
+   509,
+   300
+  ],
+  "node": "COM",
+  "ai": 0
+ },
+ "anchor": {
+  "x": 36759,
+  "y": 1612
+ },
+ "span": [
+  36759,
+  36759
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "DefaultSpawn",
+    "x": -360,
+    "y": -250,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  },
+  {
+   "id": "cs01_downtown_second",
+   "kind": "prim",
+   "cls": "cs01_downtown_second",
+   "o": 29,
+   "x": 36974,
+   "y": 690
+  },
+  {
+   "id": "door_3#31",
+   "kind": "prim",
+   "cls": "door_3",
+   "o": 31,
+   "x": 37274,
+   "y": 1617
+  },
+  {
+   "id": "Helper",
+   "kind": "extra",
+   "model": "Helper",
+   "ai": 3,
+   "skins": [
+    "helper",
+    "shirt",
+    "cap"
+   ],
+   "spawn": {
+    "name": "RespawnHelper",
+    "o": 30,
+    "x": 36889,
+    "y": 772,
+    "anim": "CS01DownTownHelper",
+    "frame": 20
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 2,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     35621,
+     2912,
+     1105,
+     102
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 27,
+    "tmpl": "CameraZoom"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.8,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     35799,
+     472,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoom80",
+    "tmpl": "CameraZoom"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36351,
+     1742,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36351,
+     1742,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   },
+   "at": 0
+  },
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "Player",
+   "anim": "CS01DownTownMain",
+   "frame": 20,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36759,
+     1612,
+     509,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownMain"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "CS01DownTownSecond",
+   "frame": 20,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     36759,
+     1612,
+     500,
+     300
+    ],
+    "node": "NPivot",
+    "ai": 0,
+    "o": 29,
+    "trigger": "TriggerCS01DowntownSecond",
+    "tmpl": "ModelAnimation"
+   },
+   "at": 1
+  },
+  {
+   "t": null,
+   "do": "spawn",
+   "model": "Helper",
+   "spawn": "RespawnHelper",
+   "cue": {
+    "on": "timer",
+    "rect": [
+     36759,
+     707,
+     235,
+     1195
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 30,
+    "trigger": "TriggerRespawnHelper",
+    "tmpl": "Respawn_OnScreen"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "Player",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36759,
+     1612,
+     509,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownMain"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "stop": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36759,
+     1612,
+     509,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownMain"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "end",
+   "result": "Win",
+   "frames": 480,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36759,
+     1612,
+     509,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownMain"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "Door",
+   "frame": 1,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     37039,
+     1617,
+     50,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 31,
+    "trigger": "TriggerDoor"
+   },
+   "at": 29
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "door_close",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     37039,
+     1617,
+     50,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 31,
+    "trigger": "TriggerDoor"
+   },
+   "at": 29
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "Door",
+   "frame": 1,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     37334,
+     1617,
+     50,
+     300
+    ],
+    "node": "COM",
+    "ai": 2,
+    "o": 31,
+    "trigger": "TriggerDoor"
+   },
+   "at": 29
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "door_close",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     37334,
+     1617,
+     50,
+     300
+    ],
+    "node": "COM",
+    "ai": 2,
+    "o": 31,
+    "trigger": "TriggerDoor"
+   },
+   "at": 29
+  }
+ ]
+}

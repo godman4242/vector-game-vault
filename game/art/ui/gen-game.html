@@ -1,0 +1,85 @@
+<!-- Templates of screens and their parts: exports of the prefabs the game creates
+     at runtime. The module clones them the way the engine clones a prefab. -->
+<template data-part="gameplay-hud">
+  <div class="gameplayhud">
+      <div class="bggradient"></div>
+      <div class="buttonexit">
+        <div class="touchzone"></div>
+      </div>
+      <div class="buttonpause">
+        <div class="icon"></div>
+        <div class="touchzone"></div>
+      </div>
+      <div class="currencygroup">
+        <div class="collectedbonuses">
+          <div class="shadow"></div>
+          <div class="icon"></div>
+          <div class="lblcurrent"><span data-text>0</span></div>
+          <div class="lblsep"><span data-text> / </span></div>
+          <div class="lbltotal"><span data-text>10</span></div>
+        </div>
+        <div class="collectedtricks">
+          <div class="shadow"></div>
+          <div class="icon"></div>
+          <div class="lblcurrent"><span data-text>0</span></div>
+          <div class="lblsep"><span data-text> / </span></div>
+          <div class="lbltotal"><span data-text>10</span></div>
+        </div>
+        <div class="collectedcoins">
+          <div class="shadow"></div>
+          <div class="icon"></div>
+          <div class="lblcurrent"><span data-text>100K</span></div>
+          <div class="lblsep"><span data-text> / </span></div>
+          <div class="lbltotal"><span data-text>10</span></div>
+        </div>
+      </div>
+      <div class="separator">
+        <div class="boostergroup"></div>
+      </div>
+      <div class="lblcurrentcoins"><span data-text>50</span>
+        <div class="icon"></div>
+      </div>
+      <div class="layout">
+        <div class="currencylabel">
+          <div class="icon"></div>
+          <div class="lblamount"><span data-text>1000</span></div>
+        </div>
+        <div class="space"></div>
+        <div class="buttoncheckpoint">
+          <div class="frame"></div>
+          <div class="iconcheckpoint"></div>
+          <div class="separator"></div>
+          <div class="lblcount"><span data-text>10</span></div>
+          <div class="lblcountzero"><span data-text>+2</span>
+            <div class="notificationholder">
+              <div class="badgenotification">
+                <div class="container">
+                  <div class="bg">
+                    <div class="gloweffect"></div>
+                    <div class="lbltext"><span data-text>1</span></div>
+                    <div class="iconholder">
+                      <div class="iconattention"></div>
+                    </div>
+                  </div>
+                  <div class="badgenotificationprofit">
+                    <div class="gloweffect"></div>
+                    <div class="lbltext"><span data-text>x2</span></div>
+                  </div>
+                </div>
+                <div class="badgenew">
+                  <div class="badgebg"></div>
+                  <div class="lblnew"><span data-text data-w="badge_notification_new"></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="touchzone"></div>
+        </div>
+        <div class="buttonrefresh">
+          <div class="frame"></div>
+          <div class="iconrefresh"></div>
+          <div class="touchzone"></div>
+        </div>
+      </div>
+  </div>
+</template>

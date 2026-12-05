@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="achievement-ui.css" />
+<link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="art/ui/app-icon-180.png">
+    <link rel="icon" href="art/ui/app-icon-180.png" type="image/png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#09171f">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script async src="https://playgama.com/ads/v0.3.js?clid=p_86ddf0b5-d8f6-4bb9-8738-234e9e3629c6"></script>
+    <link rel="stylesheet" href="web-ui.css">
+    <link rel="preload" as="style" href="redesign/tokens/tokens.css" fetchpriority="high">
+    <link rel="preload" as="style" href="redesign/components.css" fetchpriority="high">
+    <link rel="preload" as="style" href="redesign/screens.css" fetchpriority="high">
+    <link rel="preload" as="image" href="redesign/assets/art/art-keyart-01.webp?v=2" fetchpriority="high">
+    <script type="module" src="web-loading-boot.js"></script>
+<meta name="color-scheme" content="only light" />
+<title>Vector</title>
+<style>*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#efece5;color:#15171b;font:13px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}#app{display:flex;flex-direction:column;height:100%}body.edit #app{height:calc(100% - var(--ctl-h, 0px))}@supports (height: 100dvh){html,body,#app{height:100dvh}body.edit #app{height:calc(100dvh - var(--ctl-h, 0px))}}#view{flex:1;position:relative;min-height:0;--ui-w: .5;--ui-h: .5;--ui: var(--ui-w)}body.portrait #sysbtns,body.portrait #gsys,body.portrait #opts{--ui: calc(var(--ui-h) * var(--p-phys))}body.portrait #game>.gameplayhud{--ui: calc(var(--ui-h) * var(--p-phys));--hud-out: calc((var(--ui) * 2732px - 100vw) / 2)}body.portrait #game>.gameplayhud>.buttonpause{left:auto;right:calc(var(--hud-out) + var(--ui) * 36px)}body.portrait #game>.gameplayhud>.layout{left:auto;right:calc(var(--hud-out) + var(--ui) * 190px);top:0;width:max-content}body.touch #game>.gameplayhud>.buttonpause,body.touch.portrait #game>.gameplayhud>.buttonpause{left:auto;right:calc(var(--hud-out, 0px) + var(--ui) * 36px)}body.touch #game>.gameplayhud>.layout,body.touch.portrait #game>.gameplayhud>.layout{left:auto;right:calc(var(--hud-out, 0px) + var(--ui) * 190px);top:0;width:max-content}body.portrait #sysbtns .sys{top:calc(var(--ui) * 330px)}body.portrait #tutor{--ui: calc(var(--ui-h) * var(--p-phys))}body.portrait #tutor .text{left:50%;margin-left:calc(var(--ui) * -450px);height:auto;text-align:center}body.portrait #tutor .hand{left:50%;margin-left:calc(var(--ui) * -185px)}body.portrait #tutor .keys{left:50%}body.portrait #tutor.hud .text{width:min(calc(var(--ui) * 900px),92%);margin-left:0}#stage,#stage3d{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none}#stage3d{pointer-events:none;display:none}body.d3 #stage3d{display:block}body.mesh3d #stage3d{display:block;z-index:0}body.mesh3d #stage{z-index:1}body.mesh3d #hud,body.mesh3d #game,body.mesh3d #sysbtns,body.mesh3d #pad{z-index:2}#meshangle{display:none}body.mesh3d #meshangle{--mesh-yaw: 0;position:absolute;right:12px;bottom:12px;z-index:11;display:grid;grid-template-columns:auto auto 42px;align-items:center;gap:2px 10px;min-width:178px;padding:8px 10px;border:1px solid rgba(255,255,255,.18);border-radius:8px;background:#070c10bd;color:#e6eeeab8;box-shadow:0 6px 22px #00000047;font:600 9px/1.25 ui-monospace,Cascadia Mono,monospace;letter-spacing:.06em;pointer-events:none}#meshangle .name{grid-column:1 / -1;color:#d8c66f;letter-spacing:.12em}#meshangle b{color:#fff;font-size:12px;font-weight:700}#meshangle b.zone{font-size:9px;letter-spacing:.02em}#meshangle .dial{grid-row:2 / span 6;grid-column:3;justify-self:end;position:relative;width:42px;height:24px;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.28)}#meshangle .dial:before{content:"";position:absolute;left:20px;bottom:-15px;width:1px;height:34px;background:#d8c66f;box-shadow:0 0 7px #d8c66fa6;transform-origin:50% 29px;transform:rotate(calc(var(--mesh-yaw) * 1deg))}#meshangle .dial:after{content:"";position:absolute;left:18px;bottom:-2px;width:5px;height:5px;border-radius:50%;background:#d8c66f}@media(max-width:520px){body.mesh3d #meshangle{display:none}}body.edit #stage{cursor:grab}body.edit #stage:active{cursor:grabbing}body.play #stage{cursor:default}body.play .edit-only,body.edit .play-only{display:none!important}body.game #ctl,body.game #help,body.game #inspect,body.game #tip,body.game #hud,body.game #menu>.missionlistwindow>.popuphud>.iconclose{display:none!important}html.game,body.game{background:#000}body.video{background:#0f0}body.video #app{position:absolute;inset:0;margin:auto;overflow:hidden;width:min(100vw,calc(100vh * var(--vid-a)));height:min(100vh,calc(100vw / var(--vid-a)))}@supports (height: 100dvh){body.video #app{width:min(100vw,calc(100dvh * var(--vid-a)));height:min(100dvh,calc(100vw / var(--vid-a)))}}body.video #app>*:not(#view),body.video #view>*:not(canvas):not(#boot){display:none!important}#gsys{position:absolute;z-index:10;--gsys-top: 40px;right:calc(var(--ui) * 40px);top:calc(var(--ui) * var(--gsys-top));display:flex;gap:calc(var(--ui) * 16px)}#gsys[hidden],#gsys button[hidden]{display:none}#game:not([hidden])~#gsys #setBtn{display:none}#result:not([hidden])~#gsys #setBtn{display:none}body.play #gsys{--gsys-top: 230px}#gsys button{position:relative;width:calc(var(--ui) * 205px);height:calc(var(--ui) * 205px);display:flex;align-items:center;justify-content:center;background:none;border:0;padding:0;cursor:pointer}#gsys button:before{content:"";position:absolute;z-index:-1;width:calc(var(--ui) * 128px);height:calc(var(--ui) * 128px);background:radial-gradient(closest-side circle,#09171f99,#09171f00)}#gsys img,#gsys svg{width:calc(var(--ui) * 128px);height:calc(var(--ui) * 128px);object-fit:contain;transition:transform .2s}#gsys #setBtn{overflow:hidden}#gsys #setBtn img{width:calc(var(--ui) * 234px);height:calc(var(--ui) * 234px)}#gsys button:active img,#gsys button:active svg{transform:scale(.9)}#gsys .glyph{fill:none;stroke:#fff;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}#result:not([hidden])~#gsys #exitBtn{display:none}body.run #gsys #exitBtn{display:none}#gsys #exitBtn{position:absolute;right:0;top:calc(var(--ui-h) * 210px - var(--ui) * var(--gsys-top))}#opts{position:absolute;inset:0;z-index:13;display:flex;align-items:center;justify-content:center;background:#09171f99;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;color:#fff;text-transform:uppercase}#opts[hidden]{display:none}#opts .card{position:relative;min-width:calc(var(--ui) * 900px);padding:calc(var(--ui) * 96px) calc(var(--ui) * 96px) calc(var(--ui) * 72px);display:flex;flex-direction:column;align-items:center;gap:calc(var(--ui) * 32px);background:#092838f2;-webkit-mask-box-image:url(art/ui/tooltip.webp) 11 11 stretch;-webkit-mask-box-image-width:calc(var(--ui) * 11px);mask-border:url(art/ui/tooltip.webp) 11 fill / calc(var(--ui) * 11px) stretch}#opts h3{margin:0;font-size:calc(var(--ui) * 56px);text-align:center}#opts .row{margin:0;font-size:calc(var(--ui) * 40px);color:#fffc}#opts .pick{display:flex;gap:calc(var(--ui) * 16px)}#opts .pick button{border:0;cursor:pointer;font:inherit;font-size:calc(var(--ui) * 40px);padding:calc(var(--ui) * 24px) calc(var(--ui) * 40px);color:#fff9;background:#09171f80;border-radius:calc(var(--ui) * 12px);transition:transform .2s}#opts .pick button:active{transform:scale(.95)}#opts .pick button.on{color:#09171f;background:#ffe95c}#opts .note{margin:0;max-width:calc(var(--ui) * 900px);text-align:center;font-size:calc(var(--ui) * 32px);font-weight:500;text-transform:none;color:#ffffff8c}#opts .x{position:absolute;right:calc(var(--ui) * -8px);top:calc(var(--ui) * -8px);width:calc(var(--ui) * 205px);height:calc(var(--ui) * 205px);border:0;background:none;cursor:pointer;font-size:0}#opts .x:before{content:"";position:absolute;left:50%;top:50%;width:calc(var(--ui) * 128px);height:calc(var(--ui) * 128px);transform:translate(-50%,-50%);background:center / contain no-repeat url(art/ui/close.webp)}#boot{position:absolute;inset:0;z-index:8;overflow:hidden;background:#000;--u: calc(100vh / 1536);font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;color:#fff}#boot[hidden]{display:none}@supports (height: 100dvh){#boot{--u: calc(100dvh / 1536)}}@media(max-aspect-ratio:1 / 1){#boot{--u: calc(100vw / 2732)}}#boot .art{position:absolute;left:calc(-403 * var(--u));bottom:calc(75% - 1586.5 * var(--u));width:calc(4274 * var(--u));height:calc(2137 * var(--u))}#boot .logo{position:absolute;left:calc(62.1% - 746.5 * var(--u));bottom:calc(75.3349% - 579.72 * var(--u));width:calc(1493 * var(--u));height:calc(186.63 * var(--u))}#boot .bar{position:absolute;left:calc(25% - 581 * var(--u));bottom:calc(96 * var(--u));width:calc(50% + 1162 * var(--u));height:calc(16 * var(--u));background:#09171f85;-webkit-mask-box-image:url(art/ui/bar.webp) 0 5 stretch;-webkit-mask-box-image-width:0 calc(5 * var(--u));mask-border:url(art/ui/bar.webp) 0 5 / 0 calc(5 * var(--u)) stretch}#boot .bar i{position:absolute;left:0;top:0;height:100%;width:calc(var(--p) * 100%);--p: 0;background:#6cccf5;-webkit-mask-box-image:url(art/ui/bar.webp) 0 5 stretch;-webkit-mask-box-image-width:0 calc(5 * var(--u));mask-border:url(art/ui/bar.webp) 0 5 / 0 calc(5 * var(--u)) stretch}#boot .bar i span{position:absolute;right:0;top:0;height:100%;width:calc(100 * var(--u));background:linear-gradient(to right,#fff0,#ffffffc5);-webkit-mask-box-image:url(art/ui/bar.webp) 0 5 stretch;-webkit-mask-box-image-width:0 calc(5 * var(--u));mask-border:url(art/ui/bar.webp) 0 5 / 0 calc(5 * var(--u)) stretch}#boot .pct,#boot .what{position:absolute;left:0;right:0;margin:0;text-align:center;height:calc(82 * var(--u));line-height:calc(82 * var(--u));font-size:calc(44 * var(--u))}#boot .pct{bottom:calc((96 + 16) * var(--u) + .5em)}#boot .what{bottom:calc(175 * var(--u))}#boot .what{display:none}@media(max-aspect-ratio:1 / 1){#boot{--uf: calc(100vh / 2732)}@supports (height: 100dvh){#boot{--uf: calc(100dvh / 2732)}}#boot .pct,#boot .what{height:calc(82 * var(--uf));line-height:calc(82 * var(--uf));font-size:calc(44 * var(--uf))}#boot .pct{bottom:calc((96 + 16) * var(--uf) + .5em)}#boot .what{bottom:calc(175 * var(--uf))}#boot .bar{bottom:calc(96 * var(--uf));height:calc(16 * var(--uf));-webkit-mask-box-image-width:0 calc(5 * var(--uf));mask-border-width:0 calc(5 * var(--uf))}}#hud{position:absolute;top:12px;left:14px;color:#8b8677;font-variant-numeric:tabular-nums;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.55)}#hud b{color:#15171b;font-weight:600}body.play #hud{top:auto;bottom:12px}@font-face{font-family:Vector UI;font-weight:700;font-display:swap;src:url(art/ui/Roboto-Bold.latin.ttf) format("truetype");unicode-range:U+0000-00FF,U+0102-0103,U+0110-0111,U+011E-011F,U+0129-0131,U+015E-015F,U+0169,U+01A0-01A1,U+01AF-01B0,U+1EA0-1EF9,U+2000-206F}@font-face{font-family:Vector UI;font-weight:700;font-display:swap;src:url(art/ui/Roboto-Bold.cyrillic.ttf) format("truetype");unicode-range:U+0400-045F}@font-face{font-family:Vector UI;font-weight:500;font-display:swap;src:url(art/ui/Roboto-Medium.latin.ttf) format("truetype");unicode-range:U+0000-00FF,U+0102-0103,U+0110-0111,U+011E-011F,U+0129-0131,U+015E-015F,U+0169,U+01A0-01A1,U+01AF-01B0,U+1EA0-1EF9,U+2000-206F}@font-face{font-family:Vector UI;font-weight:500;font-display:swap;src:url(art/ui/Roboto-Medium.cyrillic.ttf) format("truetype");unicode-range:U+0400-045F}#game{position:absolute;inset:0;pointer-events:none;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-variant-numeric:tabular-nums}#game>.gameplayhud{top:0}#game[hidden]{display:none}#sysbtns{position:absolute;inset:0;pointer-events:none;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;color:#fff}#sysbtns[hidden]{display:none}#sysbtns .sys{position:absolute;pointer-events:auto;cursor:pointer;top:calc(var(--ui) * 64px);width:calc(var(--ui) * 205px);height:calc(var(--ui) * 205px);transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;background:none;border:0;padding:0}#sysbtns #mute{left:calc(var(--ui) * 305px)}#sysbtns #recBtn{left:calc(var(--ui) * 510px)}#sysbtns .sys:before{content:"";position:absolute;z-index:-1;width:calc(var(--ui) * 128px);height:calc(var(--ui) * 128px);background:radial-gradient(closest-side circle,#09171f99,#09171f00)}#sysbtns .sys img{width:calc(var(--ui) * 128px);height:calc(var(--ui) * 128px);object-fit:contain;transition:transform .2s}#sysbtns .sys:active img{transform:scale(.9)}#sysbtns .sys svg{width:calc(var(--ui) * 128px);height:calc(var(--ui) * 128px);transition:transform .2s}#sysbtns .sys:active svg{transform:scale(.9)}#recBtn .cam{fill:#fff}#recBtn .eye{fill:#09171f;opacity:.55}#recBtn .ban{display:none}#recBtn.none .ban{display:block}#recBtn.rec .eye{fill:#ff3b30;opacity:1;animation:blink 1.1s steps(1,end) infinite}@keyframes blink{50%{opacity:.28}}#recBtn .time{position:absolute;top:calc(var(--ui) * 162px);left:50%;transform:translate(-50%);font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;font-size:calc(var(--ui) * 40px);color:#fff;text-shadow:0 calc(var(--ui) * 4px) calc(var(--ui) * 10px) rgba(9,23,31,.9);white-space:nowrap;pointer-events:none}#recBtn.near .time{color:#ffe95c}#hlBtn{position:absolute;z-index:13;pointer-events:auto;cursor:pointer;left:calc(var(--ui) * 64px);top:calc(var(--ui) * 64px);padding:calc(var(--ui) * 22px) calc(var(--ui) * 34px);background:#09171fd1;border:calc(var(--ui) * 3px) solid rgba(255,255,255,.5);border-radius:calc(var(--ui) * 10px);color:#fff;font-family:ui-monospace,Cascadia Mono,Consolas,monospace;font-size:calc(var(--ui) * 34px);letter-spacing:calc(var(--ui) * 2px)}#hlBtn[hidden]{display:none}body.hlfilm #webresults,body.hlfilm #result{display:none!important}#hlBtn:active{transform:translateY(calc(var(--ui) * 2px))}#hlBtn:disabled{opacity:.6;cursor:default}.clipwin{position:absolute;inset:0;z-index:14;display:flex;align-items:center;justify-content:center;overflow-y:auto;overscroll-behavior:contain;background:#09171feb;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;color:#fff}.clipwin .card{margin:auto;padding:14px;text-align:center;width:min(760px,92%);animation:card .3s ease-out}.clipwin .media{position:relative}.clipwin .shot{display:block;width:100%;max-height:56vh;object-fit:contain;background:#09171f;border-radius:4px}.clipwin .wait{padding:60px 0;font-size:18px;letter-spacing:.04em;color:#ffffffa3}.clipwin .mute{position:absolute;left:10px;top:10px;padding:3px 8px;border-radius:3px;background:#09171fb8;color:#ffffffb8;font-size:11px;letter-spacing:.06em}.clipwin .meta{margin:8px 0 0;font-size:14px;color:#ffffff8f;text-transform:uppercase}.clipwin .trim:empty{display:none}.clipwin .trim{margin:12px 0 4px}.clipwin .trim .head{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;text-transform:uppercase}.clipwin .trim .cap{color:#ffffff80}.clipwin .trim .val{color:#ffe95c}.clipwin .trim input{display:block;width:100%;margin:6px 0;accent-color:#47a9ff}.clipwin .trim input.from{accent-color:#ffe95c}.clipwin .fmt:empty{display:none}.clipwin .fmt{margin:12px 0 0}.clipwin .fmt .head{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;text-transform:uppercase}.clipwin .fmt .cap,.clipwin .fmt .val{color:#ffffff80}.clipwin .fmt .row{display:flex;gap:8px;margin-top:6px}.clipwin .fmt button{flex:1;font:inherit;font-size:14px;text-transform:uppercase;padding:7px 10px;cursor:pointer;border:1px solid rgba(255,255,255,.18);border-radius:3px;background:none;color:#ffffffa3}.clipwin .fmt button:hover{color:#fff}.clipwin .fmt button.on{color:#09171f;background:#ffe95c;border-color:#ffe95c;cursor:default}.clipwin .act{margin-top:10px}.clipwin .act.busy{opacity:.6}.clipwin .act button{font:inherit;font-size:16px;text-transform:uppercase;padding:8px 14px;margin:0 6px;cursor:pointer;border:0;background:none;color:#ffffffa3}.clipwin .act button:hover:not(:disabled){color:#fff}.clipwin .act button.go,.clipwin .act button.share{color:#fff}.clipwin .act button:disabled{cursor:default;opacity:.5}.hudhit{animation:hit .4s ease-out}@keyframes hit{0%{transform:scale(1)}35%{transform:scale(1.14)}to{transform:scale(1)}}#pad{position:absolute;inset:0;pointer-events:none;display:none;--pad-l: 25%;--pad-r: 75%}body.pad #pad{display:block}body.portrait #pad{--ui: min(calc(var(--ui-h) * var(--p-phys)), calc(var(--ui-w) * var(--p-pad-fit)));--pad-edge: calc(var(--ui) * var(--p-pad-edge));--pad-l: calc(var(--pad-edge) + var(--ui) * var(--p-pad-l));--pad-r: calc(100% - var(--pad-edge) - var(--ui) * var(--p-pad-r))}#pad .btn{position:absolute;padding:0;border:0;background:none;width:calc(var(--ui) * 307.2px);height:calc(var(--ui) * 307.2px);transform:translate(-50%,50%);transform-origin:50% 50%;cursor:pointer;font-size:0;pointer-events:auto;touch-action:none;-webkit-tap-highlight-color:transparent;transition:transform .2s ease-out}#pad .btn:active{transform:translate(-50%,50%) scale(.85)}#pad .dim{opacity:0}#pad .dim.on{opacity:1}#pad .btn:before{content:"";position:absolute;inset:0;background:center / contain no-repeat url(art/ui/btn.webp)}#pad .btn i,#pad .btn img{position:absolute;left:50%;top:50%;translate:-50% -50%;background-position:center;background-size:contain;background-repeat:no-repeat}#pad{--pad-fx: 0, 204, 255}#pad .fill{width:calc(var(--ui) * 297.6px);height:calc(var(--ui) * 297.6px);background-color:#00ccff7a;-webkit-mask:center / contain no-repeat url(art/ui/btn-fill.webp);mask:center / contain no-repeat url(art/ui/btn-fill.webp)}#pad .glow{width:calc(var(--ui) * 583.2px);height:calc(var(--ui) * 583.2px);background-color:#0cf;-webkit-mask:center / contain no-repeat url(art/ui/btn-glow.webp);mask:center / contain no-repeat url(art/ui/btn-glow.webp)}#pad .trick .fill{background-color:rgba(var(--pad-fx),.48)}#pad .trick .glow{background-color:rgb(var(--pad-fx))}#pad i.icon{width:calc(var(--ui) * 153.6px);height:calc(var(--ui) * 153.6px);background-image:url(art/ui/btn-arrow.webp)}#pad [data-k=Left] .icon{rotate:180deg}#pad [data-k=Up] .icon{rotate:-90deg}#pad [data-k=Down] .icon{rotate:90deg}#pad .trick img.icon{width:calc(var(--ui) * 230.4px);height:calc(var(--ui) * 230.4px)}#pad .ring{width:calc(var(--ui) * 424.8px);height:calc(var(--ui) * 426px);opacity:0;background-image:url(art/ui/btn-ring.webp);transition:opacity .15s linear}#pad .btn.lit .ring{opacity:1}#screen-msg{position:absolute;left:0;right:0;top:38%;z-index:5;pointer-events:none;text-align:center;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;color:#fff;font-size:calc(var(--ui) * 74px);line-height:1.1;text-shadow:0 calc(var(--ui) * 3px) calc(var(--ui) * 12px) rgba(0,0,0,.55);opacity:0;transition:opacity .35s ease}#screen-msg.on{opacity:1}#screen-msg[hidden]{display:none}#tutor{position:absolute;inset:0;pointer-events:none;z-index:4;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;color:#fff}#tutor[hidden]{display:none}#tutor:before{content:"";position:absolute;inset:0;background:#00000096}body.tutor #game *,body.tutor #sysbtns *,body.tutor #gsys *{pointer-events:none}#tutor .text{position:absolute;left:calc(50% + var(--ui) * 150px);top:50%;width:calc(var(--ui) * 900px);height:calc(var(--ui) * 170px);font-size:calc(var(--ui) * 60px);line-height:1.16;white-space:pre-line}#tutor .hand{position:absolute;left:calc(50% + var(--ui) * 453.3px);top:calc(50% + var(--ui) * 150px);width:calc(var(--ui) * 370px);height:calc(var(--ui) * 300px);background:center / contain no-repeat url(art/ui/hand.webp)}#tutor .track{position:absolute;left:0;top:calc(var(--ui) * 75.6px);width:calc(var(--ui) * 50px);height:calc(var(--ui) * 183px);transform-origin:50% 15%;rotate:var(--rot, 0deg);background:center / contain no-repeat url(art/ui/track.webp)}#tutor.hud .hand{display:none}#tutor.hud .text{height:auto;translate:-50% -50%;text-align:center}#tutor .glyph{position:absolute;display:none;translate:-50% -50%;line-height:0}#tutor.hud .glyph{display:block}#tutor.go .hand{animation:swipe 1.5s ease-out infinite}#tutor.go .track{animation:swipe-track 1.5s ease-out infinite}@keyframes swipe{0%,13.3%{translate:0 0}46.7%,to{translate:calc(var(--ui) * var(--dx, 0) * 1px) calc(var(--ui) * var(--dy, 0) * 1px)}}@keyframes swipe-track{0%,13.3%{opacity:1}46.7%,to{opacity:0}}#tutor .keys{position:absolute;display:none;left:calc(50% + var(--ui) * 638.3px);top:calc(50% + var(--ui) * 150px);height:calc(var(--ui) * 300px);translate:-50% 0;align-items:center;gap:calc(var(--ui) * 28px)}#tutor.keys .keys{display:flex}#tutor.keys .hand{display:none}#tutor .cap{display:flex;align-items:center;justify-content:center;min-width:calc(var(--ui) * 190px);height:calc(var(--ui) * 190px);padding:0 calc(var(--ui) * 36px);border:calc(var(--ui) * 5px) solid #bae3f4;background:#02b0db7a;transform:skew(-14deg)}#tutor .cap span{transform:skew(14deg);font-size:calc(var(--ui) * 104px)}#tutor .or{font-size:calc(var(--ui) * 48px);color:#bae3f4}#tutor.one .cap+.or,#tutor.one .cap+.or+.cap{display:none}#tutor.go .cap{animation:tap 3s ease-out infinite}#tutor.go .cap+.or+.cap{animation-delay:1.5s}@keyframes tap{0%,6.6%{translate:0 0;background-color:#02b0db7a}23.3%,50%{translate:0 calc(var(--ui) * 24px);background-color:#02b0dbe6}56.6%,to{translate:0 0;background-color:#02b0db7a}}#tip{position:absolute;z-index:5;padding:3px 7px;pointer-events:none;border-radius:6px;background:#15171bdb;color:#f7f5f0;font-size:12px;white-space:nowrap}#tip[hidden]{display:none}#inspect{position:absolute;top:12px;right:12px;width:300px;max-height:calc(100% - 24px);overflow-y:auto;padding:12px 14px;border:1px solid #cdc7ba;border-radius:12px;background:#f7f5f0;box-shadow:0 10px 30px #14181c29}#inspect[hidden]{display:none}#inspect h3{margin:0 0 6px;font-size:14px}#inspect p{margin:0 0 8px;color:#45423a}#inspect table{width:100%;border-collapse:collapse}#inspect td{padding:2px 0;color:#8b8677;vertical-align:top}#inspect td+td{text-align:right;color:#15171b;padding-left:10px}#inspect .x{position:absolute;top:8px;right:10px;padding:2px 6px;border:0;border-radius:6px;background:none;color:#8b8677;font:inherit;cursor:pointer}#inspect .x:hover{background:#e7e3d9}#cuts{position:absolute;left:0;right:0;bottom:0;z-index:6;display:flex;flex-direction:column;max-height:46%;border-top:1px solid #cdc7ba;background:#f7f5f0;box-shadow:0 -10px 30px #14181c24;font-size:12px}#cuts[hidden]{display:none}body:not(.edit) #cuts{bottom:var(--ctl-h, 0px)}#cuts .bar{display:flex;gap:6px;align-items:center;padding:6px 8px;border-bottom:1px solid #e7e3d9}#cuts .bar .sep{width:1px;height:18px;background:#cdc7ba}#cuts .bar .cap{color:#8b8677}#cuts .bar .clock{margin-left:auto;color:#8b8677;font-variant-numeric:tabular-nums}#cuts button,#cuts select,#cuts input{padding:3px 8px;border:1px solid #cdc7ba;border-radius:7px;background:#fff;color:#15171b;font:inherit;cursor:pointer}#cuts button:hover{background:#efece3}#cuts .bar button.on{background:#02b0db;border-color:#02b0db;color:#fff}#cuts .bar button:disabled{color:#c4bfb2;cursor:default}#cuts .bar button:disabled:hover{background:#fff}#cutplay{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;pointer-events:none;background:#0b0d10}#cutplay[hidden]{display:none}#cutplay .screen{display:block;flex:none;border-radius:10px;box-shadow:0 0 0 2px #15171b,0 18px 50px #0000008c}#cutplay .bar{display:flex;gap:10px;align-items:center;pointer-events:auto;padding:8px 12px;border-radius:12px;background:#15171b;box-shadow:0 10px 30px #00000073}#cutplay button{min-width:46px;padding:7px 12px;border:1px solid #3a3f47;border-radius:9px;background:#23272d;color:#f2efe8;font:inherit;font-size:15px;cursor:pointer;font-variant-numeric:tabular-nums}#cutplay button:hover{background:#2f343b}#cutplay button:disabled{color:#6b7178;cursor:default}#cutplay button:disabled:hover{background:#23272d}#cutplay .go{min-width:96px;background:#02b0db;border-color:#02b0db}#cutplay .go:hover{background:#14bee7}#cutplay .clock{color:#9aa1a8;font-size:12px;min-width:74px;text-align:center}body.cutplay #cuts .bar .play,body.cutplay #cuts .bar .stepb,body.cutplay #cuts .bar .stepf,body.cutplay #cuts .bar .stop{display:none}#cuts .grid{display:flex;min-height:0;overflow:hidden}#cuts .head{flex:0 0 132px;padding-top:19px;border-right:1px solid #e7e3d9;overflow:hidden}#cuts .head .lane-name{display:flex;gap:6px;align-items:baseline;height:26px;padding:0 8px;border-bottom:1px solid #f0ede4;white-space:nowrap;overflow:hidden}#cuts .head .kind{color:#a9a394;font-size:10px}#cuts .scroll{flex:1;overflow:auto}#cuts .ruler{position:relative;height:18px;border-bottom:1px solid #e7e3d9}#cuts .ruler .tick{position:absolute;top:0;bottom:0;width:1px;background:#e0dbcf}#cuts .ruler .tick:after{content:attr(data-s);position:absolute;left:3px;top:2px;color:#a9a394;font-size:10px}#cuts .tracks{position:relative}#cuts .lane{position:relative;height:26px;border-bottom:1px solid #f0ede4}#cuts .lane:nth-child(odd){background:#fbfaf6}#cuts .beat{position:absolute;top:3px;height:20px;padding:0 6px;display:flex;gap:5px;align-items:center;max-width:220px;overflow:hidden;white-space:nowrap;border-radius:5px;font-size:11px;line-height:1}#cuts .beat b{font-weight:600}#cuts .beat span{color:#5c5749;overflow:hidden;text-overflow:ellipsis}#cuts .beat.set{background:#dff0f7;border:1px solid #7fb8cf;cursor:grab}#cuts .beat.measured{background:#fff;border:1px solid #b7c6cc}#cuts .beat.guess{background:#fff;border:1px dashed #cdc7ba;color:#8b8677}#cuts .beat{z-index:1}#cuts .beat:hover{z-index:2}#cuts .beat.on{outline:2px solid #02b0db;outline-offset:1px;z-index:3}#cuts .beat b{color:#15171b}#cuts .beat.guess b{color:#8b8677}#cuts .beat.hit{background:#02b0db;border-color:#02b0db;color:#fff}#cuts .beat.hit b{color:#fff}#cuts .beat.hit span{color:#ffffffd9}#cuts .beat.done{border-color:#7fb8cf;box-shadow:inset 3px 0 #7fb8cf}#cuts .playhead{position:absolute;top:0;bottom:0;width:2px;background:#e0483c;pointer-events:none}#cuts .park{position:absolute;top:0;bottom:0;width:1px;background:#cdc7ba;pointer-events:none}#cuts .park:after{content:attr(data-n);position:absolute;left:6px;top:3px;color:#a9a394;font-size:10px;white-space:nowrap}#cuts .info{padding:5px 10px;border-top:1px solid #e7e3d9;color:#45423a;display:flex;gap:8px;align-items:center}#cuts .info .when{color:#8b8677}#cuts .info .tset{width:70px}#cuts .info .small{padding:2px 7px}#cuts .props{flex:0 0 246px;padding:8px 10px;overflow:auto;border-left:1px solid #e7e3d9;background:#fbfaf6}#cuts .props[hidden]{display:none}#cuts .props h4{margin:0 0 2px;font-size:12px}#cuts .props .lane-of{color:#8b8677;margin-bottom:8px}#cuts .props .row{display:flex;gap:6px;align-items:center;margin-bottom:5px}#cuts .props .row>label{flex:0 0 76px;color:#8b8677}#cuts .props .row>input,#cuts .props .row>select,#cuts .props .row>button{flex:1 1 auto;min-width:0}#cuts .props .note{color:#8b8677;line-height:1.35;margin:0 0 8px}#cuts .props .note b{color:#45423a;font-weight:600}#cuts .props .sect{margin:10px 0 5px;color:#a9a394;border-top:1px solid #e7e3d9;padding-top:7px}#cuts .props .acts{display:flex;gap:6px;margin-top:10px}#cuts .props .secs{flex:0 0 auto;color:#a9a394;font-style:normal}#cuts .props .map{flex:0 0 auto;margin-left:auto}#cuts .props .note .map{display:block;margin:6px 0 0}#cuts .beat.clip{justify-content:flex-start}#cuts .beat.clip .len{margin-left:auto;padding-left:8px;color:#7fb8cf;font-size:10px;font-style:normal}#cuts .beat.clip:after{content:"";position:absolute;right:0;top:0;bottom:0;width:2px;background:#7fb8cf}#cuts .beat.hit .len{color:#ffffffd9}#cuts .props .raw{margin-top:10px}#cuts .props .raw summary{color:#8b8677;cursor:pointer}#cuts .props .raw pre{margin:6px 0 0;padding:6px 8px;max-height:220px;overflow:auto;border:1px solid #e7e3d9;border-radius:6px;background:#fff;font:11px/1.4 ui-monospace,Consolas,monospace;color:#45423a;white-space:pre}#cutlib{position:absolute;inset:0;z-index:12;display:flex;align-items:center;justify-content:center;background:#14181c73}#cutlib[hidden]{display:none}#cutlib .card{width:min(760px,92%);max-height:84%;display:flex;flex-direction:column;gap:8px;padding:14px 16px;border:1px solid #cdc7ba;border-radius:12px;background:#f7f5f0;box-shadow:0 16px 40px #14181c47;font-size:12px}#cutlib h3{margin:0;font-size:14px}#cutlib .who{color:#8b8677}#cutlib .x{position:absolute;top:8px;right:10px;padding:2px 6px;border:0;background:none;color:#8b8677;font:inherit;cursor:pointer}#cutlib .card{position:relative}#cutlib input,#cutlib button{padding:4px 8px;border:1px solid #cdc7ba;border-radius:7px;background:#fff;color:#15171b;font:inherit}#cutlib button{cursor:pointer}#cutlib button:hover{background:#efece3}#cutlib .cols{display:flex;gap:12px;min-height:0}#cutlib .list{flex:1;overflow-y:auto;max-height:320px;border:1px solid #e7e3d9;border-radius:8px;background:#fff}#cutlib .list button{display:block;width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid #f0ede4;background:none;padding:4px 8px}#cutlib .list button.on{background:#dff0f7}#cutlib .side{flex:0 0 300px;display:flex;flex-direction:column;gap:8px}#cutlib .prev{border:1px solid #e7e3d9;border-radius:8px;background:#fff}#cutlib .meta{color:#8b8677;min-height:16px}#cutlib .sift{color:#a9a394;min-height:14px;font-size:11px}#cutlib .row .find{flex:1}#cutlib .all{display:flex;gap:5px;align-items:center;color:#8b8677;white-space:nowrap}#cutlib .all input{width:auto}#cutlib .meta.bad{color:#c0392b}#cutlib .row{display:flex;gap:8px;align-items:center}#cutlib .row input{width:70px}#result{position:absolute;inset:0;z-index:5;pointer-events:auto;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-variant-numeric:tabular-nums}#result[hidden]{display:none}#resultbtns{position:absolute;inset:auto 0 0;z-index:6;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding-bottom:calc(var(--ui) * 180px);font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700}#resultbtns[hidden]{display:none}body:not(.edit) #resultbtns{bottom:var(--ctl-h, 0px)}#pause{position:absolute;inset:0;z-index:5;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:#09171fdb;font-family:Vector UI,Segoe UI,system-ui,sans-serif;font-style:italic;font-weight:700;color:#fff;text-align:center}#pause[hidden]{display:none}#pause .card{min-width:min(420px,100%);max-width:92vw;margin:auto;padding:8px 26px 16px}#pause .card h2{margin:0;font-size:32px;text-transform:uppercase}#pause .card .sub{margin:0 0 14px;font-size:34px;color:#ffe95c;text-transform:uppercase}#pause .card table{width:100%;border-collapse:collapse;margin:0 0 18px}#pause .card td{padding:4px 0;font-size:18px;text-align:left;vertical-align:middle}#pause .card td:first-child{width:40px}#pause .card td img{width:26px;height:26px;object-fit:contain;vertical-align:-6px}#pause .card td+td{color:#ffffffa3;text-transform:uppercase}#pause .card td+td+td{text-align:right;color:#fff}#pause .card tr.full td+td+td{color:#ffe95c}#pause .card button,#resultbtns button{font:inherit;font-size:16px;text-transform:uppercase;padding:8px 14px;margin:0 6px;cursor:pointer;border:0;background:none;color:#ffffffa3;display:inline-flex;align-items:center;gap:8px}#pause .card button img,#resultbtns button img{width:26px;height:26px;object-fit:contain}#pause .card button:hover,#resultbtns button:hover{color:#fff}#pause .card p[data-logs]{margin:calc(var(--ui) * 6px) 0 0;text-align:center;font-size:calc(var(--ui) * 22px);color:#ffffff8c}#pause .card button.go,#resultbtns button.go{color:#fff}#pause .card button.go img,#resultbtns button.go img{filter:drop-shadow(0 0 10px rgba(186,227,244,.9))}@media(max-height:560px){#pause .card{min-width:min(360px,100%);padding:4px 18px 10px}#pause .card h2{font-size:22px}#pause .card .sub{margin-bottom:8px;font-size:26px}#pause .card table{margin-bottom:10px}#pause .card td{padding:2px 0;font-size:15px}#pause .card td:first-child{width:28px}#pause .card td img{width:19px;height:19px;vertical-align:-4px}#pause .card button,#resultbtns button{padding:5px 9px;margin:0 3px;font-size:13px;gap:5px}#pause .card button img,#resultbtns button img{width:19px;height:19px}}#menu>.missionlistwindow>.mainbg,#start>.startrunmodule>.mainbg{left:calc(50% - 50vw);width:100vw}body.portrait #menu,body.portrait #start,body.portrait #result,body.portrait #reward{--ui: calc(var(--ui-h) * var(--p-phys) * var(--p-fit, 1))}body.portrait #menu>.missionlistwindow,body.portrait #start>.startrunmodule,body.portrait #result>.resultstatswindow,body.portrait #reward>.resultrewarddropwindow{left:0;top:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--ui) * var(--p-gap))}body.portrait #menu>.missionlistwindow>.mainbg,body.portrait #start>.startrunmodule>.background,body.portrait #result>.resultstatswindow>.background,body.portrait #reward>.resultrewarddropwindow>.background{left:0;top:0;width:100%;height:100%;background-size:cover}body.portrait #menu>.missionlistwindow>.buttons{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:calc(var(--ui) * var(--p-gap))}body.portrait #menu>.missionlistwindow>.tabs>.tabseparator{width:100%}body.portrait #menu>.missionlistwindow>.tabs>.downtowntab,body.portrait #menu>.missionlistwindow>.tabs>.constructiontab,body.portrait #menu>.missionlistwindow>.tabs>.techparktab,body.portrait #menu>.missionlistwindow>.tabs>.comingsoontab,body.portrait #menu>.missionlistwindow>.buttons>.enterlevelbutton,body.portrait #menu>.missionlistwindow>.buttons>.mode-1{position:relative;left:auto;top:auto;flex:none;transform:none}body.portrait #menu>.missionlistwindow>.scroll-view>.viewport{width:100%}body.portrait #menu>.missionlistwindow>.popuphud,body.portrait #menu>.missionlistwindow>.tabs,body.portrait #menu>.missionlistwindow>.scroll-view{width:100%}body.portrait #result>.resultstatswindow>.layoutgroup{width:100%}body.portrait #reward>.resultrewarddropwindow>.allitems{width:100%}body.portrait #menu>.missionlistwindow>.popuphud,body.portrait #menu>.missionlistwindow>.tabs,body.portrait #menu>.missionlistwindow>.scroll-view,body.portrait #menu>.missionlistwindow>.buttons,body.portrait #menu>.missionlistwindow>.stars{position:relative;left:auto;top:auto;flex:none}body.portrait #start>.startrunmodule>.lbltitle,body.portrait #start>.startrunmodule>.starsprogresswidget,body.portrait #start>.startrunmodule>.lbldescription,body.portrait #start>.startrunmodule>.rewardslayout,body.portrait #start>.startrunmodule>.buttonorange{position:relative;left:auto;top:auto;flex:none}body.portrait #result>.resultstatswindow>.titlelayout,body.portrait #result>.resultstatswindow>.stars,body.portrait #result>.resultstatswindow>.layoutgroup,body.portrait #result>.resultstatswindow>.lbltap{position:relative;left:auto;top:auto;flex:none}body.portrait #reward>.resultrewarddropwindow>.title,body.portrait #reward>.resultrewarddropwindow>.allitems,body.portrait #reward>.resultrewarddropwindow>.buttonslayout{position:relative;left:auto;top:auto;flex:none}#menu,#start{--ui: min(var(--ui-w), var(--ui-h));position:absolute;inset:0;z-index:6;overflow:hidden;background:#000;font-family:Vector UI,Segoe UI,system-ui,sans-serif;color:#fff;user-select:none;pointer-events:none}#menu[hidden],#start[hidden]{display:none}#progressresolve{position:absolute;inset:0;z-index:41;overflow:hidden;pointer-events:auto;user-select:none}#progressresolve[hidden]{display:none}#rateus{--ui: min(var(--ui-w), var(--ui-h));position:absolute;inset:0;z-index:14;overflow:hidden;font-family:Vector UI,Segoe UI,system-ui,sans-serif;user-select:none}#rateus[hidden]{display:none}#adwait{position:absolute;inset:0;z-index:50;pointer-events:auto;display:flex;align-items:center;justify-content:center;background:#09171f99}#adwait[hidden]{display:none}#adwait i{width:48px;height:48px;border-radius:50%;border:5px solid rgba(255,255,255,.25);border-top-color:#fff;animation:adwait-spin .9s linear infinite}@keyframes adwait-spin{to{transform:rotate(360deg)}}#adwait .x{--ui: min(var(--ui-w), var(--ui-h));position:absolute;right:calc(var(--ui) * 24px);top:calc(var(--ui) * 24px);width:calc(var(--ui) * 160px);height:calc(var(--ui) * 160px);border:0;cursor:pointer;font-size:0;background:center / 80% no-repeat url(art/ui/close.webp)}#adwait .x[hidden]{display:none}#devcheat{position:absolute;z-index:7;pointer-events:auto;left:calc(var(--ui) * 32px);bottom:calc(var(--ui) * 24px);border:0;background:none;cursor:pointer;font:inherit;padding:calc(var(--ui) * 12px) calc(var(--ui) * 24px);font-size:calc(var(--ui) * 33px);color:#fff6}#devcheat:hover{color:#fff}#logsdump{position:fixed;inset:0;z-index:99;pointer-events:auto;background:#000c;display:flex;align-items:center;justify-content:center}#logsdump>.logsdump-box{position:relative;display:flex;flex-direction:column;gap:8px;width:min(92vw,900px);height:min(78vh,640px)}#logsdump>.logsdump-box>textarea{flex:1;min-height:0;width:100%;box-sizing:border-box;resize:none;background:#0b0b0b;color:#e6e6e6;border:2px solid #333;border-radius:8px;padding:12px;font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}#logsdump>.logsdump-box>button{align-self:flex-end;cursor:pointer;font:16px/1 system-ui,sans-serif;padding:8px 20px;color:#fff;background:#333;border:0;border-radius:8px}#logsdump>.logsdump-box>button:hover{background:#4a4a4a}#webbtn{position:absolute;z-index:7;pointer-events:auto;right:calc(var(--ui) * 32px);top:calc(var(--ui) * 24px);border:0;cursor:pointer;font:inherit;padding:calc(var(--ui) * 10px) calc(var(--ui) * 22px);font-size:calc(var(--ui) * 30px);color:#fff;background:#0000008c;border-radius:calc(var(--ui) * 8px)}#webbtn:hover{background:#000c}#webbtn[hidden]{display:none}@keyframes drop-fade{0%{opacity:0}to{opacity:1}}@keyframes drop-title{0%{opacity:0;transform:scale(.5)}to{opacity:1;transform:scale(1)}}@keyframes drop-bar{0%{width:0}to{width:calc(var(--ui) * 384px)}}@keyframes drop-one{0%{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1.25)}}@keyframes drop-pop{0%{transform:scale(.4)}to{transform:scale(1)}}@keyframes set-fade-in{0%{opacity:0}to{opacity:1}}#ctl{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:6px;align-items:center;padding:9px 12px;flex-wrap:wrap;border-top:1px solid #ddd8cc;background:#f2efe8}#ctl button,#ctl select{font:inherit;padding:6px 12px;border:1px solid #cdc7ba;border-radius:999px;background:#f7f5f0;color:inherit;cursor:pointer}#ctl button:hover{background:#fff}#ctl button.on{background:#15171b;border-color:#15171b;color:#f7f5f0}#ctl .sep{width:1px;height:22px;background:#ddd8cc;margin:0 3px}#ctl .hint{color:#8b8677;margin-left:auto}#ctl .group{display:flex;gap:6px;align-items:center;flex-wrap:wrap}#mode{display:flex}#mode button{border-radius:0}#mode button+button{border-left:0}#mode button:first-child{border-radius:999px 0 0 999px}#mode button:last-child{border-radius:0 999px 999px 0}body.menu .edit-only{display:none!important}#help{position:fixed;inset:0;z-index:20;display:flex;justify-content:center;padding:40px 20px;background:#15171b66}#help[hidden]{display:none}#help .sheet{position:relative;width:760px;max-width:100%;overflow-y:auto;padding:26px 32px 34px;border-radius:16px;background:#f7f5f0;box-shadow:0 24px 70px #14181c4d;-webkit-user-select:text;user-select:text}#help .close{position:absolute;top:14px;right:16px;padding:4px 10px;border:1px solid #cdc7ba;border-radius:999px;background:#f7f5f0;color:inherit;font:inherit;cursor:pointer}#help .close:hover{background:#fff}#help h1{margin:0 0 4px;font-size:20px}#help h2{margin:26px 0 8px;font-size:15px}#help h2:first-of-type{margin-top:18px}#help p{margin:0 0 8px;color:#45423a;max-width:64ch}#help ul{margin:0 0 8px;padding-left:18px;color:#45423a}#help li{margin:0 0 6px}#help b{color:#15171b}#help .legend{list-style:none;padding:0}#help .legend li{padding-left:24px;text-indent:-24px}#help .sw{display:inline-block;width:13px;height:13px;margin-right:9px;border:1px solid;border-radius:3px;vertical-align:-2px;text-indent:0}#help .tmpl{list-style:none;padding:0}#help .tmpl i{color:#8b8677;font-style:normal;font-variant-numeric:tabular-nums}#help .keys{border-collapse:collapse}#help .keys td{padding:3px 16px 3px 0;color:#45423a;vertical-align:top}#help .keys td:first-child{color:#15171b;white-space:nowrap}.facepick,.trailpick,.heropick{position:fixed;z-index:10;padding:8px;border:1px solid #cdc7ba;border-radius:12px;background:#f7f5f0;box-shadow:0 8px 28px #14181c2e}.facepick[hidden],.trailpick[hidden],.heropick[hidden]{display:none}.facepick .tabs{display:flex;gap:4px;margin-bottom:8px;flex-wrap:wrap}.facepick .tab{font:inherit;padding:4px 10px;border:1px solid #ddd8cc;border-radius:999px;background:none;color:#45423a;cursor:pointer}.facepick .tab:hover{background:#e7e3d9}.facepick .tab.on{background:#15171b;border-color:#15171b;color:#f5f3ed}.facepick .page{display:grid;grid-template-columns:repeat(8,44px);gap:4px}.facepick .page[hidden]{display:none}.facepick .grid{max-height:52vh;overflow-y:auto}.facepick .face{width:44px;height:44px;padding:3px;display:flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:8px;background:#15171b0d;color:#8b8677;font:inherit;cursor:pointer}.facepick .face img{max-width:100%;max-height:100%}.facepick .face:hover{background:#e7e3d9}.facepick .face.on{border-color:#15171b;background:#fff}.facepick .face.nil{font-size:18px}.heropick .hgrid{display:grid;grid-template-columns:repeat(5,78px);gap:4px}.heropick .hero{display:block;width:78px;padding:5px 2px 4px;border:1px solid transparent;border-radius:8px;background:#1b1e23;color:#9aa0a8;font:inherit;cursor:pointer}.heropick .hero img{display:block;width:46px;height:46px;margin:0 auto 2px;object-fit:contain}.heropick .hero span{display:block;font-size:10px;line-height:13px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.heropick .hero:hover{background:#242931;border-color:var(--glow)}.heropick .hero.on{background:#242931;color:#f5f3ed;border-color:var(--glow);box-shadow:0 0 0 2px var(--glow),0 0 0 3px #f7f5f0e6}.trailpick{width:288px}.trailpick .tgrid{display:grid;grid-template-columns:repeat(3,88px);gap:4px;max-height:46vh;overflow-y:auto}.trailpick .tcell{display:block;width:88px;padding:2px 2px 3px;border:1px solid transparent;border-radius:8px;background:#15171b0d;color:#8b8677;font:inherit;cursor:pointer}.trailpick .tcell.dark{background:#1b1e23;color:#9aa0a8}.trailpick .tcell canvas{display:block;width:84px;height:34px}.trailpick .tcell span{display:block;font-size:11px;line-height:14px;text-align:center}.trailpick .tcell:hover{border-color:#cdc7ba}.trailpick .tcell.on{border-color:#15171b;box-shadow:0 0 0 2px #15171b1f}.trailpick .trow{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 4px}.trailpick .chip{font:inherit;font-size:11px;padding:3px 8px;border:1px solid #ddd8cc;border-radius:999px;background:none;color:#45423a;cursor:pointer}.trailpick .chip:hover:not(:disabled){background:#e7e3d9}.trailpick .chip.on{background:#15171b;border-color:#15171b;color:#f5f3ed}.trailpick .chip:disabled{opacity:.35;cursor:default}.trailpick .tune{display:flex;align-items:center;gap:8px;padding:1px 2px}.trailpick .tune span{width:62px;font-size:11px;color:#8b8677}.trailpick .tune input{flex:1;width:auto}
+</style>
+  <!-- NO TAG FOR THE TRANSFER BUNDLE `art/ui/meta-gen.css` HERE, AND THAT IS DELIBERATE.
+       An unconditional one stood here until 20.08.2026 and came back by merge 24.08.2026
+       (34c4c56d); the price was measured 08.09.2026 — 91.6 KB over the wire on EVERY first
+       load plus 2.2 MB of bundle in the delivery folder, which the builder carried because
+       it reads exactly such an `href` as a live link. Since #132 the bundle has no reader
+       at all and the builder REFUSES a build that names it. Guard:
+       tests/first-load-guards.test.mjs. -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../builds/vector-3d/node_modules/three/build/three.module.js",
+        "three/addons/": "../builds/vector-3d/node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body class="edit game">
+  <!--
+    GAME VIEW IS TURNED ON BEFORE THE MODULE, not after: `level.js` is a module and runs
+    deferred, so the page shows the editor first (measured 30.08.2026 from the dev console:
+    editor visible from 18 ms to 234 ms). A built deployment prints the class and the title
+    by the builder; here the same fix, driven by the page address.
+    The key list is exactly the one `level.js` computes GAME from.
+  -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search);
+      // html carries body's `game` for `html.game`: WebView 106 has no :has() (docs/specs/old-webview.md).
+      if (document.body.classList.contains('game')) document.documentElement.classList.add('game');
+      if (!(q.has('web') || q.has('meta') || q.has('run') || q.get('video'))) return;
+      document.body.classList.add('game');
+      document.documentElement.classList.add('game');
+      document.title = 'Vector';
+      // LOADING CURTAIN THROUGH THE SAME EARLY ENTRY AS IN THE DEPLOYED BUILD. `level.js` raises
+      // both the page curtain (`#boot`) and the redesign screen over it, but arrives with its
+      // whole import tree, 126 files and 2.9 MB, so on a dev address the curtain came up only at
+      // 349 ms and the redesign screen at 528 ms (measured 01.09.2026). The deployment builder
+      // prints a separate `web-loading-boot.js` entry into the head, three modules instead of
+      // 126; here the same entry by page address. `level.js` then takes the raised curtain
+      // through `globalThis.VECTOR_SHUTTER` instead of building a second one.
+      //
+      // Only for `?web=1`: this screen belongs to the WEB view (WEB in `level.js`), while meta
+      // and the editor run keep their former page curtain.
+      if (q.has('web')) {
+        var tag = document.createElement('script');
+        tag.type = 'module';
+        tag.src = 'web-loading-boot.js';
+        document.head.appendChild(tag);
+      }
+    }());
+  </script>
+  <div id="app">
+    <div id="view">
+      <canvas id="stage"></canvas>
+      <canvas id="stage3d"></canvas>
+      <div id="hud"></div>
+      <div id="meshangle" aria-label="Параметры 2.5D камеры">
+        <span class="name">2.5D SPATIAL POSE RAIL</span>
+        <span>YAW</span><span class="dial" aria-hidden="true"></span><b id="meshYaw">—</b>
+        <span>PITCH</span><b id="meshPitch">—</b>
+        <span>TARGET</span><b id="meshTarget">—</b>
+        <span>PROJ</span><b id="meshProjection">—</b>
+        <span>DIST</span><b id="meshDistance">—</b>
+        <span>ZONE</span><b id="meshZone" class="zone">—</b>
+      </div>
+
+      <!--
+        Run HUD arrives from the prefab by machine (`Elements/GamePlayHud`, a row in
+        `gen_bundle.MAP`): the node is empty, `level-hud.js` clones the template into it the way
+        the engine clones a prefab.
+      -->
+      <div id="game" class="play-only"></div>
+
+      <!--
+        Buttons the game HUD does NOT have. They are not part of the transfer, so they live in a
+        separate node: `#game` must stay machine-made in full.
+        Sound: `ButtonSound` sits in the game settings, and the prototype has none. Placement and
+        dark spot are taken from `ButtonPause` (hit area 205, `glow` #09171f at 20%, size 128);
+        icons are the game `icon_Sound`/`icon_Sound_Off`, each in its own file.
+        Clip recording does not exist in Vector at all and has no icon in `UI/Sprites/Icons`, so
+        it is drawn here, an agreed exception (see skill `vector-ui`).
+        `pauseBtn` and `retryBtn` are EMPTY anchors: `level.js` binds handlers by id at load time
+        while the template arrives by `fetch` later, so the nodes stay here and `level-hud.js`
+        forwards the press onto them from the machine-made area.
+        `data-not-in-game` marks for the live check that a page node lies over the machine-made
+        screen ON PURPOSE.
+      -->
+      <div id="sysbtns" class="play-only" data-not-in-game>
+        <button id="pauseBtn" hidden></button>
+        <button id="retryBtn" hidden></button>
+        <!--
+          `markSound` in `level.js` sets the label from the dictionary: it depends on the sound
+          state, and the state lives in code. The image `alt` is empty on purpose, otherwise a
+          screen reader would read both the button label and the icon name.
+        -->
+        <button id="mute" class="sys"><img src="art/ui/sound.webp" alt=""></button>
+        <button id="recBtn" class="sys">
+          <svg viewBox="0 0 128 128" aria-hidden="true">
+            <path class="cam" d="M24 42h50a10 10 0 0 1 10 10v24a10 10 0 0 1-10 10H24a10 10 0 0 1-10-10V52a10 10 0 0 1 10-10z"></path>
+            <path class="cam" d="M92 58l22-13v38l-22-13z"></path>
+            <circle class="eye" cx="40" cy="64" r="11"></circle>
+            <path class="ban" d="M26 28 L106 100" stroke="#09171f" stroke-width="15" fill="none"></path>
+            <path class="ban" d="M26 28 L106 100" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"></path>
+          </svg>
+          <span class="time"></span>
+        </button>
+      </div>
+
+      <!--
+        HIGHLIGHTS OF THE RUN JUST PLAYED (`highlights.js`), a debug button: it appears when
+        the run is over and rebuilds it out of its own presses into a film of its moments.
+        Key `B` does the same thing.
+        It is deliberately NOT part of the result screen: that screen arrives from the Unity
+        prefab by machine (skill `vector-ui-transfer`) and nothing is added to it by hand.
+        Hence a separate node with `data-not-in-game` — a page node over the machine-made
+        screen, on purpose — and a plainly debug look, so it is not taken for the game.
+      -->
+      <button id="hlBtn" hidden data-not-in-game>ХАЙЛАЙТЫ</button>
+
+      <!--
+        Control pad: five buttons as in GameplayControls. Up and down are always shown, nobody
+        dims them; left, right and trick stay invisible (class `dim`) until a level zone asks.
+        Layers inside a button follow the ControlButton order.
+      -->
+      <!--
+        Frame quarters these numbers are anchored to in the scene are moved out into `--pad-l` and
+        `--pad-r`: in portrait the groups shift to the screen edges while the prefab numbers stay
+        untouched (see the `body.portrait #pad` rule).
+      -->
+      <div id="pad" class="play-only">
+        <button class="btn dim" data-k="Left"
+                style="left: calc(var(--pad-l) - var(--ui) * 364px); bottom: calc(var(--ui) * 256px)">
+          <i class="icon"></i><i class="ring"></i>
+        </button>
+        <button class="btn dim" data-k="Right"
+                style="left: calc(var(--pad-l) + var(--ui) * 55px); bottom: calc(var(--ui) * 256px)">
+          <i class="icon"></i><i class="ring"></i>
+        </button>
+        <button class="btn dim trick" id="trick" data-k="Trick"
+                style="left: calc(var(--pad-l) - var(--ui) * 155px); bottom: calc(var(--ui) * 582px)">
+          <i class="fill"></i><img class="icon" src="art/ui/trick.webp" alt=""><i class="glow"></i><i class="ring"></i>
+        </button>
+        <button class="btn" data-k="Down"
+                style="left: calc(var(--pad-r) - var(--ui) * 45.49px); bottom: calc(var(--ui) * 256px)">
+          <i class="icon"></i><i class="ring"></i>
+        </button>
+        <button class="btn" data-k="Up"
+                style="left: calc(var(--pad-r) + var(--ui) * 359px); bottom: calc(var(--ui) * 256px)">
+          <i class="icon"></i><i class="ring"></i>
+        </button>
+      </div>
+
+      <!--
+        Help-zone tutorial hint: dark sheet, two lines and a hand crawling towards the key asked
+        for. While it hangs the run goes ten times slower, and after leaving the zone it stops.
+      -->
+      <!-- Full-screen message from the level (`MessageOnScreen`), e.g. the you-fell-behind line. -->
+      <div id="screen-msg" class="play-only" hidden></div>
+      <div id="tutor" class="play-only" hidden>
+        <div class="text"></div>
+        <!--
+          Glyph of the button being asked for (on-screen buttons mode only). Empty on purpose:
+          `tutorial.js` fills it from the PAD itself, so no second copy of the arrow appears.
+        -->
+        <div class="glyph"></div>
+        <div class="hand"><div class="track"></div></div>
+        <!--
+          Keyboard: a pair of caps with a separator, the game key (W, S, A, D, Q from
+          `KeyMappingProvider`) and the one the prototype hands out. The separator word is set by
+          `tutorial.js` from the dictionary: in the markup it stayed Russian on an English screen.
+        -->
+        <div class="keys">
+          <div class="cap"><span></span></div><div class="or"></div><div class="cap"><span></span></div>
+        </div>
+      </div>
+
+      <!--
+        Cutscene timeline. A dock, not a mode: the level stays on screen in full and the scene
+        time slides in from below, one track per actor. Track names on the left, beat plates on
+        the right: solid ones stand at the assigned time, hollow ones at the measured playback,
+        dashed ones are not measured at all. Parsing in level-cuts.js.
+      -->
+      <!--
+        Cutscene playback window: a phone screen with a pad under it. Step buttons flank play and
+        are drawn as arrows WITH A BAR, meaning up to the frame rather than rewind.
+      -->
+      <div id="cutplay" hidden>
+        <canvas class="screen"></canvas>
+        <div class="bar">
+          <button class="stepb" title="Кадр назад">|&#9664;</button>
+          <button class="go" title="Пуск и пауза">&#9654; Показ</button>
+          <button class="stepf" title="Кадр вперёд">&#9654;|</button>
+          <span class="clock"></span>
+          <button class="stop" title="Закрыть показ">&#9632;</button>
+        </div>
+      </div>
+      <div id="cuts" hidden>
+        <div class="bar">
+          <span class="cap">Сцена</span>
+          <select class="pick"></select>
+          <button class="play" title="Поставить героя в сцену и сыграть её целиком">▶ Показ</button>
+          <!--
+            Frame step, back and forward. Visible only on pause: while running they mean nothing, the
+            frame changes anyway. Single arrows, because a double arrow everywhere means to the end.
+          -->
+          <button class="stepb" title="Кадр назад" hidden>◂</button>
+          <button class="stepf" title="Кадр вперёд" hidden>▸</button>
+          <button class="stop" title="Остановить показ">⏹</button>
+          <span class="sep"></span>
+          <select class="add">
+            <option value="">+ такт…</option>
+            <option value="anim">анимация героя</option>
+            <option value="modelAnim">анимация модели</option>
+            <option value="spawn">выход лица</option>
+            <option value="camera">камера</option>
+            <option value="control">управление</option>
+            <option value="sound">звук</option>
+            <option value="message">надпись</option>
+            <option value="press">клавиша</option>
+            <option value="end">конец забега</option>
+          </select>
+          <button class="zoom-out" title="Растянуть время">−</button>
+          <button class="zoom-in" title="Сжать время">+</button>
+          <span class="clock"></span>
+          <button class="save">Сохранить</button>
+        </div>
+        <div class="grid">
+          <div class="head"></div>
+          <div class="scroll">
+            <div class="ruler"></div>
+            <div class="tracks"></div>
+          </div>
+          <div class="props" hidden></div>
+        </div>
+        <div class="info"></div>
+      </div>
+
+      <!--
+        Animation library: what to fill an animation or model animation beat with. Game names are
+        machine-made and show neither the pose nor where the character travels, so the list
+        carries a live preview drawn by the same `paintBody` as the scene.
+      -->
+      <div id="cutlib" hidden>
+        <div class="card">
+          <button class="x" title="Закрыть">✕</button>
+          <h3>Библиотека анимаций</h3>
+          <div class="who"></div>
+          <div class="row">
+            <input class="find" type="search" placeholder="поиск по имени…">
+            <label class="all"><input type="checkbox"> показать все</label>
+          </div>
+          <div class="sift"></div>
+          <div class="cols">
+            <div class="list"></div>
+            <div class="side">
+              <canvas class="prev" width="300" height="220"></canvas>
+              <div class="meta"></div>
+              <div class="row">
+                <label>кадр <input class="frame" type="number" value="0" step="1"></label>
+                <button class="take">Взять в такт</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tip" class="edit-only" hidden></div>
+      <div id="inspect" class="edit-only" hidden><button class="x">✕</button><div class="body"></div></div>
+      <!--
+        Run result screen and the star reward window arrive from the prefabs by machine
+        (`Modules/ResultStatsWindow`, `Modules/ResultRewardDropWindow`): the nodes are empty and
+        `level-hud.js` clones the templates into them.
+      -->
+      <div id="result" class="play-only" hidden></div>
+      <div id="reward" class="play-only" hidden></div>
+      <!--
+        Prototype actions over the result: the game closes the window by a press anywhere, and
+        retry, levels and back-to-editor are not its buttons. `data-not-in-game` tells the live
+        check the node lies over the machine-made screen on purpose: these buttons have no prefab
+        and cannot have one.
+      -->
+      <div id="resultbtns" class="play-only" data-not-in-game hidden></div>
+      <!--
+        Pause is `UI/Prefabs/Popups/PausePopup`: a window over the stopped run showing the level
+        name and what has been collected so far, plus a continue button. No stars in it: the run
+        is not over.
+      -->
+      <div id="pause" class="play-only" hidden><div class="card"></div></div>
+
+      <!--
+        Level select is MissionListWindow. No markup here: the window frame, the chapter page
+        (`Items/LevelSelectItem`) and the level tile (`Lobby/LevelSmallComponent`) arrive from the
+        prefabs by machine (`tools/prefab2ui.py` -> `tools/gen_bundle.py` ->
+        `art/ui/meta-gen.html`) and `level-menu.js` clones them like the engine clones a prefab.
+        Pages and tiles are built by code in the game (`LevelCollectionControl`,
+        `LevelItemControl`), so each is its own template.
+      
+        An empty node is not forgetfulness: any markup here diverges from the game and
+        `py tools/uicheck.py --empty` fails on it. The same holds for every empty node below.
+      -->
+      <div id="menu" hidden></div>
+
+      <!--
+        Level start is StartRunModule. No markup here either: the window frame and the star reward
+        plate (`Rewards/DropCurrencyReward` in states `RewardShowcase`/`RewardShowcaseTaken`, the
+        same prefab as in the drop window) arrive from the prefabs; `level-menu.js` shows them.
+      -->
+      <div id="start" hidden></div>
+
+      <!--
+        Progress choice, raised by the synchronisation when the server holds a progress other
+        than this device's (docs/specs/player-profile-meta-client.md, "Контракт синхронизации").
+        `player-profile-ui.js` mounts the redesign window and its confirmation here.
+      -->
+      <div id="progressresolve" hidden></div>
+      <div id="rateus" hidden></div>
+      <div id="adwait" hidden><i></i><button class="x" hidden></button></div>
+
+      <!--
+        Loading curtain. It stands IN THE MARKUP rather than being built by code because it is
+        needed EARLIER than the code, before the thirty scene modules arrive. The game deployment
+        builder strips its `hidden`, so it, not the editor panel, is the first thing the browser
+        paints.
+        Node order is the draw order in the `Preloader` prefab: art, logo, then `ProgressHolder`
+        with the bar, the percent and the caption.
+      -->
+      <div id="boot">
+        <div class="art"></div>
+        <div class="logo"></div>
+        <div class="bar"><i><span></span></i></div>
+        <p class="pct">0%</p>
+        <p class="what" hidden></p>
+      </div>
+
+      <!--
+        Deployment corner button (`setBtn`). The game has no such button and cannot: there the app
+        is fullscreen anyway and the input type is asked once at first start. In a phone browser
+        the address bar on top and the gesture bar below keep eating the very height the whole
+        frame is computed from (`GAME_H`), so it is needed CONSTANTLY.
+        Right corner: the run keeps the HUD system buttons on the left (pause, sound, record,
+        retry) and the lobby keeps the currency counters there.
+      
+        NO `title` IN THE MARKUP ON PURPOSE. It stood in Russian and stayed Russian on an English
+        screen, the same bilingualism found in the pause (complaint 20.08.2026). `level.js` now
+        sets it from the dictionary (`web-words.js`, key `prefs.button`) along with `aria-label`.
+      -->
+      <div id="gsys" hidden>
+        <button id="setBtn">
+          <img src="art/ui/gear.webp" alt="">
+        </button>
+        <!-- Quitting the game -- only under the desktop wrapper: `hidden` is taken
+             off by `level.js` BY THE PRESENCE OF THE BRIDGE, not by a build flag
+             (spec docs/specs/steam-build.md, «Кнопка „Выход“»). -->
+        <button id="exitBtn" hidden>
+          <svg viewBox="0 0 128 128" aria-hidden="true">
+            <path class="glyph" d="M52 22H24v84h28"></path>
+            <path class="glyph" d="M56 64h48M86 46l18 18-18 18"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!--
+        RUN settings. The game's own `SettingsModule` cannot stand in for this panel, and not
+        by forgetfulness:
+      
+          * it has no header of its own, no cross and no `popupHud`: in the game it is left
+            through the permanent top bar, and the run has no bar, so the player would be locked;
+          * it is a module that REPLACES the screen behind it, not a float over the run;
+            covering a live run with it would interrupt the run.
+      
+        Hence a fork, not two views of one setting. The panel repeats the game `OptionsWindow`:
+        a titled row and a set of mutually exclusive buttons with one lit. Three input ways: keys
+        (PC build), swipe (`InputType.Touch`) and on-screen buttons (`InputType.HudControls`); the
+        last two are the game `GameplayInputType` switch, which is what the machine screen shows.
+      -->
+      <!--
+        All labels of this window are set by `optionsWords()` in level.js from the dictionary
+        `web-words.js`: a platform player sees the window, and everything a player sees speaks
+        their language. The markup holds the frame only.
+      -->
+      <div id="opts" hidden>
+        <div class="card">
+          <button class="x" title="Закрыть"></button>
+          <h3></h3>
+          <p class="row"></p>
+          <div class="pick" id="inputPick">
+            <button data-i="keys"></button>
+            <button data-i="swipe"></button>
+            <button data-i="pad"></button>
+          </div>
+          <p class="note"></p>
+        </div>
+      </div>
+    </div>
+    <div id="ctl">
+      <span id="mode">
+        <button id="mEdit" class="on">Редактор</button>
+        <button id="mMenu">Уровни</button>
+        <button id="mPlay">Игра</button>
+      </span>
+      <select id="level"></select>
+      <!--
+        Skin is not an editor setting: swapped assets show in the game too, so the button lives
+        outside the mode groups.
+      -->
+      <button id="skinBtn">Шкура: база</button>
+      <!--
+        Respawns are outside the groups for the same reason: this is the only markup deliberately
+        visible IN THE RUN TOO. The question it answers, where will I be thrown back to, is asked
+        while running rather than over a static map. It also enables key C, a jump to the nearest
+        point, without which checking a piece of the level costs a full run up to it. Details at
+        `drawRespawns` in level.js.
+      -->
+      <button id="resp">Респавны</button>
+
+      <span class="group edit-only">
+        <span class="sep"></span>
+        <button id="geom">Геометрия</button>
+        <button id="trig">Триггеры</button>
+        <button id="zones">Зоны</button>
+        <button id="spawns">Спавны</button>
+        <button id="cutsBtn">Катсцены</button>
+        <button id="fit">Весь уровень</button>
+        <!--
+          Player's-eye view: game zoom, phone frame, markup off. Answers how a given spot looks in
+          the game without running to it.
+        -->
+        <button id="eye">Как в игре</button>
+        <span class="sep"></span>
+        <button id="hero">Герой: из уровня</button>
+        <button id="face">Лицо: нет</button>
+        <button id="trail">Трейл: нет</button>
+        <button id="d3">3D</button>
+      </span>
+
+      <span class="group play-only">
+        <span class="sep"></span>
+        <button id="again">Заново</button>
+        <button id="auto">Бот</button>
+        <button id="hunter">Охотник</button>
+        <button id="sound">Звук</button>
+        <!--
+          Input way: keyboard (the PC build of the game), swipe or on-screen buttons (both of them
+          the `InputType` setting in the game).
+        -->
+        <button id="padBtn">Клавиши</button>
+      </span>
+
+      <span class="sep"></span>
+      <button id="helpBtn">Справка</button>
+      <span class="hint" id="hint"></span>
+    </div>
+  </div>
+
+  <div id="help" hidden>
+    <div class="sheet">
+      <button class="close">Закрыть</button>
+      <h1>Уровень Vector: редактор и игра</h1>
+      <div class="doc"></div>
+    </div>
+  </div>
+
+<script>
+      // Собрано tools/webbuild.mjs движка — см. vector-anim/level.js.
+      window.VECTOR_GAME = true;          // сцена без редактора
+      window.VECTOR_CLIPS = 'clips/';     // дампы движений лежат рядом
+      window.VECTOR_CLIP_PACK = 'clips/all.json';  // и пачками, одним махом
+      window.VECTOR_MOVES_STAMP = "4682c1d9cf39a30ca01f78f153c0eeb69a47a69a";  // move tables a player level's packs record must match
+      window.VECTOR_WEB = true;  // derived from edition, not a config flag
+      window.VECTOR_NO_FRAME = true;  // из build.json ("flags")
+      window.VECTOR_EDITION = "free";  // from build.json ("edition")
+      window.VECTOR_FEATURES = {"editor":false,"showcase":false,"multiplayer":false,"account":true,"cloudSave":true,"iap":true,"ads":true,"promotions":true,"heroEvents":true,"heroTrails":true,"hardMode":true,"extraHeroes":true,"starPayout":true,"chest":true,"premiumBonus":false,"introVideo":false};  // expanded against product.json and the build type
+      window.VECTOR_HEROES = ["Default","hunter","Shadow","AL","Miki","GasMask","Sakura","Spirit","NickPro","Noir","SFMAY","NP","Nekkifest","Pyramids","HeroSantaNY"];  // hero roster, expanded against product.json (spec 5.8)
+      window.VECTOR_STORE = {"android":"com.nekki.vector.unlock","ios":"com.nekki.vector.iphone.free.unlock","site":"com.nekki.vector.web.unlock","price":"$4.99"};  // from product.json
+      window.VECTOR_PLATFORM = "site";  // чей зал: аналитика режет числа по нему
+      window.VECTOR_BUILD = "vector-site";  // какая из наших сборок
+      window.VECTOR_SIM = "de85231019532901cc8148b128b6b04aedf977edf8538b5d488fcf0a0e4feeaf";
+      window.VECTOR_RELEASE = "552bdd0e";  // коммит, из которого собрано
+      window.VECTOR_APP_VERSION = "3.1.0";  // configs/remote/app.json currentVersion
+      window.VECTOR_POSTHOG_KEY = "phc_zVVzdg8TYWTjPiCFJKmF4wDu6as97F2BXmXAGFLKpUDZ";  // из окружения сборки
+      window.VECTOR_PGADS_CLID = "p_86ddf0b5-d8f6-4bb9-8738-234e9e3629c6";  // из окружения сборки: ключ партнёра Playgama Ad
+      window.VECTOR_META_URL = "https://vector.nekki.com/meta";  // meta server: env "prod", address from configs/env/.env.prod
+      window.VECTOR_ROOMS_URL = "https://vector.game";  // rooms server: env "prod", address from process environment
+      window.VECTOR_META_ENV = "prod";
+      window.VECTOR_REMOTE_CONFIG = "site-free";
+      window.VECTOR_REMOTE_CONFIG_ENV = "prod";
+      window.VECTOR_REMOTE_CONFIG_LINE = "3.1.0";
+      window.VECTOR_WEB_SALE = true;  // VECTOR_WEB_SALE of configs/env: the Full screen sells on the site
+      window.VECTOR_NEKKI_ID = true;  // Nekki ID through the site worker (build.json "nekkiId")
+      // Работника кэша в этой выливке нет — build.json ("sw": false):
+      // хостинг платформы кэширует сам, а перезагрузка страницы по смене
+      // работника внутри чужого фрейма выглядит поломкой игры.
+    </script>
+    <script type="module" src="level.js"></script>
+</body>
+</html>

@@ -1,0 +1,461 @@
+{
+ "boosterAlias": {
+  "CHECK_POINT": "booster_check_point",
+  "COIN": "booster_coin",
+  "MAGNET": "booster_magnet",
+  "RESURRECTION": "booster_resurrection",
+  "SHOCKER": "booster_shocker"
+ },
+ "boosters": [
+  "boost-CHECK_POINT",
+  "boost-CHECK_POINT-incline",
+  "boost-COIN",
+  "boost-COIN-incline",
+  "boost-MAGNET",
+  "boost-MAGNET-incline",
+  "boost-RESURRECTION",
+  "boost-RESURRECTION-incline",
+  "boost-SHOCKER",
+  "boost-SHOCKER-incline"
+ ],
+ "componentSize": {
+  "BoosterReward": 500,
+  "CurrencyReward": 500,
+  "CurrencyRoadmap": 500,
+  "FreeOffer": 570,
+  "FreeOfferWide": 830,
+  "HugeGameModeItem": 742,
+  "HugeShopChainOffer": 742,
+  "HugeShopDynamicOffer": 742,
+  "HugeShopOffer": 830,
+  "LevelSmall": 500,
+  "Milestone": 40,
+  "MoreGamesOffer": 744,
+  "OfferWall": 830,
+  "PremiumOffer": 742,
+  "Progress": 688,
+  "Separator": 208,
+  "ShopOffer": 742,
+  "SpecialHeroOffer": 830
+ },
+ "currency": {
+  "COIN": {
+   "alias": "coins",
+   "big": "#ebc354",
+   "bigIcon": "Currency/icon_currency_coin",
+   "icon": "Currency/icon_Coin",
+   "priceBg": "#ad8c31",
+   "priceFrame": "#d6b24d",
+   "small": "#857445"
+  },
+  "CREDIT": {
+   "alias": "credits",
+   "big": "#a554eb",
+   "bigIcon": "Currency/icon_currency_credit",
+   "icon": "Currency/icon_Credit",
+   "priceBg": "#8846c2",
+   "priceFrame": "#a95eeb",
+   "small": "#775099"
+  },
+  "LAB_KEY": {
+   "alias": "keys",
+   "big": "#ff5c5c",
+   "bigIcon": "Currency/icon_currency_keys",
+   "icon": "Currency/icon_Lab_keys",
+   "priceBg": "#eb4b4b",
+   "priceFrame": "#ff7070",
+   "small": "#995050"
+  }
+ },
+ "drop": {
+  "1": {
+   "beam": "#ffce85",
+   "glow": "#ffa85c",
+   "icon": "Icons/icon_level_day",
+   "unlockItemGlow": "#ffdead"
+  },
+  "2": {
+   "beam": "#ffce85",
+   "glow": "#ffa85c",
+   "icon": "Icons/icon_construction",
+   "unlockItemGlow": "#ffdead"
+  },
+  "3": {
+   "beam": "#ffff5c",
+   "glow": "#ffe747",
+   "icon": "Icons/icon_hardmode",
+   "unlockItemGlow": "#ffffad"
+  },
+  "4": {
+   "beam": "#bcff70",
+   "glow": "#91ff47",
+   "icon": "Icons/icon_techpark",
+   "unlockItemGlow": "#d9ffad"
+  },
+  "5": {
+   "beam": "#5cc9ff",
+   "glow": "#47a9ff",
+   "icon": "Drop/chest_big",
+   "unlockItemGlow": "#ade4ff"
+  },
+  "6": {
+   "beam": "#fcd6ff",
+   "glow": "#dcabe0",
+   "icon": "Icons/icon_construction",
+   "unlockItemGlow": "#fcd6ff"
+  },
+  "8": {
+   "beam": "#ffdaa1",
+   "glow": "#ffb647",
+   "icon": "Icons/icon_techpark",
+   "unlockItemGlow": "#ffdaa1"
+  }
+ },
+ "feature": {
+  "1": {
+   "alias": "level_day",
+   "bg": null,
+   "fx": "#ffb647",
+   "icon": "Icons/icon_level_day",
+   "name": "LEVEL_DAY",
+   "particle": "#ffd08a"
+  },
+  "2": {
+   "alias": "second_location",
+   "bg": "Roadmap/location_construction",
+   "fx": "#ffb647",
+   "icon": "Icons/icon_construction",
+   "name": "SECOND_LOCATION",
+   "particle": "#000000"
+  },
+  "3": {
+   "alias": "hardmode",
+   "bg": null,
+   "fx": "#ffef85",
+   "icon": "Icons/icon_hardmode",
+   "name": "HARDMODE",
+   "particle": "#ffef85"
+  },
+  "4": {
+   "alias": "third_location",
+   "bg": "Roadmap/location_techpark",
+   "fx": "#c6ff85",
+   "icon": "Icons/icon_techpark",
+   "name": "THIRD_LOCATION",
+   "particle": "#000000"
+  },
+  "5": {
+   "alias": "chest",
+   "bg": null,
+   "fx": "#c6ff85",
+   "icon": "Icons/icon_chest",
+   "name": "CHEST_IN_LOBBY",
+   "particle": "#000000"
+  },
+  "6": {
+   "alias": "second_location",
+   "bg": "Roadmap/location_construction_hm",
+   "fx": "#f585ff",
+   "icon": "Icons/icon_construction",
+   "name": "HARDMODE_SECOND",
+   "particle": "#fcd6ff"
+  },
+  "8": {
+   "alias": "third_location",
+   "bg": "Roadmap/location_techpark_hm",
+   "fx": "#ffb647",
+   "icon": "Icons/icon_techpark",
+   "name": "HARDMODE_THIRD",
+   "particle": "#ffdaa1"
+  }
+ },
+ "labDetailsOrder": [
+  "details_coins",
+  "details_credits",
+  "details_booster_shocker",
+  "details_booster_magnet",
+  "details_booster_coin",
+  "details_booster_check_point",
+  "details_booster_resurrection",
+  "details_Runner",
+  "details_Hunter",
+  "details_Micki",
+  "details_Mask",
+  "details_Android_Lady",
+  "details_Dancer",
+  "details_Spirit",
+  "details_NickPro",
+  "details_noir",
+  "details_may",
+  "details_NP",
+  "details_Nekkifest",
+  "details_Pyramidhero",
+  "details_HeroSantaNY"
+ ],
+ "levelTabs": [
+  {
+   "alias": "first_location",
+   "icon": "icon_downtown",
+   "location": "DOWNTOWN",
+   "node": "downtowntab"
+  },
+  {
+   "alias": "second_location",
+   "icon": "icon_construction",
+   "location": "CONSTRUCTION",
+   "node": "constructiontab"
+  },
+  {
+   "alias": "third_location",
+   "icon": "icon_techpark",
+   "location": "TECHPARK",
+   "node": "techparktab"
+  },
+  {
+   "alias": "comming_soon",
+   "icon": "icon_coming_soon_128",
+   "location": "COMINGSOON",
+   "node": "comingsoontab"
+  }
+ ],
+ "locationType": {
+  "0": "DOWNTOWN",
+  "1": "CONSTRUCTION",
+  "2": "TECHPARK",
+  "3": "COMINGSOON"
+ },
+ "shop": {
+  "sectionAlias": {
+   "BOOSTERS": "booster_selection_header",
+   "COIN": "coins",
+   "CREDITS": "credits",
+   "HEROES": "heroes_shop",
+   "KEYS": "keys_shop",
+   "MOREGAMES": "more_games",
+   "OFFERS": "offers",
+   "free": "button_label_free"
+  },
+  "titleColor": {
+   "booster": {
+    "CHECK_POINT": "#ffffff",
+    "COIN": "#ffffff",
+    "MAGNET": "#ffffff",
+    "RESURRECTION": "#ffffff",
+    "SHOCKER": "#ffffff"
+   },
+   "currency": {
+    "COIN": "#ffeda3",
+    "CREDIT": "#f7d6ff",
+    "LAB_KEY": "#ffc5c2"
+   }
+  }
+ },
+ "social": [
+  {
+   "bgColor": "#4467B8",
+   "icon": "Icons/icon_SOCIAL_FACEBOOK",
+   "showState": "ALL",
+   "type": "FACEBOOK",
+   "url": "https://m.facebook.com/VectorTheGame"
+  },
+  {
+   "bgColor": "#181818",
+   "icon": "Icons/icon_SOCIAL_TWITTER",
+   "showState": "ALL",
+   "type": "TWITTER",
+   "url": "https://mobile.twitter.com/VectorTheGame"
+  },
+  {
+   "bgColor": "#FF0000",
+   "icon": "Icons/icon_SOCIAL_YOUTUBE",
+   "showState": "ACCOUNT_SETTINGS",
+   "type": "YOUTUBE",
+   "url": "https://www.youtube.com/channel/UCDWgk"
+  },
+  {
+   "bgColor": "#181818",
+   "icon": "Icons/icon_SOCIAL_TIKTOK",
+   "showState": "ACCOUNT_SETTINGS",
+   "type": "TIKTOK",
+   "url": "https://www.tiktok.com/@vector_the_game"
+  },
+  {
+   "bgColor": "#5181B8",
+   "icon": "Icons/icon_SOCIAL_VK",
+   "showState": "ALL",
+   "type": "VK",
+   "url": "https://vk.com/vectorthegame"
+  },
+  {
+   "bgColor": "#5863F5",
+   "icon": "Icons/icon_SOCIAL_DISCORD",
+   "showState": "ALL",
+   "type": "DISCORD",
+   "url": "https://discord.gg/sNsnb3C4qv"
+  },
+  {
+   "bgColor": "#0088CC",
+   "icon": "Icons/icon_SOCIAL_TELEGRAM",
+   "showState": "ACCOUNT_SETTINGS",
+   "type": "TELEGRAM",
+   "url": "https://t.me/VectorTheGame"
+  }
+ ],
+ "soundType": [
+  "birds1",
+  "birds2",
+  "birds3",
+  "body_wall_edge",
+  "bodyfall1",
+  "bodyfall2",
+  "bonus_pickup",
+  "cash_register",
+  "coil",
+  "crack_body",
+  "crack_bones",
+  "cs_technopar_footslide",
+  "cs_tehnopark_crash",
+  "cs_tehnopark_wind",
+  "door_close",
+  "drop_chair1",
+  "enemy_charge",
+  "enemy_discharge",
+  "flying_body",
+  "glass_break",
+  "glass_item_drop1",
+  "glass_item_drop2",
+  "glass_item_drop3",
+  "hands1",
+  "hands2",
+  "hands_edge",
+  "hit_body",
+  "hit_chair1",
+  "hit_head",
+  "hit_legs",
+  "landing_foot",
+  "landing_hard",
+  "landing_light",
+  "landing_light1",
+  "landing_light2",
+  "landing_light3",
+  "lift_cover",
+  "m_breath_calm",
+  "m_hit1",
+  "m_hit2",
+  "m_jump1",
+  "m_jump2",
+  "m_jump3",
+  "m_jump4",
+  "papers1",
+  "papers2",
+  "roll1",
+  "roll2",
+  "roll3",
+  "rotation1",
+  "rotation2",
+  "shoot",
+  "slide_long",
+  "slide_short",
+  "slide_slope",
+  "step1",
+  "step2",
+  "step3",
+  "step4",
+  "sweep1",
+  "sweep2",
+  "sweep3",
+  "sweep4",
+  "trick_activate",
+  "truckDTcs02",
+  "ui_button_big_release",
+  "ui_button_big_toggle",
+  "ui_button_round_toggle",
+  "ui_button_square_toggle",
+  "ui_click",
+  "ui_window_options",
+  "ui_window_profile",
+  "ui_window_shop",
+  "wall_feet",
+  "wall_feet_slide",
+  "capsule_opening",
+  "loot",
+  "revive",
+  "run_activate"
+ ],
+ "url": {
+  "PrivacyPolicy": "https://nekki.com/privacy.php",
+  "TermsOfUse": "https://nekki.com/en/legal/license_agreement/"
+ },
+ "vfxView": {
+  "1": {
+   "0": "None",
+   "1": "Default",
+   "2": "Default-2"
+  },
+  "10": {
+   "0": "None",
+   "1": "Noir",
+   "2": "Noir-2"
+  },
+  "11": {
+   "0": "None",
+   "1": "SFMAY",
+   "2": "SFMAY-2"
+  },
+  "12": {
+   "0": "None",
+   "1": "NP",
+   "2": "NP-2"
+  },
+  "13": {
+   "0": "None",
+   "1": "Nekkifest",
+   "2": "Nekkifest-2"
+  },
+  "14": {
+   "0": "None",
+   "1": "Pyramids",
+   "2": "Pyramids-2"
+  },
+  "15": {
+   "0": "None",
+   "1": "HeroSantaNY",
+   "2": "HeroSantaNY-2"
+  },
+  "2": {
+   "0": "None",
+   "1": "Hunter"
+  },
+  "3": {
+   "0": "None",
+   "1": "Shadow"
+  },
+  "4": {
+   "0": "None",
+   "1": "Android"
+  },
+  "5": {
+   "0": "None",
+   "1": "Mickey"
+  },
+  "6": {
+   "0": "None",
+   "1": "Pyro"
+  },
+  "7": {
+   "0": "None",
+   "1": "Sakura",
+   "2": "Sakura-2"
+  },
+  "8": {
+   "0": "None",
+   "1": "Spirit",
+   "2": "Spirit-2"
+  },
+  "9": {
+   "0": "None",
+   "1": "NickPro",
+   "2": "NickPro-2"
+  }
+ }
+}

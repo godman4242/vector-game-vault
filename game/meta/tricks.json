@@ -1,0 +1,448 @@
+{
+ "src": "configs/scripts/features/tricks/tricks.ts + common/api.ts + constants.ts",
+ "tricks": {
+  "TRICK_JUMPTUMBLE": {
+   "price": 0,
+   "stars": 0,
+   "trackingId": 1
+  },
+  "TRICK_SPINNINGVAULT": {
+   "price": 0,
+   "stars": 0,
+   "trackingId": 2
+  },
+  "TRICK_SPINVAULT": {
+   "price": 0,
+   "stars": 0,
+   "trackingId": 2033
+  },
+  "TRICK_THIEFVAULT": {
+   "price": 300,
+   "stars": 1,
+   "trackingId": 3
+  },
+  "TRICK_REVERSEVAULT": {
+   "price": 1500,
+   "stars": 4,
+   "trackingId": 4
+  },
+  "TRICK_BACKFLIP": {
+   "price": 2200,
+   "stars": 5,
+   "trackingId": 5
+  },
+  "TRICK_JUMPOBSTACLE": {
+   "price": 3000,
+   "stars": 6,
+   "trackingId": 6
+  },
+  "TRICK_BARJUMPSALTOLESS": {
+   "price": 3800,
+   "stars": 8,
+   "trackingId": 7
+  },
+  "TRICK_SCREWDRIVER": {
+   "price": 4600,
+   "stars": 10,
+   "trackingId": 8
+  },
+  "TRICK_RAILFLIP": {
+   "price": 5400,
+   "stars": 15,
+   "trackingId": 9
+  },
+  "TRICK_BARRELVAULT": {
+   "price": 6200,
+   "stars": 19,
+   "trackingId": 10
+  },
+  "TRICK_OBSTACLEFRONTFLIP": {
+   "price": 6700,
+   "stars": 22,
+   "trackingId": 11
+  },
+  "TRICK_MONKEYVAULT": {
+   "price": 7200,
+   "stars": 26,
+   "trackingId": 12
+  },
+  "TRICK_DOUBLEKONG": {
+   "price": 5700,
+   "stars": 32,
+   "trackingId": 13
+  },
+  "TRICK_BARJUMP": {
+   "price": 6200,
+   "stars": 36,
+   "trackingId": 14
+  },
+  "TRICK_DASHVAULT": {
+   "price": 6700,
+   "stars": 39,
+   "trackingId": 15
+  },
+  "TRICK_AIRBOMB": {
+   "price": 7200,
+   "stars": 44,
+   "trackingId": 16
+  },
+  "TRICK_SPLITONE": {
+   "price": 7700,
+   "stars": 47,
+   "trackingId": 17
+  },
+  "TRICK_DESCENTVAULT": {
+   "price": 8300,
+   "stars": 52,
+   "trackingId": 18
+  },
+  "TRICK_STRAIGHTLEGSFLIP": {
+   "price": 8900,
+   "stars": 55,
+   "trackingId": 19
+  },
+  "TRICK_SWALLOW": {
+   "price": 9500,
+   "stars": 62,
+   "trackingId": 20
+  },
+  "TRICK_FOLDFLIP": {
+   "price": 10100,
+   "stars": 65,
+   "trackingId": 21
+  },
+  "TRICK_FLIPANDROLL": {
+   "price": 10700,
+   "stars": 72,
+   "trackingId": 22
+  },
+  "TRICK_BOOMBOOMSHHUH": {
+   "price": 11300,
+   "stars": 75,
+   "trackingId": 23
+  },
+  "TRICK_360WALLCLING": {
+   "price": 7500,
+   "stars": 83,
+   "trackingId": 24
+  },
+  "TRICK_SLOWSPIN": {
+   "price": 12700,
+   "stars": 85,
+   "trackingId": 25
+  },
+  "TRICK_UNDERBAR": {
+   "price": 13400,
+   "stars": 92,
+   "trackingId": 26
+  },
+  "TRICK_JUMPDOWNROLL": {
+   "price": 14100,
+   "stars": 94,
+   "trackingId": 27
+  },
+  "TRICK_CHEATGAINER": {
+   "price": 14800,
+   "stars": 101,
+   "trackingId": 28
+  },
+  "TRICK_FLYINGARROW": {
+   "price": 9500,
+   "stars": 104,
+   "trackingId": 29
+  },
+  "TRICK_DOUBLESPINVAULT": {
+   "price": 15700,
+   "stars": 110,
+   "trackingId": 30
+  },
+  "TRICK_SPIN360": {
+   "price": 16400,
+   "stars": 113,
+   "trackingId": 31
+  },
+  "TRICK_KINGKONGJUMP": {
+   "price": 11000,
+   "stars": 119,
+   "trackingId": 32
+  },
+  "TRICK_SPINBICYCLE": {
+   "price": 11850,
+   "stars": 122,
+   "trackingId": 33
+  },
+  "TRICK_LONGCIRCLE": {
+   "price": 20100,
+   "stars": 130,
+   "trackingId": 34
+  },
+  "TRICK_AIRSPIN": {
+   "price": 7500,
+   "stars": 83,
+   "trackingId": 35
+  },
+  "TRICK_TRIPLEHIT": {
+   "price": 11850,
+   "stars": 122,
+   "trackingId": 36
+  },
+  "TRICK_HANDSPRINGTOROLL": {
+   "price": 9500,
+   "stars": 104,
+   "trackingId": 37
+  },
+  "TRICK_TRIPLESWING": {
+   "price": 11000,
+   "stars": 119,
+   "trackingId": 38
+  },
+  "TRICK_SPINNINGVAULT_HARD": {
+   "price": 5400,
+   "stars": 42,
+   "trackingId": 1000
+  },
+  "TRICK_THIEFVAULT_HARD": {
+   "price": 5400,
+   "stars": 42,
+   "trackingId": 1001
+  },
+  "TRICK_REVERSEVAULT_HARD": {
+   "price": 12300,
+   "stars": 50,
+   "trackingId": 1002
+  },
+  "TRICK_BACKFLIP_HARD": {
+   "price": 14100,
+   "stars": 58,
+   "trackingId": 1003
+  },
+  "TRICK_JUMPOBSTACLE_HARD": {
+   "price": 15900,
+   "stars": 68,
+   "trackingId": 1004
+  },
+  "TRICK_BARJUMP_HARD": {
+   "price": 23000,
+   "stars": 135,
+   "trackingId": 1005
+  },
+  "TRICK_SCREWDRIVER_HARD": {
+   "price": 19800,
+   "stars": 89,
+   "trackingId": 1006
+  },
+  "TRICK_RAILFLIP_HARD": {
+   "price": 21900,
+   "stars": 98,
+   "trackingId": 1007
+  },
+  "TRICK_BARRELVAULT_HARD": {
+   "price": 22900,
+   "stars": 107,
+   "trackingId": 1008
+  },
+  "TRICK_OBSTACLEFRONTFLIP_HARD": {
+   "price": 26100,
+   "stars": 116,
+   "trackingId": 1009
+  },
+  "TRICK_MONKEYVAULT_HARD": {
+   "price": 31700,
+   "stars": 125,
+   "trackingId": 1010
+  },
+  "TRICK_JUMPTUMBLE_HARD": {
+   "price": 9200,
+   "stars": 34,
+   "trackingId": 1011
+  },
+  "TRICK_BARJUMPSALTOLESS_HARD": {
+   "price": 17700,
+   "stars": 78,
+   "trackingId": 1012
+  },
+  "TRICK_VERTVAULT": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2000
+  },
+  "TRICK_ROCKETVAULT": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2001
+  },
+  "TRICK_SIDEBOMB": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2002
+  },
+  "TRICK_WEBSTERWITHSALTO": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2003
+  },
+  "TRICK_DASHTOFRONTFLIP": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2004
+  },
+  "TRICK_TRIPLETRICKTOSWALLOW": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2005
+  },
+  "TRICK_HANDSPRING": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2006
+  },
+  "TRICK_DIVEDOWN": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2007
+  },
+  "TRICK_SIDEFLIP": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2008
+  },
+  "TRICK_MONKEYTOBOMB": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2009
+  },
+  "TRICK_JUMPWHEEL": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2010
+  },
+  "TRICK_GATEVAULT": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2011
+  },
+  "TRICK_DOUBLEBACK": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2012
+  },
+  "TRICK_LONGJUMPTOBARREL": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2013
+  },
+  "TRICK_COOLSWING": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2014
+  },
+  "TRICK_JUMPSPINVAULT": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2015
+  },
+  "TRICK_DOUBLEJUMPROLL": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2016
+  },
+  "TRICK_ROLLTOSTRAIGHTLEGSFLIP": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2017
+  },
+  "TRICK_MONKEYTOBACKFLIP": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2018
+  },
+  "TRICK_WALLBACKROLL": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2019
+  },
+  "TRICK_KINGKONGTOBEND": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2020
+  },
+  "TRICK_DOUBLESPINTOROLL": {
+   "price": 1000,
+   "stars": 8,
+   "trackingId": 2021
+  },
+  "TRICK_DOUBLEKONG_HARD": {
+   "price": 20000,
+   "stars": 132,
+   "trackingId": 2022
+  },
+  "TRICK_BARJUMP_HARD2": {
+   "price": 23000,
+   "stars": 135,
+   "trackingId": 2023
+  },
+  "TRICK_DASHVAULT_HARD": {
+   "price": 26000,
+   "stars": 137,
+   "trackingId": 2024
+  },
+  "TRICK_AIRBOMB_HARD": {
+   "price": 29000,
+   "stars": 139,
+   "trackingId": 2025
+  },
+  "TRICK_SPLITONE_HARD": {
+   "price": 32000,
+   "stars": 142,
+   "trackingId": 2026
+  },
+  "TRICK_DESCENTVAULT_HARD": {
+   "price": 35000,
+   "stars": 147,
+   "trackingId": 2027
+  },
+  "TRICK_STRAIGHTLEGSFLIP_HARD": {
+   "price": 38000,
+   "stars": 149,
+   "trackingId": 2028
+  },
+  "TRICK_SWALLOW_HARD": {
+   "price": 41000,
+   "stars": 152,
+   "trackingId": 2029
+  },
+  "TRICK_FOLDFLIP_HARD": {
+   "price": 44000,
+   "stars": 154,
+   "trackingId": 2030
+  },
+  "TRICK_FLIPANDROLL_HARD": {
+   "price": 47000,
+   "stars": 157,
+   "trackingId": 2031
+  },
+  "TRICK_BOOMBOOMSHHUH_HARD": {
+   "price": 50000,
+   "stars": 162,
+   "trackingId": 2032
+  },
+  "TRICK_WALLHOP360": {
+   "price": 50000,
+   "stars": 165,
+   "trackingId": 2035
+  },
+  "TRICK_FRONTFLIPLEGSUP": {
+   "price": 50000,
+   "stars": 165,
+   "trackingId": 2034
+  }
+ },
+ "creditPerStar": 75,
+ "convert": {
+  "0": 3.33,
+  "23": 5,
+  "47": 6.67,
+  "77": 8.33,
+  "106": 10
+ }
+}

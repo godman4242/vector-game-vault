@@ -1,0 +1,659 @@
+{
+  "free": [
+    {
+      "ID": 4,
+      "linkType": 1,
+      "alias": "facebook",
+      "url": "https://www.facebook.com/VectorTheGame/",
+      "image": "Store/icon_SOCIAL_FACEBOOK",
+      "bgColor": "#4467b8",
+      "patternColor": "#657eb8",
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 200,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    },
+    {
+      "ID": 8,
+      "linkType": 2,
+      "alias": "twitter",
+      "url": "https://x.com/vectorthegame",
+      "image": "Store/icon_SOCIAL_TWITTER",
+      "bgColor": "#181818",
+      "patternColor": "#55ace5",
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 300,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    },
+    {
+      "ID": 16,
+      "linkType": 0,
+      "alias": "wishlist_steam",
+      "url": "https://spine.game/wishlist/vector/?utm_source=vector&utm_medium=crosspromo&utm_campaign=shop_free",
+      "image": "StoreOffers/spine2_image",
+      "titleColor": "#ffffffff",
+      "bgColor": "#1793e5",
+      "patternColor": "#55ace5",
+      "reward": {
+        "currencies": {
+          "CREDIT": 50
+        }
+      },
+      "sortingOrder": 10,
+      "freeOfferVisualType": 1,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 64,
+      "linkType": 0,
+      "alias": "spine_trailer_offer",
+      "url": "https://youtu.be/YOS3iIE3BAs",
+      "image": "StoreOffers/spine3_image",
+      "bgColor": "#8f8f8f",
+      "patternColor": "#c22dff",
+      "reward": {
+        "currencies": {
+          "CREDIT": 30
+        }
+      },
+      "sortingOrder": 50,
+      "freeOfferVisualType": 1,
+      "isActive": false,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 128,
+      "linkType": 0,
+      "alias": null,
+      "url": "https://yandex.ru/portal/defsearchpromo/landing/go200?partner=ivvVlJO1Td09G31013&offer_type=CmCIRQo1SrUXX21461&utm_source=promocode&utm_medium=ru_vector&utm_campaign=200&utm_content=181120241",
+      "image": "StoreOffers/yandex_image",
+      "bgColor": "#181818",
+      "patternColor": "#fffb00",
+      "includedRegions": [
+        "RU"
+      ],
+      "reward": {
+        "currencies": {
+          "CREDIT": 50
+        }
+      },
+      "sortingOrder": 100,
+      "freeOfferVisualType": 1,
+      "isActive": true,
+      "endDate": "2024-12-31T23:59:59.000Z",
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 256,
+      "linkType": 0,
+      "alias": "spine_trailer_offer",
+      "url": "https://youtu.be/nl_9oQgLVLM",
+      "image": "StoreOffers/spine3_image",
+      "bgColor": "#8f8f8f",
+      "patternColor": "#c22dff",
+      "reward": {
+        "currencies": {
+          "CREDIT": 30
+        }
+      },
+      "sortingOrder": 50,
+      "freeOfferVisualType": 1,
+      "isActive": false,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 1024,
+      "linkType": 0,
+      "alias": "spine_trailer_offer",
+      "url": "https://www.youtube.com/watch?v=ebFi6JL1TMw",
+      "image": "StoreOffers/spine3_image",
+      "titleColor": "#ffffffff",
+      "bgColor": "#8f8f8f",
+      "patternColor": "#c22dff",
+      "reward": {
+        "currencies": {
+          "CREDIT": 30
+        }
+      },
+      "sortingOrder": 30,
+      "freeOfferVisualType": 1,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 4096,
+      "linkType": 6,
+      "alias": "discord",
+      "url": "https://discord.gg/vectorthegame",
+      "image": "Store/icon_SOCIAL_DISCORD",
+      "bgColor": "#5863F5",
+      "patternColor": "#5863F5",
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 300,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    },
+    {
+      "ID": 8192,
+      "linkType": 3,
+      "alias": "youtube",
+      "url": "https://www.youtube.com/@NekkiVector/?sub_confirmation=1",
+      "image": "Store/icon_SOCIAL_YOUTUBE",
+      "bgColor": "#FF0000",
+      "patternColor": "#FF0000",
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 300,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    },
+    {
+      "ID": 65536,
+      "linkType": 6,
+      "alias": "vk",
+      "url": "https://vk.ru/vectorthegame",
+      "image": "Store/icon_SOCIAL_VK",
+      "bgColor": "#5181B8",
+      "patternColor": "#5181B8",
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 300,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    },
+    {
+      "ID": 131072,
+      "linkType": 6,
+      "alias": "telegram",
+      "url": "https://t.me/VectorTheGame",
+      "image": "Store/icon_SOCIAL_TELEGRAM",
+      "bgColor": "#0088CC",
+      "patternColor": "#0088CC",
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 300,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    },
+    {
+      "ID": 262144,
+      "linkType": 0,
+      "alias": "sfa_steam_popup_desc",
+      "url": "https://engagements.appsflyer.com/v1.0/c2s/click/app/steam/1731290?af_media_source=crosspromo_Vector&af_campaign_id=20250924VEC&af_campaign=20250925_SFA_Steam_crosspromo_inappVector_wishlist&af_r=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1446890%2FShadow_Fight_Arena%2F",
+      "image": "CrossPromo/offer_sfa",
+      "titleColor": "#ffffffff",
+      "bgColor": "#1793e5",
+      "patternColor": "#55ace5",
+      "reward": {
+        "currencies": {
+          "CREDIT": 30
+        }
+      },
+      "sortingOrder": 2,
+      "freeOfferVisualType": 1,
+      "isActive": false,
+      "endDate": "2025-10-23T23:59:59.000Z",
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 524288,
+      "linkType": 0,
+      "alias": "sfa_steam_release_promo_desc1",
+      "url": "https://engagements.appsflyer.com/v1.0/c2s/click/app/steam/1731290?af_media_source=crosspromo_Vector&af_campaign_id=20251020VEC&af_campaign=20251024_SFA_Steam_crosspromo_inappVEC_earlyaccess&af_r=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1446890%2FShadow_Fight_Arena%2F",
+      "image": "CrossPromo/free_offer_release_sfa",
+      "titleColor": "#ffffffff",
+      "bgColor": "#1793e5",
+      "patternColor": "#55ace5",
+      "reward": {
+        "currencies": {
+          "CREDIT": 50
+        }
+      },
+      "sortingOrder": 2,
+      "freeOfferVisualType": 1,
+      "isActive": true,
+      "startDate": "2025-10-29T13:00:00.000Z",
+      "endDate": "2025-11-29T23:59:59.000Z",
+      "limit": {
+        "isOneTime": false,
+        "maxClicks": 999
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 1048576,
+      "linkType": 0,
+      "alias": "sfa_shogun_promo_free_offer",
+      "url": "https://sfarena.onelink.me/xShr/3lbd30gb",
+      "image": "CrossPromo/offer_sfa_shogun",
+      "titleColor": "#ffffffff",
+      "descColor": "#ffffffff",
+      "bgColor": "#1793e5",
+      "patternColor": "#55ace5",
+      "reward": {
+        "currencies": {
+          "CREDIT": 50
+        }
+      },
+      "sortingOrder": 1,
+      "freeOfferVisualType": 1,
+      "isActive": true,
+      "startDate": "2026-07-08T13:00:00.000Z",
+      "endDate": "2026-09-08T23:59:59.000Z",
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Wide"
+    },
+    {
+      "ID": 2097152,
+      "linkType": 4,
+      "alias": "tiktok",
+      "url": "https://www.tiktok.com/@vector_the_game",
+      "image": "Icons/icon_SOCIAL_TIKTOK",
+      "bgColor": null,
+      "patternColor": null,
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 300,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    },
+    {
+      "ID": 4194304,
+      "linkType": 0,
+      "alias": "instagram",
+      "url": "https://www.instagram.com/vector_thegame/",
+      "image": null,
+      "bgColor": null,
+      "patternColor": null,
+      "reward": {
+        "currencies": {
+          "CREDIT": 20
+        }
+      },
+      "sortingOrder": 300,
+      "freeOfferVisualType": 2,
+      "isActive": true,
+      "limit": {
+        "isOneTime": true
+      },
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "visual": "Narrow"
+    }
+  ],
+  "moreGames": [
+    {
+      "ID": 2,
+      "linkType": "sf2",
+      "image": "StoreOffers/offer_banner_sf2",
+      "url": "https://go.onelink.me/4277554474/5o6flve0"
+    },
+    {
+      "ID": 4,
+      "linkType": "shades",
+      "image": "StoreOffers/offer_banner_shades",
+      "url": "https://nekki-shades.onelink.me/cXu0/g9baahkj"
+    },
+    {
+      "ID": 3,
+      "linkType": "sf3",
+      "image": "StoreOffers/offer_banner_sf3",
+      "url": "https://sf3.onelink.me/S2uR/77pmqfd9"
+    },
+    {
+      "ID": 5,
+      "linkType": "sfa",
+      "image": "StoreOffers/offer_banner_sfa",
+      "url": "https://sfarena.onelink.me/xShr/fx2ucnwf"
+    }
+  ],
+  "moreGamesPause": [
+    {
+      "ID": 7,
+      "linkType": "sf2",
+      "image": "LobbyBanner/sf2_banner",
+      "url": "https://go.onelink.me/4277554474/r7pswpat",
+      "glow": "#9DE051",
+      "highlight": "#FFDE5C"
+    },
+    {
+      "ID": 10,
+      "linkType": "sf3",
+      "image": "LobbyBanner/sf3_banner",
+      "url": "https://sf3.onelink.me/S2uR/tzjvahqx",
+      "glow": "#36cae0",
+      "highlight": "#85fff7"
+    }
+  ],
+  "moreGamesRevive": [
+    {
+      "ID": 9,
+      "linkType": "sf2",
+      "image": "LobbyBanner/sf2_banner",
+      "url": "https://go.onelink.me/4277554474/vxzfftlb",
+      "glow": "#9DE051",
+      "highlight": "#FFDE5C"
+    },
+    {
+      "ID": 11,
+      "linkType": "sf3",
+      "image": "LobbyBanner/sf3_banner",
+      "url": "https://sf3.onelink.me/S2uR/ey9wqocq",
+      "glow": "#36cae0",
+      "highlight": "#85fff7"
+    }
+  ],
+  "moreGamesBan": [
+    "DOWNTOWN_STORY_01",
+    "DOWNTOWN_STORY_02"
+  ],
+  "promos": [
+    {
+      "ID": 1,
+      "promoType": 1,
+      "isActive": true,
+      "relevantOffer": -1,
+      "sortingOrder": 10,
+      "visualLobby": {
+        "colorShadow": "#e05151",
+        "colorBg": "#ff0000",
+        "colorGlow": "#ff8585",
+        "colorFrame": "#ff0000",
+        "art": "LobbyBanner/cross_promo_tapjoy"
+      },
+      "visualPopup": {
+        "bgColor": "#7a1d1d",
+        "bgLines": "#ff0000",
+        "linesColored": "#ff781f",
+        "crossPromoImage": "CrossPromo/cross_promo_big_tapjoy",
+        "headerAlias": "store_getfree_tapjoy",
+        "lblHeaderColor": "#ffde5c",
+        "middleAlias": "tapjoy_desc",
+        "lblMiddleColor": "#ffffff",
+        "descriptionItems": null,
+        "buttons": [
+          {
+            "type": 3,
+            "alias": "button_proceed",
+            "goToId": -1,
+            "externalUrl": null,
+            "toShopSection": null,
+            "toModule": null,
+            "reward": null,
+            "hideAfterConsume": false,
+            "action": "GO_TO_OFFER_TAPJOY",
+            "section": null
+          }
+        ],
+        "showCrossCloseButton": true,
+        "hidePromoAfterClose": false
+      },
+      "periodicity": {
+        "howMuchToShow": 10,
+        "periodType": 2
+      },
+      "showPopupOnLogin": false,
+      "usePlayerAgeLimit": false,
+      "showStartingAfterCreatingMs": 0,
+      "type": "COMMON",
+      "period": "EVERY_LOGIN"
+    },
+    {
+      "ID": 2,
+      "promoType": 2,
+      "isActive": true,
+      "relevantOffer": 524288,
+      "sortingOrder": 1,
+      "visualLobby": {
+        "colorShadow": "#47407A",
+        "colorBg": "#00175C",
+        "colorGlow": "#5E87FF",
+        "colorFrame": "#5E87FF",
+        "art": "CrossPromo/cross_promo_button_release_sfa"
+      },
+      "visualPopup": {
+        "crossPromoImage": "CrossPromo/cross_promo_release_sfa",
+        "headerAlias": "sfa_steam_release_promo_header",
+        "lblHeaderColor": "#5EE7FF",
+        "bgColor": "#3354B8",
+        "bgLines": "#0D152E",
+        "linesColored": "#4791FF",
+        "lblMiddleColor": "#FFFFFF",
+        "descriptionItems": [
+          {
+            "alias": "sfa_steam_release_promo_desc1",
+            "icon": "CrossPromo/UIPixel"
+          },
+          {
+            "alias": "sfa_steam_release_promo_desc3",
+            "icon": "CrossPromo/UIPixel"
+          }
+        ],
+        "buttons": [
+          {
+            "type": 5,
+            "alias": "button_proceed",
+            "goToId": null,
+            "externalUrl": "https://engagements.appsflyer.com/v1.0/c2s/click/app/steam/1731290?af_media_source=crosspromo_Vector&af_campaign_id=20251020VEC&af_campaign=20251024_SFA_Steam_crosspromo_inappVEC_earlyaccess&af_r=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1446890%2FShadow_Fight_Arena%2F",
+            "toShopSection": null,
+            "toModule": null,
+            "reward": null,
+            "hideAfterConsume": false,
+            "action": "GO_TO_URL",
+            "section": null
+          }
+        ],
+        "showCrossCloseButton": true,
+        "hidePromoAfterClose": false
+      },
+      "startDate": "2025-10-29T13:00:00.000Z",
+      "endDate": "2025-11-29T23:59:59.000Z",
+      "periodicity": {
+        "howMuchToShow": 999,
+        "periodType": 1
+      },
+      "showPopupOnLogin": true,
+      "usePlayerAgeLimit": true,
+      "showStartingAfterCreatingMs": 0,
+      "type": "OFFER",
+      "period": "DAILY"
+    },
+    {
+      "ID": 3,
+      "promoType": 1,
+      "isActive": true,
+      "relevantOffer": null,
+      "sortingOrder": 1,
+      "visualLobby": {
+        "colorShadow": "#7a4f40",
+        "colorBg": "#ad846f",
+        "colorGlow": "#ffefd6",
+        "colorFrame": "#ff5c5c",
+        "art": "CrossPromo/cross_promo_button_shogun_sfa"
+      },
+      "visualPopup": {
+        "crossPromoImage": "CrossPromo/cross_promo_shogun_sfa",
+        "headerAlias": "sfa_shogun_promo_title",
+        "bgColor": "#A33A14",
+        "bgLines": "#E05A51",
+        "linesColored": "#B87D6E",
+        "lblHeaderColor": "#FFCA61",
+        "lblMiddleColor": "#FFFFFF",
+        "middleAlias": "sfa_shogun_promo_desc1",
+        "descriptionItems": [
+          {
+            "alias": "sfa_shogun_promo_desc2",
+            "icon": "CrossPromo/UIPixel"
+          },
+          {
+            "alias": "sfa_shogun_promo_desc3",
+            "icon": "CrossPromo/UIPixel"
+          }
+        ],
+        "buttons": [
+          {
+            "type": 5,
+            "alias": "sfa_shogun_promo_button_watch",
+            "goToId": null,
+            "externalUrl": "https://youtu.be/SYHaBAAcfI8",
+            "toShopSection": null,
+            "toModule": null,
+            "reward": null,
+            "hideAfterConsume": false,
+            "action": "GO_TO_URL",
+            "section": null
+          }
+        ],
+        "showCrossCloseButton": true,
+        "hidePromoAfterClose": false
+      },
+      "startDate": "2026-07-08T13:00:00.000Z",
+      "endDate": "2026-07-21T23:59:59.000Z",
+      "periodicity": {
+        "howMuchToShow": 999,
+        "periodType": 1
+      },
+      "showPopupOnLogin": true,
+      "usePlayerAgeLimit": true,
+      "showStartingAfterCreatingMs": 0,
+      "type": "COMMON",
+      "period": "DAILY"
+    }
+  ],
+  "platforms": {
+    "0": "NONE",
+    "1": "IOS",
+    "2": "ANDROID",
+    "3": "STANDALONE",
+    "4": "WIN_PHONE",
+    "5": "WIN_STORE",
+    "6": "MAC_OS",
+    "7": "VK",
+    "8": "AMAZON",
+    "9": "SAMSUNG",
+    "10": "ANDROID_CHINA",
+    "11": "HUAWEI",
+    "12": "XSOLLA",
+    "13": "IOS_CHINA",
+    "14": "GOOGLE_PLAY_PC",
+    "NONE": 0,
+    "IOS": 1,
+    "ANDROID": 2,
+    "STANDALONE": 3,
+    "WIN_PHONE": 4,
+    "WIN_STORE": 5,
+    "MAC_OS": 6,
+    "VK": 7,
+    "AMAZON": 8,
+    "SAMSUNG": 9,
+    "ANDROID_CHINA": 10,
+    "HUAWEI": 11,
+    "XSOLLA": 12,
+    "IOS_CHINA": 13,
+    "GOOGLE_PLAY_PC": 14
+  }
+}

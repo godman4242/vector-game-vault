@@ -1,0 +1,109 @@
+{
+ "id": "EVENT_PYRAMIDS_03/opening",
+ "level": "EVENT_PYRAMIDS_03",
+ "kind": "opening",
+ "fps": 60,
+ "start": {
+  "on": "birth",
+  "spawn": "PlayerSpawn"
+ },
+ "anchor": {
+  "x": -107,
+  "y": 87
+ },
+ "span": [
+  -107,
+  -107
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "PlayerSpawn",
+    "x": -107,
+    "y": 87,
+    "anim": "CS00RunFastFromRun",
+    "frame": 5
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "Player",
+   "anim": "CS00RunFastFromRun",
+   "frame": 5,
+   "rev": false,
+   "cue": {
+    "on": "birth",
+    "spawn": "PlayerSpawn",
+    "at": [
+     -107,
+     87
+    ]
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -22,
+     -619,
+     300,
+     620
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "Control",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -22,
+     -619,
+     300,
+     620
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "Control",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     902,
+     -400,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   }
+  }
+ ]
+}

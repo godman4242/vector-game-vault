@@ -1,0 +1,118 @@
+{
+ "id": "DOWNTOWN_STORY_11/opening",
+ "level": "DOWNTOWN_STORY_11",
+ "kind": "opening",
+ "fps": 60,
+ "start": {
+  "on": "birth",
+  "spawn": "DefaultSpawn"
+ },
+ "anchor": {
+  "x": -335,
+  "y": 465
+ },
+ "span": [
+  -335,
+  -78
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "DefaultSpawn",
+    "x": -78,
+    "y": 780,
+    "anim": "CS01aDownTownMain",
+    "frame": 1
+   }
+  },
+  {
+   "id": "cs01a_downtown_coil",
+   "kind": "prim",
+   "cls": "cs01a_downtown_coil",
+   "o": 0,
+   "x": -65,
+   "y": 530
+  }
+ ],
+ "beats": [
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "Player",
+   "anim": "CS01aDownTownMain",
+   "frame": 1,
+   "rev": false,
+   "cue": {
+    "on": "birth",
+    "spawn": "DefaultSpawn",
+    "at": [
+     -78,
+     780
+    ]
+   }
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "CS01aDownTownCoil",
+   "frame": 1,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     -335,
+     465,
+     500,
+     300
+    ],
+    "node": "NPivot",
+    "ai": -1,
+    "o": 0,
+    "trigger": "TriggerCS01aDowntownCoil",
+    "tmpl": "ModelAnimation"
+   },
+   "at": 1
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     360,
+     -397,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   },
+   "at": 309
+  },
+  {
+   "t": null,
+   "do": "wait",
+   "frames": 60,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1893,
+     -603,
+     150,
+     600
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 5,
+    "trigger": "TriggerCheckpoint",
+    "tmpl": "Checkpoint"
+   }
+  }
+ ]
+}

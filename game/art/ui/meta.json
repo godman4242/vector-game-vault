@@ -1,0 +1,62 @@
+{
+ "locations": {
+  "DOWNTOWN": {
+   "color": "#47c2ff",
+   "glow": "#c2ebff",
+   "decor": "#47c2ff",
+   "particles": "#ade4ff"
+  },
+  "CONSTRUCTION": {
+   "color": "#ffb647",
+   "glow": "#ffe2c2",
+   "decor": "#ffa947",
+   "particles": "#ffd9ad"
+  },
+  "TECHPARK": {
+   "color": "#95e03f",
+   "glow": "#e2ffc2",
+   "decor": "#a9ff47",
+   "particles": "#d9ffad"
+  }
+ },
+ "hardLocations": {
+  "DOWNTOWN": {
+   "color": "#1b6ae0",
+   "glow": "#c2ebff",
+   "decor": "#47c2ff",
+   "particles": "#ade4ff"
+  },
+  "CONSTRUCTION": {
+   "color": "#dcabe0",
+   "glow": "#ffe2c2",
+   "decor": "#ffa947",
+   "particles": "#ffd9ad"
+  },
+  "TECHPARK": {
+   "color": "#ff7800",
+   "glow": "#e2ffc2",
+   "decor": "#a9ff47",
+   "particles": "#d9ffad"
+  }
+ },
+ "currency": {
+  "COIN": {
+   "big": "#ebc354",
+   "small": "#857445",
+   "priceBg": "#ad8c31",
+   "priceFrame": "#d6b24d"
+  },
+  "CREDIT": {
+   "big": "#a554eb",
+   "small": "#775099",
+   "priceBg": "#8846c2",
+   "priceFrame": "#a95eeb"
+  },
+  "LAB_KEY": {
+   "big": "#ff5c5c",
+   "small": "#995050",
+   "priceBg": "#eb4b4b",
+   "priceFrame": "#ff7070"
+  }
+ }
+}

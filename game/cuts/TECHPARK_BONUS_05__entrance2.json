@@ -1,0 +1,209 @@
+{
+ "id": "TECHPARK_BONUS_05/entrance2",
+ "level": "TECHPARK_BONUS_05",
+ "kind": "entrance",
+ "fps": 60,
+ "start": {
+  "on": "timer",
+  "rect": [
+   23727,
+   305,
+   150,
+   790
+  ],
+  "node": "COM",
+  "ai": 0
+ },
+ "anchor": {
+  "x": 23727,
+  "y": 305
+ },
+ "span": [
+  23727,
+  23727
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "DefaultSpawn",
+    "x": -40,
+    "y": -135,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  },
+  {
+   "id": "RevolutionGirl",
+   "kind": "extra",
+   "model": "RevolutionGirl",
+   "ai": 2,
+   "skins": [
+    "revolution_girl",
+    "tail"
+   ],
+   "spawn": {
+    "name": "GirlSpawn",
+    "o": 15,
+    "x": 25030,
+    "y": 1713,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": null,
+   "do": "wait",
+   "frames": 120,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     21731,
+     468,
+     150,
+     600
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 18,
+    "trigger": "TriggerCheckpoint",
+    "tmpl": "Checkpoint"
+   }
+  },
+  {
+   "t": null,
+   "do": "execute",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     22220,
+     685,
+     45,
+     400
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 14
+   }
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "glass_break",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     22220,
+     685,
+     45,
+     400
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 14
+   },
+   "at": 807
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 1,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     22554,
+     -1359,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomNormal",
+    "tmpl": "CameraZoom"
+   },
+   "at": 856
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "model": "RevolutionGirl",
+   "spawn": "GirlSpawn",
+   "cue": {
+    "on": "timer",
+    "rect": [
+     23727,
+     305,
+     150,
+     790
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 15,
+    "trigger": "TriggerGirlSpawn",
+    "tmpl": "Respawn_OnScreen"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     24199,
+     -1179,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   },
+   "at": 37
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 1.1,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     25064,
+     -779,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMax",
+    "tmpl": "CameraZoom"
+   },
+   "at": 146
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idm1588175224",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     25261,
+     1626,
+     170,
+     225
+    ],
+    "node": "COM",
+    "ai": 2,
+    "o": 16
+   },
+   "at": 21
+  }
+ ]
+}

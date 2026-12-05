@@ -1,0 +1,154 @@
+{
+ "id": "EVENT_SANTANY_11/finale",
+ "level": "EVENT_SANTANY_11",
+ "kind": "finale",
+ "fps": 60,
+ "start": {
+  "on": "enter",
+  "rect": [
+   32306,
+   290,
+   150,
+   200
+  ],
+  "node": "COM",
+  "ai": -1
+ },
+ "anchor": {
+  "x": 32306,
+  "y": 290
+ },
+ "span": [
+  32306,
+  32306
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "PlayerSpawn",
+    "x": 374,
+    "y": -180,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": null,
+   "do": "control",
+   "who": "Player",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     31464,
+     192,
+     100,
+     300
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "TriggerVictory",
+    "tmpl": "TriggerVictory"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "stop": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     31464,
+     192,
+     100,
+     300
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "TriggerVictory",
+    "tmpl": "TriggerVictory"
+   }
+  },
+  {
+   "t": null,
+   "do": "end",
+   "result": "Win",
+   "frames": 480,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     31464,
+     192,
+     100,
+     300
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "TriggerVictory",
+    "tmpl": "TriggerVictory"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp3467",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     32165,
+     -110,
+     50,
+     600
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "Up"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp3575",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     32169,
+     -110,
+     50,
+     600
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "Up"
+   }
+  },
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "$",
+   "anim": "cs_NYIdle",
+   "frame": 0,
+   "rev": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     32306,
+     290,
+     150,
+     200
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 2,
+    "trigger": "TriggerTurnVault",
+    "tmpl": "ForcedAnimation"
+   }
+  }
+ ]
+}

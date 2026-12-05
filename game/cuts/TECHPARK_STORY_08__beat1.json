@@ -1,0 +1,576 @@
+{
+ "id": "TECHPARK_STORY_08/beat1",
+ "level": "TECHPARK_STORY_08",
+ "kind": "beat",
+ "fps": 60,
+ "start": {
+  "on": "enter",
+  "rect": [
+   1570,
+   -3240,
+   295,
+   680
+  ],
+  "node": "COM",
+  "ai": 0
+ },
+ "anchor": {
+  "x": 3495,
+  "y": -80
+ },
+ "span": [
+  3495,
+  3495
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "DefaultSpawn",
+    "x": -165,
+    "y": -260,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  },
+  {
+   "id": "Hunter",
+   "kind": "model",
+   "model": "Hunter",
+   "ai": 1,
+   "skins": [
+    "hunter"
+   ],
+   "spawn": null
+  }
+ ],
+ "beats": [
+  {
+   "t": 0,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1570,
+     -3240,
+     295,
+     680
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "ControlOff",
+    "tmpl": "Control"
+   },
+   "at": 105
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1570,
+     -3240,
+     295,
+     680
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "ControlOff",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578445952",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1870,
+     -3250,
+     80,
+     680
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 6,
+    "trigger": "CloseDoor"
+   },
+   "at": 63
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578435712",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2113,
+     -2955,
+     50,
+     247
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "CarCrash"
+   },
+   "at": 87
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2295,
+     -2965,
+     200,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   },
+   "at": 89
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 1,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2500,
+     -1750,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomNormal",
+    "tmpl": "CameraZoom"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2720,
+     -313,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   },
+   "at": 89
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2720,
+     -315,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   }
+  },
+  {
+   "t": null,
+   "do": "anim",
+   "who": "$",
+   "anim": "CS02DownTownHunter",
+   "frame": 5,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     3495,
+     -80,
+     200,
+     210
+    ],
+    "node": "DetectorH",
+    "ai": 1,
+    "trigger": "TriggerCS02Hunter",
+    "tmpl": "ForcedAnimation"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     3935,
+     -2890,
+     295,
+     680
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "ControlOn",
+    "tmpl": "Control"
+   },
+   "at": 105
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     3935,
+     -2890,
+     295,
+     680
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "ControlOn",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578311808",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4001,
+     -2660,
+     82,
+     284
+    ],
+    "node": "COM",
+    "ai": 1,
+    "trigger": "Crush1"
+   }
+  },
+  {
+   "t": null,
+   "do": "execute",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     4016,
+     -622,
+     1289,
+     325
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 4,
+    "trigger": "Sound"
+   }
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "coil",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     4016,
+     -622,
+     1289,
+     325
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 4,
+    "trigger": "Sound"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578318592",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4024,
+     -2652,
+     76,
+     268
+    ],
+    "node": "COM",
+    "ai": 1,
+    "trigger": "Crush2"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578301184",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4110,
+     -335,
+     89,
+     460
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "CloseDoor"
+   }
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "door_close",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4110,
+     -335,
+     89,
+     460
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "CloseDoor"
+   }
+  },
+  {
+   "t": null,
+   "do": "execute",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     4187,
+     -2705,
+     45,
+     290
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 0
+   },
+   "at": 110
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "glass_break",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     4187,
+     -2705,
+     45,
+     290
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 0
+   },
+   "at": 110
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4200,
+     -425,
+     1520,
+     95
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 7,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   },
+   "at": 148
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578333184",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4212,
+     -321,
+     96,
+     433
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 4,
+    "trigger": "Sound"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578444032",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4217,
+     -2388,
+     376,
+     92
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 6,
+    "trigger": "CloseDoor"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp578343680",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4250,
+     -245,
+     300,
+     346
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "LiftUp1"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4585,
+     -325,
+     85,
+     435
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 7,
+    "trigger": "ControlOff",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4585,
+     -325,
+     85,
+     435
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 7,
+    "trigger": "ControlOff",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "wait",
+   "frames": 60,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4628,
+     -3002,
+     150,
+     600
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 8,
+    "trigger": "TriggerCheckpoint",
+    "tmpl": "Checkpoint"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 1.1,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4630,
+     -395,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMax",
+    "tmpl": "CameraZoom"
+   },
+   "at": 539
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     4940,
+     -4665,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   },
+   "at": 148
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "src": "configs/scripts/features/loot/loot-constants.ts + common/currencies.ts",
+ "classic": {
+  "DOWNTOWN_STORY_01": [
+   100,
+   200,
+   300
+  ],
+  "DOWNTOWN_STORY_02": [
+   100,
+   200,
+   440
+  ],
+  "DOWNTOWN_STORY_03": [
+   100,
+   220,
+   490
+  ],
+  "DOWNTOWN_STORY_04": [
+   110,
+   210,
+   470
+  ],
+  "DOWNTOWN_STORY_05": [
+   120,
+   240,
+   530
+  ],
+  "DOWNTOWN_STORY_06": [
+   110,
+   220,
+   490
+  ],
+  "DOWNTOWN_STORY_07": [
+   130,
+   230,
+   510
+  ],
+  "DOWNTOWN_STORY_08": [
+   110,
+   250,
+   550
+  ],
+  "DOWNTOWN_STORY_09": [
+   110,
+   210,
+   470
+  ],
+  "DOWNTOWN_STORY_10": [
+   120,
+   220,
+   490
+  ],
+  "DOWNTOWN_STORY_11": [
+   130,
+   200,
+   440
+  ],
+  "CONSTRUCTION_STORY_01": [
+   110,
+   220,
+   490
+  ],
+  "CONSTRUCTION_STORY_02": [
+   120,
+   230,
+   510
+  ],
+  "CONSTRUCTION_STORY_03": [
+   110,
+   250,
+   550
+  ],
+  "CONSTRUCTION_STORY_04": [
+   130,
+   210,
+   470
+  ],
+  "CONSTRUCTION_STORY_05": [
+   120,
+   230,
+   510
+  ],
+  "CONSTRUCTION_STORY_06": [
+   120,
+   240,
+   530
+  ],
+  "CONSTRUCTION_STORY_07": [
+   130,
+   230,
+   510
+  ],
+  "CONSTRUCTION_STORY_08": [
+   140,
+   250,
+   550
+  ],
+  "CONSTRUCTION_STORY_09": [
+   120,
+   210,
+   470
+  ],
+  "CONSTRUCTION_STORY_10": [
+   110,
+   220,
+   490
+  ],
+  "CONSTRUCTION_STORY_11": [
+   110,
+   200,
+   440
+  ],
+  "TECHPARK_STORY_01": [
+   120,
+   210,
+   470
+  ],
+  "TECHPARK_STORY_02": [
+   130,
+   220,
+   490
+  ],
+  "TECHPARK_STORY_03": [
+   120,
+   230,
+   510
+  ],
+  "TECHPARK_STORY_04": [
+   110,
+   240,
+   530
+  ],
+  "TECHPARK_STORY_05": [
+   110,
+   230,
+   510
+  ],
+  "TECHPARK_STORY_06": [
+   120,
+   220,
+   490
+  ],
+  "TECHPARK_STORY_07": [
+   130,
+   200,
+   440
+  ],
+  "TECHPARK_STORY_08": [
+   120,
+   240,
+   530
+  ],
+  "TECHPARK_STORY_09": [
+   110,
+   210,
+   470
+  ],
+  "TECHPARK_STORY_10": [
+   120,
+   200,
+   440
+  ],
+  "TECHPARK_STORY_11": [
+   130,
+   220,
+   490
+  ]
+ },
+ "hard": {
+  "DOWNTOWN_STORY_01_H": [
+   100,
+   210,
+   2000
+  ],
+  "DOWNTOWN_STORY_02_H": [
+   120,
+   220,
+   2250
+  ],
+  "DOWNTOWN_STORY_03_H": [
+   100,
+   200,
+   1900
+  ],
+  "DOWNTOWN_STORY_04_H": [
+   130,
+   210,
+   2200
+  ],
+  "DOWNTOWN_STORY_05_H": [
+   110,
+   230,
+   1950
+  ],
+  "DOWNTOWN_STORY_06_H": [
+   120,
+   220,
+   2300
+  ],
+  "DOWNTOWN_STORY_07_H": [
+   140,
+   210,
+   2100
+  ],
+  "DOWNTOWN_STORY_08_H": [
+   130,
+   240,
+   2250
+  ],
+  "DOWNTOWN_STORY_09_H": [
+   120,
+   210,
+   2000
+  ],
+  "DOWNTOWN_STORY_10_H": [
+   100,
+   230,
+   2300
+  ],
+  "DOWNTOWN_STORY_11_H": [
+   120,
+   220,
+   1950
+  ],
+  "CONSTRUCTION_STORY_01_H": [
+   110,
+   210,
+   2200
+  ],
+  "CONSTRUCTION_STORY_02_H": [
+   140,
+   220,
+   2100
+  ],
+  "CONSTRUCTION_STORY_03_H": [
+   130,
+   230,
+   2300
+  ],
+  "CONSTRUCTION_STORY_04_H": [
+   120,
+   200,
+   2250
+  ],
+  "CONSTRUCTION_STORY_05_H": [
+   120,
+   240,
+   2350
+  ],
+  "CONSTRUCTION_STORY_06_H": [
+   100,
+   220,
+   1900
+  ],
+  "CONSTRUCTION_STORY_07_H": [
+   130,
+   210,
+   2200
+  ],
+  "CONSTRUCTION_STORY_08_H": [
+   120,
+   230,
+   2100
+  ],
+  "CONSTRUCTION_STORY_09_H": [
+   140,
+   220,
+   2250
+  ],
+  "CONSTRUCTION_STORY_10_H": [
+   120,
+   210,
+   2150
+  ],
+  "CONSTRUCTION_STORY_11_H": [
+   110,
+   200,
+   2300
+  ],
+  "TECHPARK_STORY_01_H": [
+   180,
+   330,
+   2400
+  ],
+  "TECHPARK_STORY_02_H": [
+   170,
+   340,
+   2750
+  ],
+  "TECHPARK_STORY_03_H": [
+   140,
+   320,
+   2650
+  ],
+  "TECHPARK_STORY_04_H": [
+   170,
+   290,
+   2900
+  ],
+  "TECHPARK_STORY_05_H": [
+   160,
+   300,
+   2450
+  ],
+  "TECHPARK_STORY_06_H": [
+   190,
+   330,
+   2700
+  ],
+  "TECHPARK_STORY_07_H": [
+   150,
+   300,
+   2750
+  ],
+  "TECHPARK_STORY_08_H": [
+   180,
+   320,
+   2850
+  ],
+  "TECHPARK_STORY_09_H": [
+   160,
+   310,
+   2400
+  ],
+  "TECHPARK_STORY_10_H": [
+   170,
+   300,
+   2700
+  ],
+  "TECHPARK_STORY_11_H": [
+   190,
+   310,
+   2600
+  ]
+ },
+ "daily": [
+  100,
+  200,
+  600
+ ],
+ "bonusCardFix": 400,
+ "nominal": {
+  "SILVER": 25,
+  "GOLD": 50,
+  "BRONZE": 1,
+  "DRINK": 30
+ }
+}

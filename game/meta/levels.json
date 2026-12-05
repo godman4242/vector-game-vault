@@ -1,0 +1,4827 @@
+{
+ "src": "configs/scripts/features/locations/locationInfos.ts + level-by-feature.ts + popup-game-mode.ts",
+ "catalogue": [
+  {
+   "name": "DOWNTOWN_STORY_01",
+   "file": "Classic/DOWNTOWN_STORY_01",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_JUMPTUMBLE"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_02",
+   "file": "Classic/DOWNTOWN_STORY_02",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_THIEFVAULT",
+    "TRICK_SPINNINGVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_03",
+   "file": "Classic/DOWNTOWN_STORY_03",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_REVERSEVAULT",
+    "TRICK_SPINNINGVAULT",
+    "TRICK_JUMPTUMBLE"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_04",
+   "file": "Classic/DOWNTOWN_STORY_04",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_REVERSEVAULT",
+    "TRICK_JUMPTUMBLE"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_05",
+   "file": "Classic/DOWNTOWN_STORY_05",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_BACKFLIP",
+    "TRICK_THIEFVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_06",
+   "file": "Classic/DOWNTOWN_STORY_06",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_THIEFVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_07",
+   "file": "Classic/DOWNTOWN_STORY_07",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_SCREWDRIVER",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_BACKFLIP"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_08",
+   "file": "Classic/DOWNTOWN_STORY_08",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_RAILFLIP",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_REVERSEVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_09",
+   "file": "Classic/DOWNTOWN_STORY_09",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_BARRELVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_REVERSEVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_10",
+   "file": "Classic/DOWNTOWN_STORY_10",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_OBSTACLEFRONTFLIP",
+    "TRICK_SCREWDRIVER",
+    "TRICK_THIEFVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_11",
+   "file": "Classic/DOWNTOWN_STORY_11",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_OBSTACLEFRONTFLIP",
+    "TRICK_JUMPOBSTACLE"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_01",
+   "file": "Classic/CONSTRUCTION_STORY_01",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_OBSTACLEFRONTFLIP",
+    "TRICK_BARRELVAULT"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_02",
+   "file": "Classic/CONSTRUCTION_STORY_02",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_DOUBLEKONG",
+    "TRICK_SPINNINGVAULT"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_03",
+   "file": "Classic/CONSTRUCTION_STORY_03",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BARJUMP",
+    "TRICK_BARJUMPSALTOLESS"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_04",
+   "file": "Classic/CONSTRUCTION_STORY_04",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_DASHVAULT",
+    "TRICK_RAILFLIP"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_05",
+   "file": "Classic/CONSTRUCTION_STORY_05",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_SPLITONE",
+    "TRICK_AIRBOMB",
+    "TRICK_DOUBLEKONG"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_06",
+   "file": "Classic/CONSTRUCTION_STORY_06",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_DESCENTVAULT",
+    "TRICK_SPLITONE",
+    "TRICK_AIRBOMB"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_07",
+   "file": "Classic/CONSTRUCTION_STORY_07",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_DESCENTVAULT",
+    "TRICK_BARJUMP"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_08",
+   "file": "Classic/CONSTRUCTION_STORY_08",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_DOUBLEKONG"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_09",
+   "file": "Classic/CONSTRUCTION_STORY_09",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_FOLDFLIP",
+    "TRICK_SWALLOW",
+    "TRICK_DASHVAULT"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_10",
+   "file": "Classic/CONSTRUCTION_STORY_10",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_FLIPANDROLL",
+    "TRICK_FOLDFLIP",
+    "TRICK_STRAIGHTLEGSFLIP"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_11",
+   "file": "Classic/CONSTRUCTION_STORY_11",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_BARRELVAULT",
+    "TRICK_FLIPANDROLL"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_01",
+   "file": "Classic/TECHPARK_STORY_01",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_360WALLCLING",
+    "TRICK_AIRSPIN",
+    "TRICK_SPLITONE"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_02",
+   "file": "Classic/TECHPARK_STORY_02",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_360WALLCLING",
+    "TRICK_DOUBLEKONG"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_03",
+   "file": "Classic/TECHPARK_STORY_03",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_UNDERBAR",
+    "TRICK_SLOWSPIN",
+    "TRICK_360WALLCLING"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_04",
+   "file": "Classic/TECHPARK_STORY_04",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_UNDERBAR",
+    "TRICK_DOUBLEKONG"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_05",
+   "file": "Classic/TECHPARK_STORY_05",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_DASHVAULT"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_06",
+   "file": "Classic/TECHPARK_STORY_06",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_CHEATGAINER",
+    "TRICK_HANDSPRINGTOROLL"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_07",
+   "file": "Classic/TECHPARK_STORY_07",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_JUMPOBSTACLE"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_08",
+   "file": "Classic/TECHPARK_STORY_08",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_SPIN360",
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_FLYINGARROW"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_09",
+   "file": "Classic/TECHPARK_STORY_09",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_KINGKONGJUMP",
+    "TRICK_SPIN360",
+    "TRICK_TRIPLESWING"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_10",
+   "file": "Classic/TECHPARK_STORY_10",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_SPINBICYCLE",
+    "TRICK_KINGKONGJUMP",
+    "TRICK_TRIPLEHIT"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_11",
+   "file": "Classic/TECHPARK_STORY_11",
+   "mode": "CLASSIC",
+   "tricks": [
+    "TRICK_LONGCIRCLE",
+    "TRICK_SPINBICYCLE",
+    "TRICK_SPLITONE"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_01_H",
+   "file": "HardMode/DOWNTOWN_STORY_01_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_JUMPTUMBLE_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_02_H",
+   "file": "HardMode/DOWNTOWN_STORY_02_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_THIEFVAULT_HARD",
+    "TRICK_SPINNINGVAULT_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_03_H",
+   "file": "HardMode/DOWNTOWN_STORY_03_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_REVERSEVAULT_HARD",
+    "TRICK_SPINNINGVAULT_HARD",
+    "TRICK_JUMPTUMBLE_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_04_H",
+   "file": "HardMode/DOWNTOWN_STORY_04_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_BACKFLIP_HARD",
+    "TRICK_REVERSEVAULT_HARD",
+    "TRICK_JUMPTUMBLE_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_05_H",
+   "file": "HardMode/DOWNTOWN_STORY_05_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_JUMPOBSTACLE_HARD",
+    "TRICK_BACKFLIP_HARD",
+    "TRICK_THIEFVAULT_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_06_H",
+   "file": "HardMode/DOWNTOWN_STORY_06_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS_HARD",
+    "TRICK_JUMPOBSTACLE_HARD",
+    "TRICK_THIEFVAULT_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_07_H",
+   "file": "HardMode/DOWNTOWN_STORY_07_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_SCREWDRIVER_HARD",
+    "TRICK_BARJUMPSALTOLESS_HARD",
+    "TRICK_BACKFLIP_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_08_H",
+   "file": "HardMode/DOWNTOWN_STORY_08_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_RAILFLIP_HARD",
+    "TRICK_JUMPOBSTACLE_HARD",
+    "TRICK_REVERSEVAULT_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_09_H",
+   "file": "HardMode/DOWNTOWN_STORY_09_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_BARRELVAULT_HARD",
+    "TRICK_SCREWDRIVER_HARD",
+    "TRICK_REVERSEVAULT_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_10_H",
+   "file": "HardMode/DOWNTOWN_STORY_10_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_OBSTACLEFRONTFLIP_HARD",
+    "TRICK_SCREWDRIVER_HARD",
+    "TRICK_THIEFVAULT_HARD"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_STORY_11_H",
+   "file": "HardMode/DOWNTOWN_STORY_11_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_MONKEYVAULT_HARD",
+    "TRICK_OBSTACLEFRONTFLIP_HARD",
+    "TRICK_JUMPOBSTACLE_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_01_H",
+   "file": "HardMode/CONSTRUCTION_STORY_01_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_BARRELVAULT_HARD",
+    "TRICK_OBSTACLEFRONTFLIP_HARD",
+    "TRICK_DOUBLEKONG_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_02_H",
+   "file": "HardMode/CONSTRUCTION_STORY_02_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_SPINNINGVAULT_HARD",
+    "TRICK_DOUBLEKONG_HARD",
+    "TRICK_BARJUMP_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_03_H",
+   "file": "HardMode/CONSTRUCTION_STORY_03_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_BARJUMP_HARD",
+    "TRICK_BARJUMPSALTOLESS_HARD",
+    "TRICK_DASHVAULT_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_04_H",
+   "file": "HardMode/CONSTRUCTION_STORY_04_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_RAILFLIP_HARD",
+    "TRICK_DASHVAULT_HARD",
+    "TRICK_AIRBOMB_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_05_H",
+   "file": "HardMode/CONSTRUCTION_STORY_05_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_DOUBLEKONG_HARD",
+    "TRICK_AIRBOMB_HARD",
+    "TRICK_SPLITONE_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_06_H",
+   "file": "HardMode/CONSTRUCTION_STORY_06_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_AIRBOMB_HARD",
+    "TRICK_SPLITONE_HARD",
+    "TRICK_DESCENTVAULT_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_07_H",
+   "file": "HardMode/CONSTRUCTION_STORY_07_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_BARJUMP_HARD",
+    "TRICK_DESCENTVAULT_HARD",
+    "TRICK_STRAIGHTLEGSFLIP_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_08_H",
+   "file": "HardMode/CONSTRUCTION_STORY_08_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_DOUBLEKONG_HARD",
+    "TRICK_STRAIGHTLEGSFLIP_HARD",
+    "TRICK_SWALLOW_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_09_H",
+   "file": "HardMode/CONSTRUCTION_STORY_09_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_DASHVAULT_HARD",
+    "TRICK_SWALLOW_HARD",
+    "TRICK_FOLDFLIP_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_10_H",
+   "file": "HardMode/CONSTRUCTION_STORY_10_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_STRAIGHTLEGSFLIP_HARD",
+    "TRICK_FOLDFLIP_HARD",
+    "TRICK_FLIPANDROLL_HARD"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_STORY_11_H",
+   "file": "HardMode/CONSTRUCTION_STORY_11_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_BARRELVAULT_HARD",
+    "TRICK_FLIPANDROLL_HARD",
+    "TRICK_BOOMBOOMSHHUH_HARD"
+   ]
+  },
+  {
+   "name": "TECHPARK_STORY_01_H",
+   "file": "HardMode/TECHPARK_STORY_01_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_360WALLCLING",
+    "TRICK_AIRSPIN",
+    "TRICK_SPLITONE"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_02_H",
+   "file": "HardMode/TECHPARK_STORY_02_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_360WALLCLING",
+    "TRICK_DOUBLEKONG"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_03_H",
+   "file": "HardMode/TECHPARK_STORY_03_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_UNDERBAR",
+    "TRICK_SLOWSPIN",
+    "TRICK_360WALLCLING"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_04_H",
+   "file": "HardMode/TECHPARK_STORY_04_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_UNDERBAR",
+    "TRICK_DOUBLEKONG"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_05_H",
+   "file": "HardMode/TECHPARK_STORY_05_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_DASHVAULT"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_06_H",
+   "file": "HardMode/TECHPARK_STORY_06_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_CHEATGAINER",
+    "TRICK_HANDSPRINGTOROLL"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_07_H",
+   "file": "HardMode/TECHPARK_STORY_07_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_JUMPOBSTACLE"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_08_H",
+   "file": "HardMode/TECHPARK_STORY_08_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_SPIN360",
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_FLYINGARROW"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_09_H",
+   "file": "HardMode/TECHPARK_STORY_09_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_KINGKONGJUMP",
+    "TRICK_SPIN360",
+    "TRICK_TRIPLESWING"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_10_H",
+   "file": "HardMode/TECHPARK_STORY_10_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_SPINBICYCLE",
+    "TRICK_KINGKONGJUMP",
+    "TRICK_TRIPLEHIT"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "TECHPARK_STORY_11_H",
+   "file": "HardMode/TECHPARK_STORY_11_H",
+   "mode": "HARD_MODE",
+   "tricks": [
+    "TRICK_LONGCIRCLE",
+    "TRICK_SPINBICYCLE",
+    "TRICK_SPLITONE"
+   ],
+   "bonus": "bonus_Hardmode_3"
+  },
+  {
+   "name": "CONSTRUCTION_BONUS_01_LDay",
+   "file": "Fillers_Levels/CONSTRUCTION_BONUS_01_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_SPLITONE",
+    "TRICK_DASHVAULT"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_BONUS_02_LDay",
+   "file": "Fillers_Levels/CONSTRUCTION_BONUS_02_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_DASHVAULT"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_BONUS_04_LDay",
+   "file": "Fillers_Levels/CONSTRUCTION_BONUS_04_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_SIDEFLIP",
+    "TRICK_SPLITONE",
+    "TRICK_BARJUMP"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_BONUS_06_LDay",
+   "file": "Fillers_Levels/CONSTRUCTION_BONUS_06_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_SIDEFLIP",
+    "TRICK_MONKEYVAULT"
+   ]
+  },
+  {
+   "name": "CONSTRUCTION_BONUS_07_LDay",
+   "file": "Fillers_Levels/CONSTRUCTION_BONUS_07_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_JUMPWHEEL",
+    "TRICK_TRIPLESWING",
+    "TRICK_DESCENTVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_BONUS_01_LDay",
+   "file": "Fillers_Levels/DOWNTOWN_BONUS_01_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_VERTVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_BARJUMPSALTOLESS"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_BONUS_02_LDay",
+   "file": "Fillers_Levels/DOWNTOWN_BONUS_02_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_ROCKETVAULT",
+    "TRICK_RAILFLIP",
+    "TRICK_SPINNINGVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_BONUS_03_LDay",
+   "file": "Fillers_Levels/DOWNTOWN_BONUS_03_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_AIRSPIN",
+    "TRICK_OBSTACLEFRONTFLIP",
+    "TRICK_SPINNINGVAULT"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_BONUS_04_LDay",
+   "file": "Fillers_Levels/DOWNTOWN_BONUS_04_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_SIDEBOMB",
+    "TRICK_MONKEYVAULT",
+    "TRICK_JUMPOBSTACLE"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_BONUS_07_LDay",
+   "file": "Fillers_Levels/DOWNTOWN_BONUS_07_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_SWALLOW"
+   ]
+  },
+  {
+   "name": "TECHPARK_BONUS_01_LDay",
+   "file": "Fillers_Levels/TECHPARK_BONUS_01_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_AIRSPIN",
+    "TRICK_SPINBICYCLE"
+   ]
+  },
+  {
+   "name": "TECHPARK_BONUS_05_LDay",
+   "file": "Fillers_Levels/TECHPARK_BONUS_05_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_JUMPDOWNROLL"
+   ]
+  },
+  {
+   "name": "TECHPARK_BONUS_06_LDay",
+   "file": "Fillers_Levels/TECHPARK_BONUS_06_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_TRIPLETRICKTOSWALLOW"
+   ]
+  },
+  {
+   "name": "TECHPARK_BONUS_07_LDay",
+   "file": "Fillers_Levels/TECHPARK_BONUS_07_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_WALLBACKROLL",
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_LONGCIRCLE"
+   ]
+  },
+  {
+   "name": "TECHPARK_BONUS_09_LDay",
+   "file": "Fillers_Levels/TECHPARK_BONUS_09_LDay",
+   "mode": "DAILY_LEVEL",
+   "tricks": [
+    "TRICK_DOUBLESPINTOROLL",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_HANDSPRING"
+   ]
+  },
+  {
+   "name": "EVENT_STORY_01_s",
+   "file": "Events/EVENT_STORY_01_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_FLIPANDROLL"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_02_s",
+   "file": "Events/EVENT_STORY_02_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_THIEFVAULT"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_03_s",
+   "file": "Events/EVENT_STORY_03_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_AIRSPIN"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_04_s",
+   "file": "Events/EVENT_STORY_04_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_AIRSPIN",
+    "TRICK_DASHVAULT",
+    "TRICK_SIDEFLIP"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_05_s",
+   "file": "Events/EVENT_STORY_05_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_06_s",
+   "file": "Events/EVENT_STORY_06_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_FOLDFLIP",
+    "TRICK_360WALLCLING"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_07_s",
+   "file": "Events/EVENT_STORY_07_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_REVERSEVAULT",
+    "TRICK_SWALLOW"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_08_s",
+   "file": "Events/EVENT_STORY_08_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_MONKEYVAULT"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_09_s",
+   "file": "Events/EVENT_STORY_09_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_SIDEFLIP",
+    "TRICK_DASHVAULT"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_10_s",
+   "file": "Events/EVENT_STORY_10_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_SIDEFLIP",
+    "TRICK_BARRELVAULT"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_STORY_11_s",
+   "file": "Events/EVENT_STORY_11_s",
+   "mode": "EVENT_LEVEL",
+   "event": "SAKURA",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_WALLBACKROLL",
+    "TRICK_THIEFVAULT"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Events_Base"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_01",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_01",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHVAULT",
+    "TRICK_HANDSPRING",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_AIRBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_02",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_02",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_VERTVAULT",
+    "TRICK_DIVEDOWN",
+    "TRICK_HANDSPRING",
+    "TRICK_COOLSWING",
+    "TRICK_AIRBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_03",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_03",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_SPIN360",
+    "TRICK_KINGKONGJUMP",
+    "TRICK_SPINNINGVAULT",
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_DASHTOFRONTFLIP",
+    "TRICK_SIDEBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_04",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_04",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_DASHTOFRONTFLIP",
+    "TRICK_360WALLCLING",
+    "TRICK_BACKFLIP",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_FLYINGARROW",
+    "TRICK_WALLBACKROLL"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_05",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_05",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_SIDEBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_06",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_06",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+    "TRICK_SIDEFLIP"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_07",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_07",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_AIRBOMB",
+    "TRICK_FLYINGARROW",
+    "TRICK_SWALLOW",
+    "TRICK_REVERSEVAULT",
+    "TRICK_KINGKONGTOBEND"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_08",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_08",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_BARRELVAULT",
+    "TRICK_DOUBLEBACK",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_DOUBLEKONG",
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_SLOWSPIN"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_09",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_09",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_SCREWDRIVER",
+    "TRICK_TRIPLEHIT",
+    "TRICK_BARJUMP"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_10",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_10",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_SPINBICYCLE",
+    "TRICK_LONGCIRCLE",
+    "TRICK_GATEVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_TRIPLEHIT"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_11",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_11",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+    "TRICK_AIRBOMB",
+    "TRICK_UNDERBAR",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_12",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_12",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_COOLSWING",
+    "TRICK_RAILFLIP",
+    "TRICK_AIRBOMB",
+    "TRICK_UNDERBAR"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_13",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_13",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_AIRSPIN",
+    "TRICK_SCREWDRIVER",
+    "TRICK_BACKFLIP",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPINNINGVAULT"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_14",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_14",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_FOLDFLIP",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_SCREWDRIVER",
+    "TRICK_SWALLOW"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_CYBERSPACE_15",
+   "file": "Events/Cyberspace/EVENT_CYBERSPACE_15",
+   "mode": "EVENT_LEVEL",
+   "event": "CYBERSPACE",
+   "location": "CONSTRUCTION",
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_VERTVAULT",
+    "TRICK_DESCENTVAULT",
+    "TRICK_SPINBICYCLE",
+    "TRICK_SIDEBOMB",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Events_DataCoin"
+  },
+  {
+   "name": "EVENT_NickPro_01",
+   "file": "Events/Event_NickPro/EVENT_NickPro_01",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_DASHVAULT",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_BACKFLIP",
+    "TRICK_ROCKETVAULT"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_02",
+   "file": "Events/Event_NickPro/EVENT_NickPro_02",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_SIDEFLIP",
+    "TRICK_REVERSEVAULT",
+    "TRICK_SPINBICYCLE",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHTOFRONTFLIP"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_03",
+   "file": "Events/Event_NickPro/EVENT_NickPro_03",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPINBICYCLE"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_04",
+   "file": "Events/Event_NickPro/EVENT_NickPro_04",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_GATEVAULT",
+    "TRICK_SPIN360",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_05",
+   "file": "Events/Event_NickPro/EVENT_NickPro_05",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_BARRELVAULT",
+    "TRICK_SIDEFLIP"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_06",
+   "file": "Events/Event_NickPro/EVENT_NickPro_06",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_SPIN360",
+    "TRICK_SIDEBOMB",
+    "TRICK_AIRBOMB",
+    "TRICK_JUMPWHEEL",
+    "TRICK_360WALLCLING"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_07",
+   "file": "Events/Event_NickPro/EVENT_NickPro_07",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_GATEVAULT",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_ROCKETVAULT"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_08",
+   "file": "Events/Event_NickPro/EVENT_NickPro_08",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SLOWSPIN",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_09",
+   "file": "Events/Event_NickPro/EVENT_NickPro_09",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_REVERSEVAULT",
+    "TRICK_GATEVAULT",
+    "TRICK_ROCKETVAULT",
+    "TRICK_MONKEYVAULT",
+    "TRICK_VERTVAULT",
+    "TRICK_JUMPOBSTACLE"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_10",
+   "file": "Events/Event_NickPro/EVENT_NickPro_10",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_REVERSEVAULT",
+    "TRICK_SPINNINGVAULT",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_THIEFVAULT",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_BARJUMP",
+    "TRICK_SWALLOW",
+    "TRICK_THIEFVAULT"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NickPro_11",
+   "file": "Events/Event_NickPro/EVENT_NickPro_11",
+   "mode": "EVENT_LEVEL",
+   "event": "NICKPRO",
+   "location": "TECHPARK",
+   "tricks": [
+    "TRICK_SPINVAULT",
+    "TRICK_CHEATGAINER",
+    "TRICK_THIEFVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_LONGCIRCLE",
+    "TRICK_MONKEYTOBACKFLIP"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Events_NickPro"
+  },
+  {
+   "name": "EVENT_NOIR_01",
+   "file": "Events/Noir/EVENT_NOIR_01",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_WALLBACKROLL",
+    "TRICK_REVERSEVAULT",
+    "TRICK_DESCENTVAULT"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_02",
+   "file": "Events/Noir/EVENT_NOIR_02",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_DASHTOFRONTFLIP",
+    "TRICK_BARJUMP",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_03",
+   "file": "Events/Noir/EVENT_NOIR_03",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_FOLDFLIP",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_MONKEYVAULT"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_04",
+   "file": "Events/Noir/EVENT_NOIR_04",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_WALLBACKROLL",
+    "TRICK_RAILFLIP",
+    "TRICK_JUMPOBSTACLE"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_05",
+   "file": "Events/Noir/EVENT_NOIR_05",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_MONKEYTOBOMB"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_06",
+   "file": "Events/Noir/EVENT_NOIR_06",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_FOLDFLIP",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_07",
+   "file": "Events/Noir/EVENT_NOIR_07",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_BACKFLIP",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+    "TRICK_JUMPSPINVAULT"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_08",
+   "file": "Events/Noir/EVENT_NOIR_08",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_FRONTFLIPLEGSUP",
+    "TRICK_SPIN360",
+    "TRICK_TRIPLEHIT",
+    "TRICK_KINGKONGTOBEND"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_09",
+   "file": "Events/Noir/EVENT_NOIR_09",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_SPIN360",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_FOLDFLIP"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_10",
+   "file": "Events/Noir/EVENT_NOIR_10",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_FLYINGARROW",
+    "TRICK_RAILFLIP",
+    "TRICK_SPINNINGVAULT"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_11",
+   "file": "Events/Noir/EVENT_NOIR_11",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARRELVAULT",
+    "TRICK_WALLBACKROLL",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_12",
+   "file": "Events/Noir/EVENT_NOIR_12",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_FLIPANDROLL",
+    "TRICK_DESCENTVAULT",
+    "TRICK_JUMPWHEEL"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_13",
+   "file": "Events/Noir/EVENT_NOIR_13",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_SIDEBOMB",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_GATEVAULT"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_14",
+   "file": "Events/Noir/EVENT_NOIR_14",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_SPLITONE",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_JUMPWHEEL",
+    "TRICK_SLOWSPIN"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_NOIR_15",
+   "file": "Events/Noir/EVENT_NOIR_15",
+   "mode": "EVENT_LEVEL",
+   "event": "NOIR",
+   "location": "TECHPARK",
+   "hunterSkin": "NOIR",
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_SPINBICYCLE",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_STRAIGHTLEGSFLIP"
+   ],
+   "bonus": "bonus_Event_Noir",
+   "coins": "coin_Events_Noir"
+  },
+  {
+   "name": "EVENT_SFMAY_01",
+   "file": "Events/SFMAY/EVENT_SFMAY_01",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_VERTVAULT"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_02",
+   "file": "Events/SFMAY/EVENT_SFMAY_02",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_FRONTFLIPLEGSUP",
+    "TRICK_CHEATGAINER",
+    "TRICK_JUMPWHEEL",
+    "TRICK_VERTVAULT",
+    "TRICK_SLOWSPIN"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_03",
+   "file": "Events/SFMAY/EVENT_SFMAY_03",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_WALLHOP360",
+    "TRICK_DASHVAULT",
+    "TRICK_DOUBLEBACK"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_04",
+   "file": "Events/SFMAY/EVENT_SFMAY_04",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_COOLSWING",
+    "TRICK_RAILFLIP"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_05",
+   "file": "Events/SFMAY/EVENT_SFMAY_05",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_CHEATGAINER",
+    "TRICK_DOUBLEBACK",
+    "TRICK_FLYINGARROW"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_06",
+   "file": "Events/SFMAY/EVENT_SFMAY_06",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_SCREWDRIVER",
+    "TRICK_BACKFLIP",
+    "TRICK_SPLITONE",
+    "TRICK_BARJUMP"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_07",
+   "file": "Events/SFMAY/EVENT_SFMAY_07",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_SPINBICYCLE",
+    "TRICK_RAILFLIP"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_08",
+   "file": "Events/SFMAY/EVENT_SFMAY_08",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_DOUBLESPINVAULT"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_09",
+   "file": "Events/SFMAY/EVENT_SFMAY_09",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_GATEVAULT",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_HANDSPRINGTOROLL"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_10",
+   "file": "Events/SFMAY/EVENT_SFMAY_10",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_AIRBOMB",
+    "TRICK_FLIPANDROLL",
+    "TRICK_UNDERBAR",
+    "TRICK_HANDSPRING"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_SFMAY_11",
+   "file": "Events/SFMAY/EVENT_SFMAY_11",
+   "mode": "EVENT_LEVEL",
+   "event": "SFMAY",
+   "location": "TECHPARK",
+   "hunterSkin": "SFMAY",
+   "tricks": [
+    "TRICK_UNDERBAR",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_FLYINGARROW",
+    "TRICK_DIVEDOWN",
+    "TRICK_BARJUMP"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_SFMAY"
+  },
+  {
+   "name": "EVENT_NP_01",
+   "file": "Events/NP/EVENT_NP_01",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_DOUBLESPINTOROLL",
+    "TRICK_SPINBICYCLE",
+    "TRICK_TRIPLESWING",
+    "TRICK_BARJUMP"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_02",
+   "file": "Events/NP/EVENT_NP_02",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_SPINBICYCLE",
+    "TRICK_WALLHOP360",
+    "TRICK_DOUBLEKONG",
+    "TRICK_DASHVAULT",
+    "TRICK_GATEVAULT"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_03",
+   "file": "Events/NP/EVENT_NP_03",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_GATEVAULT",
+    "TRICK_AIRBOMB",
+    "TRICK_WALLBACKROLL",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_04",
+   "file": "Events/NP/EVENT_NP_04",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_REVERSEVAULT",
+    "TRICK_WALLBACKROLL",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPLITONE",
+    "TRICK_RAILFLIP"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_05",
+   "file": "Events/NP/EVENT_NP_05",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_OBSTACLEFRONTFLIP"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_06",
+   "file": "Events/NP/EVENT_NP_06",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_DOUBLEBACK"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_07",
+   "file": "Events/NP/EVENT_NP_07",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_TRIPLETRICKTOSWALLOW"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_08",
+   "file": "Events/NP/EVENT_NP_08",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_FLYINGARROW",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_REVERSEVAULT"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_09",
+   "file": "Events/NP/EVENT_NP_09",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_RAILFLIP",
+    "TRICK_AIRSPIN",
+    "TRICK_DOUBLEBACK",
+    "TRICK_FOLDFLIP",
+    "TRICK_THIEFVAULT"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_10",
+   "file": "Events/NP/EVENT_NP_10",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_FLIPANDROLL",
+    "TRICK_THIEFVAULT",
+    "TRICK_LONGCIRCLE",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NP_11",
+   "file": "Events/NP/EVENT_NP_11",
+   "mode": "EVENT_LEVEL",
+   "event": "NP",
+   "location": "TECHPARK",
+   "hunterSkin": "NP",
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_LONGCIRCLE",
+    "TRICK_SWALLOW",
+    "TRICK_TRIPLEHIT"
+   ],
+   "bonus": "bonus_Event_NP",
+   "coins": "coin_Event_NP"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_01",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_01",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_FLIPANDROLL"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_02",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_04",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_DIVEDOWN",
+    "TRICK_VERTVAULT",
+    "TRICK_AIRBOMB",
+    "TRICK_COOLSWING"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_03",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_07",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_DASHVAULT",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_BACKFLIP",
+    "TRICK_ROCKETVAULT"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_04",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_10",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_REVERSEVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_BARRELVAULT"
+   ],
+   "bonus": "bonus_Classic",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_05",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_13",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_BARJUMP"
+   ],
+   "bonus": "bonus_Classic",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_06",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_02",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_AIRSPIN"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_07",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_05",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_BARRELVAULT",
+    "TRICK_DOUBLEBACK",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_DOUBLEKONG",
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_SLOWSPIN"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_08",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_08",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPINBICYCLE"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_09",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_11",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_REVERSEVAULT",
+    "TRICK_RAILFLIP"
+   ],
+   "bonus": "bonus_Classic",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_10",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_14",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_WALLHOP360",
+    "TRICK_DASHVAULT",
+    "TRICK_DOUBLEBACK"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_11",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_03",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_MONKEYVAULT"
+   ],
+   "bonus": "bonus_Event",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_12",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_06",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_FOLDFLIP",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_SCREWDRIVER",
+    "TRICK_SWALLOW"
+   ],
+   "bonus": "bonus_Event_Cyberspace",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_13",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_09",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_SPIN360",
+    "TRICK_SIDEBOMB",
+    "TRICK_AIRBOMB",
+    "TRICK_JUMPWHEEL",
+    "TRICK_360WALLCLING"
+   ],
+   "bonus": "bonus_Event_NickPro",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_14",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_12",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_DESCENTVAULT",
+    "TRICK_AIRBOMB",
+    "TRICK_SPLITONE"
+   ],
+   "bonus": "bonus_Classic",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_NEKKIFEST_15",
+   "file": "Events/NekkiFest/EVENT_NEKKIFEST_15",
+   "mode": "EVENT_LEVEL",
+   "event": "NEKKIFEST",
+   "location": "TECHPARK",
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_VERTVAULT"
+   ],
+   "bonus": "bonus_Event_SFMAY",
+   "coins": "coin_Event_NekkiFest"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_01",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_01",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_SWALLOW",
+    "TRICK_DIVEDOWN"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_02",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_02",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_DOUBLEBACK"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_03",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_03",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_FOLDFLIP",
+    "TRICK_FLIPANDROLL",
+    "TRICK_FLYINGARROW"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_04",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_04",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_AIRBOMB",
+    "TRICK_FLYINGARROW",
+    "TRICK_GATEVAULT",
+    "TRICK_VERTVAULT"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_05",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_05",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_REVERSEVAULT",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_VERTVAULT"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_06",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_06",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_FLYINGARROW",
+    "TRICK_WALLHOP360",
+    "TRICK_REVERSEVAULT"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_07",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_07",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_BARJUMP",
+    "TRICK_FOLDFLIP"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_08",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_08",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_DASHVAULT",
+    "TRICK_JUMPSPINVAULT"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_09",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_09",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_MONKEYVAULT",
+    "TRICK_DOUBLEKONG",
+    "TRICK_BARJUMP"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_10",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_10",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_DASHVAULT",
+    "TRICK_UNDERBAR"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_PYRAMIDS_11",
+   "file": "Events/Pyramids/EVENT_PYRAMIDS_11",
+   "mode": "EVENT_LEVEL",
+   "event": "PYRAMIDS",
+   "location": "TECHPARK",
+   "hunterSkin": "MUMMY",
+   "tricks": [
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_DIVEDOWN",
+    "TRICK_REVERSEVAULT"
+   ],
+   "bonus": "bonus_Event_Pyramids",
+   "coins": "coin_Event_Pyramids"
+  },
+  {
+   "name": "EVENT_SANTANY_01",
+   "file": "Events/SantaNY/EVENT_SANTANY_01",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_RAILFLIP",
+    "TRICK_SIDEFLIP"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_02",
+   "file": "Events/SantaNY/EVENT_SANTANY_02",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_OBSTACLEFRONTFLIP",
+    "TRICK_ROCKETVAULT"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_03",
+   "file": "Events/SantaNY/EVENT_SANTANY_03",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_ROCKETVAULT"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_04",
+   "file": "Events/SantaNY/EVENT_SANTANY_04",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_05",
+   "file": "Events/SantaNY/EVENT_SANTANY_05",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_KINGKONGJUMP",
+    "TRICK_OBSTACLEFRONTFLIP"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_06",
+   "file": "Events/SantaNY/EVENT_SANTANY_06",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_FOLDFLIP",
+    "TRICK_BARJUMP",
+    "TRICK_MONKEYTOBOMB"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_07",
+   "file": "Events/SantaNY/EVENT_SANTANY_07",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_GATEVAULT",
+    "TRICK_SWALLOW",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_08",
+   "file": "Events/SantaNY/EVENT_SANTANY_08",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_DIVEDOWN",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_09",
+   "file": "Events/SantaNY/EVENT_SANTANY_09",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_ROCKETVAULT",
+    "TRICK_SPINBICYCLE"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_10",
+   "file": "Events/SantaNY/EVENT_SANTANY_10",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_FLYINGARROW",
+    "TRICK_RAILFLIP"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "EVENT_SANTANY_11",
+   "file": "Events/SantaNY/EVENT_SANTANY_11",
+   "mode": "EVENT_LEVEL",
+   "event": "SANTANY",
+   "location": "TECHPARK",
+   "hunterSkin": "SANTA",
+   "tricks": [
+    "TRICK_DOUBLESPINTOROLL",
+    "TRICK_FOLDFLIP",
+    "TRICK_SPINVAULT",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "bonus": "bonus_Event_SantaNY",
+   "coins": "coin_Event_SantaNY"
+  },
+  {
+   "name": "DOWNTOWN_HERO_01",
+   "file": "Hero_Mod/Default/DOWNTOWN_HERO_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Default",
+   "heroModeId": 1,
+   "tricks": [
+    "TRICK_SIDEBOMB",
+    "TRICK_SPLITONE",
+    "TRICK_DASHTOFRONTFLIP"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_HERO_02",
+   "file": "Hero_Mod/Default/DOWNTOWN_HERO_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Default",
+   "heroModeId": 1,
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_SWALLOW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_HANDSPRING"
+   ]
+  },
+  {
+   "name": "DOWNTOWN_HERO_03",
+   "file": "Hero_Mod/Default/DOWNTOWN_HERO_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Default",
+   "heroModeId": 1,
+   "tricks": [
+    "TRICK_THIEFVAULT",
+    "TRICK_AIRSPIN",
+    "TRICK_SIDEFLIP"
+   ]
+  },
+  {
+   "name": "DANSER_HERO_01",
+   "file": "Hero_Mod/Danser/DANSER_HERO_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_FLIPANDROLL"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_02",
+   "file": "Hero_Mod/Danser/DANSER_HERO_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_THIEFVAULT"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_03",
+   "file": "Hero_Mod/Danser/DANSER_HERO_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_AIRSPIN"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_04",
+   "file": "Hero_Mod/Danser/DANSER_HERO_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_AIRSPIN",
+    "TRICK_DASHVAULT",
+    "TRICK_SIDEFLIP"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_05",
+   "file": "Hero_Mod/Danser/DANSER_HERO_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_06",
+   "file": "Hero_Mod/Danser/DANSER_HERO_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_FOLDFLIP",
+    "TRICK_360WALLCLING"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_07",
+   "file": "Hero_Mod/Danser/DANSER_HERO_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_REVERSEVAULT",
+    "TRICK_SWALLOW"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_08",
+   "file": "Hero_Mod/Danser/DANSER_HERO_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_MONKEYVAULT"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_09",
+   "file": "Hero_Mod/Danser/DANSER_HERO_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_SIDEFLIP",
+    "TRICK_DASHVAULT"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_10",
+   "file": "Hero_Mod/Danser/DANSER_HERO_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_SIDEFLIP",
+    "TRICK_BARRELVAULT"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "DANSER_HERO_11",
+   "file": "Hero_Mod/Danser/DANSER_HERO_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Sakura",
+   "heroModeId": 7,
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_WALLBACKROLL",
+    "TRICK_THIEFVAULT"
+   ],
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "SPIRIT_HERO_01",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHVAULT",
+    "TRICK_HANDSPRING",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_AIRBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_02",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_VERTVAULT",
+    "TRICK_DIVEDOWN",
+    "TRICK_HANDSPRING",
+    "TRICK_COOLSWING",
+    "TRICK_AIRBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_03",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_SPIN360",
+    "TRICK_KINGKONGJUMP",
+    "TRICK_SPINNINGVAULT",
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_DASHTOFRONTFLIP",
+    "TRICK_SIDEBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_04",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_DASHTOFRONTFLIP",
+    "TRICK_360WALLCLING",
+    "TRICK_BACKFLIP",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_FLYINGARROW",
+    "TRICK_WALLBACKROLL"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_05",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_SIDEBOMB"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_06",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_DOUBLESPINVAULT",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+    "TRICK_SIDEFLIP"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_07",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_AIRBOMB",
+    "TRICK_FLYINGARROW",
+    "TRICK_SWALLOW",
+    "TRICK_REVERSEVAULT",
+    "TRICK_KINGKONGTOBEND"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_08",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_BARRELVAULT",
+    "TRICK_DOUBLEBACK",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_DOUBLEKONG",
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_SLOWSPIN"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_09",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_SCREWDRIVER",
+    "TRICK_TRIPLEHIT",
+    "TRICK_BARJUMP"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_10",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_SPINBICYCLE",
+    "TRICK_LONGCIRCLE",
+    "TRICK_GATEVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_TRIPLEHIT"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_11",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+    "TRICK_AIRBOMB",
+    "TRICK_UNDERBAR",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_12",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_12",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_COOLSWING",
+    "TRICK_RAILFLIP",
+    "TRICK_AIRBOMB",
+    "TRICK_UNDERBAR"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_13",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_13",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_AIRSPIN",
+    "TRICK_SCREWDRIVER",
+    "TRICK_BACKFLIP",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPINNINGVAULT"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_14",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_14",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_FOLDFLIP",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_SCREWDRIVER",
+    "TRICK_SWALLOW"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "SPIRIT_HERO_15",
+   "file": "Hero_Mod/Spirit/SPIRIT_HERO_15",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Spirit",
+   "heroModeId": 8,
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_VERTVAULT",
+    "TRICK_DESCENTVAULT",
+    "TRICK_SPINBICYCLE",
+    "TRICK_SIDEBOMB",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "NICKPRO_HERO_01",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_DASHVAULT",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_BACKFLIP",
+    "TRICK_ROCKETVAULT"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_02",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_SIDEFLIP",
+    "TRICK_REVERSEVAULT",
+    "TRICK_SPINBICYCLE",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHTOFRONTFLIP"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_03",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPINBICYCLE"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_04",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_GATEVAULT",
+    "TRICK_SPIN360",
+    "TRICK_SCREWDRIVER"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_05",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_BARRELVAULT",
+    "TRICK_SIDEFLIP"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_06",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_SPIN360",
+    "TRICK_SIDEBOMB",
+    "TRICK_AIRBOMB",
+    "TRICK_JUMPWHEEL",
+    "TRICK_360WALLCLING"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_07",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_GATEVAULT",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_ROCKETVAULT"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_08",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SLOWSPIN",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_09",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_REVERSEVAULT",
+    "TRICK_GATEVAULT",
+    "TRICK_ROCKETVAULT",
+    "TRICK_MONKEYVAULT",
+    "TRICK_VERTVAULT",
+    "TRICK_JUMPOBSTACLE"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_10",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_REVERSEVAULT",
+    "TRICK_SPINNINGVAULT",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_THIEFVAULT",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_BARJUMP",
+    "TRICK_SWALLOW",
+    "TRICK_THIEFVAULT"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "NICKPRO_HERO_11",
+   "file": "Hero_Mod/NickPro/NICKPRO_HERO_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NickPro",
+   "heroModeId": 9,
+   "tricks": [
+    "TRICK_SPINVAULT",
+    "TRICK_CHEATGAINER",
+    "TRICK_THIEFVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_LONGCIRCLE",
+    "TRICK_MONKEYTOBACKFLIP"
+   ],
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "HERO_NOIR_01",
+   "file": "Hero_Mod/Noir/HERO_NOIR_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_WALLBACKROLL",
+    "TRICK_REVERSEVAULT",
+    "TRICK_DESCENTVAULT"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_02",
+   "file": "Hero_Mod/Noir/HERO_NOIR_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_DASHTOFRONTFLIP",
+    "TRICK_BARJUMP",
+    "TRICK_SCREWDRIVER"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_03",
+   "file": "Hero_Mod/Noir/HERO_NOIR_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_FOLDFLIP",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_MONKEYVAULT"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_04",
+   "file": "Hero_Mod/Noir/HERO_NOIR_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_WALLBACKROLL",
+    "TRICK_RAILFLIP",
+    "TRICK_JUMPOBSTACLE"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_05",
+   "file": "Hero_Mod/Noir/HERO_NOIR_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_MONKEYTOBOMB"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_06",
+   "file": "Hero_Mod/Noir/HERO_NOIR_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_FOLDFLIP",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_07",
+   "file": "Hero_Mod/Noir/HERO_NOIR_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_BACKFLIP",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+    "TRICK_JUMPSPINVAULT"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_08",
+   "file": "Hero_Mod/Noir/HERO_NOIR_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_FRONTFLIPLEGSUP",
+    "TRICK_SPIN360",
+    "TRICK_TRIPLEHIT",
+    "TRICK_KINGKONGTOBEND"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_09",
+   "file": "Hero_Mod/Noir/HERO_NOIR_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_SPIN360",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_FOLDFLIP"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_10",
+   "file": "Hero_Mod/Noir/HERO_NOIR_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_FLYINGARROW",
+    "TRICK_RAILFLIP",
+    "TRICK_SPINNINGVAULT"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_11",
+   "file": "Hero_Mod/Noir/HERO_NOIR_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARRELVAULT",
+    "TRICK_WALLBACKROLL",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_12",
+   "file": "Hero_Mod/Noir/HERO_NOIR_12",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_FLIPANDROLL",
+    "TRICK_DESCENTVAULT",
+    "TRICK_JUMPWHEEL"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_13",
+   "file": "Hero_Mod/Noir/HERO_NOIR_13",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_SIDEBOMB",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_GATEVAULT"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_14",
+   "file": "Hero_Mod/Noir/HERO_NOIR_14",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_SPLITONE",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_JUMPWHEEL",
+    "TRICK_SLOWSPIN"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_NOIR_15",
+   "file": "Hero_Mod/Noir/HERO_NOIR_15",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Noir",
+   "heroModeId": 10,
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_SPINBICYCLE",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_STRAIGHTLEGSFLIP"
+   ],
+   "hunterSkin": "NOIR",
+   "bonus": "bonus_Event_Noir"
+  },
+  {
+   "name": "HERO_SFMAY_01",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_VERTVAULT"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_02",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_FRONTFLIPLEGSUP",
+    "TRICK_CHEATGAINER",
+    "TRICK_JUMPWHEEL",
+    "TRICK_VERTVAULT",
+    "TRICK_SLOWSPIN"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_03",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_WALLHOP360",
+    "TRICK_DASHVAULT",
+    "TRICK_DOUBLEBACK"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_04",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_COOLSWING",
+    "TRICK_RAILFLIP"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_05",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_CHEATGAINER",
+    "TRICK_DOUBLEBACK",
+    "TRICK_FLYINGARROW"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_06",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_SCREWDRIVER",
+    "TRICK_BACKFLIP",
+    "TRICK_SPLITONE",
+    "TRICK_BARJUMP"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_07",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_SPINBICYCLE",
+    "TRICK_RAILFLIP"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_08",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_DOUBLESPINVAULT"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_09",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_GATEVAULT",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_HANDSPRINGTOROLL"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_10",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_AIRBOMB",
+    "TRICK_FLIPANDROLL",
+    "TRICK_UNDERBAR",
+    "TRICK_HANDSPRING"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_SFMAY_11",
+   "file": "Hero_Mod/SFMAY/HERO_SFMAY_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "SFMAY",
+   "heroModeId": 11,
+   "tricks": [
+    "TRICK_UNDERBAR",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_FLYINGARROW",
+    "TRICK_DIVEDOWN",
+    "TRICK_BARJUMP"
+   ],
+   "hunterSkin": "SFMAY",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_NP_01",
+   "file": "Hero_Mod/NP/HERO_NP_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_DOUBLESPINTOROLL",
+    "TRICK_SPINBICYCLE",
+    "TRICK_TRIPLESWING",
+    "TRICK_BARJUMP"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_02",
+   "file": "Hero_Mod/NP/HERO_NP_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_SPINBICYCLE",
+    "TRICK_WALLHOP360",
+    "TRICK_DOUBLEKONG",
+    "TRICK_DASHVAULT",
+    "TRICK_GATEVAULT"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_03",
+   "file": "Hero_Mod/NP/HERO_NP_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_GATEVAULT",
+    "TRICK_AIRBOMB",
+    "TRICK_WALLBACKROLL",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_04",
+   "file": "Hero_Mod/NP/HERO_NP_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_REVERSEVAULT",
+    "TRICK_WALLBACKROLL",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPLITONE",
+    "TRICK_RAILFLIP"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_05",
+   "file": "Hero_Mod/NP/HERO_NP_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_OBSTACLEFRONTFLIP"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_06",
+   "file": "Hero_Mod/NP/HERO_NP_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_DOUBLEBACK"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_07",
+   "file": "Hero_Mod/NP/HERO_NP_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_TRIPLETRICKTOSWALLOW"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_08",
+   "file": "Hero_Mod/NP/HERO_NP_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_FLYINGARROW",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_REVERSEVAULT"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_09",
+   "file": "Hero_Mod/NP/HERO_NP_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_RAILFLIP",
+    "TRICK_AIRSPIN",
+    "TRICK_DOUBLEBACK",
+    "TRICK_FOLDFLIP",
+    "TRICK_THIEFVAULT"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_10",
+   "file": "Hero_Mod/NP/HERO_NP_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_FLIPANDROLL",
+    "TRICK_THIEFVAULT",
+    "TRICK_LONGCIRCLE",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_SCREWDRIVER"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NP_11",
+   "file": "Hero_Mod/NP/HERO_NP_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "NP",
+   "heroModeId": 12,
+   "tricks": [
+    "TRICK_BARJUMP",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_LONGCIRCLE",
+    "TRICK_SWALLOW",
+    "TRICK_TRIPLEHIT"
+   ],
+   "hunterSkin": "NP",
+   "bonus": "bonus_Event_NP"
+  },
+  {
+   "name": "HERO_NEKKIFEST_01",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_FLIPANDROLL"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "HERO_NEKKIFEST_02",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_AIRSPIN"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "HERO_NEKKIFEST_03",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_MONKEYVAULT"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event"
+  },
+  {
+   "name": "HERO_NEKKIFEST_04",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_HANDSPRINGTOROLL",
+    "TRICK_DIVEDOWN",
+    "TRICK_VERTVAULT",
+    "TRICK_AIRBOMB",
+    "TRICK_COOLSWING"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "HERO_NEKKIFEST_05",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_BARRELVAULT",
+    "TRICK_DOUBLEBACK",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_DOUBLEKONG",
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_SLOWSPIN"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "HERO_NEKKIFEST_06",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_FOLDFLIP",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_SCREWDRIVER",
+    "TRICK_SWALLOW"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_Cyberspace"
+  },
+  {
+   "name": "HERO_NEKKIFEST_07",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_TRIPLETRICKTOSWALLOW",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_DASHVAULT",
+    "TRICK_WEBSTERWITHSALTO",
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_BACKFLIP",
+    "TRICK_ROCKETVAULT"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "HERO_NEKKIFEST_08",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_BACKFLIP",
+    "TRICK_BARRELVAULT",
+    "TRICK_DASHVAULT",
+    "TRICK_FLYINGARROW",
+    "TRICK_MONKEYVAULT",
+    "TRICK_SPINBICYCLE"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "HERO_NEKKIFEST_09",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_SPIN360",
+    "TRICK_SIDEBOMB",
+    "TRICK_AIRBOMB",
+    "TRICK_JUMPWHEEL",
+    "TRICK_360WALLCLING"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_NickPro"
+  },
+  {
+   "name": "HERO_NEKKIFEST_10",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_REVERSEVAULT",
+    "TRICK_SCREWDRIVER",
+    "TRICK_BARRELVAULT"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Classic"
+  },
+  {
+   "name": "HERO_NEKKIFEST_11",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_REVERSEVAULT",
+    "TRICK_RAILFLIP"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Classic"
+  },
+  {
+   "name": "HERO_NEKKIFEST_12",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_12",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_DESCENTVAULT",
+    "TRICK_AIRBOMB",
+    "TRICK_SPLITONE"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Classic"
+  },
+  {
+   "name": "HERO_NEKKIFEST_13",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_13",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_DASHVAULT",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_BARJUMP"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Classic"
+  },
+  {
+   "name": "HERO_NEKKIFEST_14",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_14",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_STRAIGHTLEGSFLIP",
+    "TRICK_WALLHOP360",
+    "TRICK_DASHVAULT",
+    "TRICK_DOUBLEBACK"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_NEKKIFEST_15",
+   "file": "Hero_Mod/Nekkifest/HERO_NEKKIFEST_15",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Nekkifest",
+   "heroModeId": 13,
+   "tricks": [
+    "TRICK_SLOWSPIN",
+    "TRICK_BOOMBOOMSHHUH",
+    "TRICK_JUMPTUMBLE",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_VERTVAULT"
+   ],
+   "hunterMode": true,
+   "hunterSkin": "NEKKIFEST",
+   "bonus": "bonus_Event_SFMAY"
+  },
+  {
+   "name": "HERO_PYRAMIDS_01",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_FLYINGARROW",
+    "TRICK_SWALLOW",
+    "TRICK_DIVEDOWN"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_02",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_DOUBLEKONG",
+    "TRICK_MONKEYTOBACKFLIP",
+    "TRICK_DOUBLEBACK"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_03",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_FOLDFLIP",
+    "TRICK_FLIPANDROLL",
+    "TRICK_FLYINGARROW"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_04",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_JUMPTUMBLE",
+    "TRICK_AIRBOMB",
+    "TRICK_FLYINGARROW",
+    "TRICK_GATEVAULT",
+    "TRICK_VERTVAULT"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_05",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_AIRBOMB",
+    "TRICK_REVERSEVAULT",
+    "TRICK_BARJUMPSALTOLESS",
+    "TRICK_DOUBLEJUMPROLL",
+    "TRICK_VERTVAULT"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_06",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_FLYINGARROW",
+    "TRICK_WALLHOP360",
+    "TRICK_REVERSEVAULT"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_07",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_BARJUMP",
+    "TRICK_FOLDFLIP"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_08",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_MONKEYTOBOMB",
+    "TRICK_DASHVAULT",
+    "TRICK_JUMPSPINVAULT"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_09",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_LONGJUMPTOBARREL",
+    "TRICK_MONKEYVAULT",
+    "TRICK_DOUBLEKONG",
+    "TRICK_BARJUMP"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_10",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_JUMPOBSTACLE",
+    "TRICK_DASHVAULT",
+    "TRICK_UNDERBAR"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_PYRAMIDS_11",
+   "file": "Hero_Mod/Pyramids/HERO_PYRAMIDS_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "Pyramids",
+   "heroModeId": 14,
+   "tricks": [
+    "TRICK_JUMPDOWNROLL",
+    "TRICK_DIVEDOWN",
+    "TRICK_REVERSEVAULT"
+   ],
+   "hunterSkin": "MUMMY",
+   "bonus": "bonus_Event_Pyramids"
+  },
+  {
+   "name": "HERO_SANTANY_01",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_01",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_RAILFLIP",
+    "TRICK_SIDEFLIP"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_02",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_02",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_CHEATGAINER",
+    "TRICK_OBSTACLEFRONTFLIP",
+    "TRICK_ROCKETVAULT"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_03",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_03",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_JUMPSPINVAULT",
+    "TRICK_ROCKETVAULT"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_04",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_04",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_ROLLTOSTRAIGHTLEGSFLIP"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_05",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_05",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_MONKEYVAULT",
+    "TRICK_KINGKONGJUMP",
+    "TRICK_OBSTACLEFRONTFLIP"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_06",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_06",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_FOLDFLIP",
+    "TRICK_BARJUMP",
+    "TRICK_MONKEYTOBOMB"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_07",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_07",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_COOLSWING",
+    "TRICK_GATEVAULT",
+    "TRICK_SWALLOW",
+    "TRICK_SCREWDRIVER"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_08",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_08",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_SWALLOW",
+    "TRICK_DIVEDOWN",
+    "TRICK_SCREWDRIVER"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_09",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_09",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_DIVEDOWN",
+    "TRICK_KINGKONGTOBEND",
+    "TRICK_ROCKETVAULT",
+    "TRICK_SPINBICYCLE"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_10",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_10",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_DOUBLEBACK",
+    "TRICK_FLYINGARROW",
+    "TRICK_RAILFLIP"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  },
+  {
+   "name": "HERO_SANTANY_11",
+   "file": "Hero_Mod/SantaNY/HERO_SANTANY_11",
+   "mode": "HERO_MODE",
+   "location": "DOWNTOWN",
+   "hero": "HeroSantaNY",
+   "heroModeId": 15,
+   "tricks": [
+    "TRICK_DOUBLESPINTOROLL",
+    "TRICK_FOLDFLIP",
+    "TRICK_SPINVAULT",
+    "TRICK_BARJUMPSALTOLESS"
+   ],
+   "hunterSkin": "SANTA",
+   "bonus": "bonus_Event_SantaNY"
+  }
+ ],
+ "modes": [
+  {
+   "mode": "CLASSIC",
+   "alias": "classic",
+   "button": "classic",
+   "icon": "Icons/icon_classic_mode",
+   "bg": "GameMode/game_mode_classic",
+   "layout": "HUGE"
+  },
+  {
+   "mode": "HARD_MODE",
+   "alias": "hardmode",
+   "button": "hardmode",
+   "icon": "Icons/icon_hardmode",
+   "bg": "GameMode/game_mode_hard",
+   "layout": "HUGE"
+  }
+ ],
+ "chain": {
+  "DOWNTOWN_STORY_01": {
+   "prev": null,
+   "price": 0,
+   "hintStars": 0
+  },
+  "DOWNTOWN_STORY_02": {
+   "prev": "DOWNTOWN_STORY_01",
+   "price": 300,
+   "hintStars": 1
+  },
+  "DOWNTOWN_STORY_03": {
+   "prev": "DOWNTOWN_STORY_02",
+   "price": 600,
+   "hintStars": 4
+  },
+  "DOWNTOWN_STORY_04": {
+   "prev": "DOWNTOWN_STORY_03",
+   "price": 1200,
+   "hintStars": 5
+  },
+  "DOWNTOWN_STORY_05": {
+   "prev": "DOWNTOWN_STORY_04",
+   "price": 1800,
+   "hintStars": 6
+  },
+  "DOWNTOWN_STORY_06": {
+   "prev": "DOWNTOWN_STORY_05",
+   "price": 2100,
+   "hintStars": 8
+  },
+  "DOWNTOWN_STORY_07": {
+   "prev": "DOWNTOWN_STORY_06",
+   "price": 1900,
+   "hintStars": 10
+  },
+  "DOWNTOWN_STORY_08": {
+   "prev": "DOWNTOWN_STORY_07",
+   "price": 2100,
+   "hintStars": 14
+  },
+  "DOWNTOWN_STORY_09": {
+   "prev": "DOWNTOWN_STORY_08",
+   "price": 2200,
+   "hintStars": 17
+  },
+  "DOWNTOWN_STORY_10": {
+   "prev": "DOWNTOWN_STORY_09",
+   "price": 1900,
+   "hintStars": 21
+  },
+  "DOWNTOWN_STORY_11": {
+   "prev": "DOWNTOWN_STORY_10",
+   "price": 1900,
+   "hintStars": 25
+  },
+  "CONSTRUCTION_STORY_01": {
+   "prev": "DOWNTOWN_STORY_11",
+   "price": 1900,
+   "hintStars": 31
+  },
+  "CONSTRUCTION_STORY_02": {
+   "prev": "CONSTRUCTION_STORY_01",
+   "price": 2000,
+   "hintStars": 34
+  },
+  "CONSTRUCTION_STORY_03": {
+   "prev": "CONSTRUCTION_STORY_02",
+   "price": 2100,
+   "hintStars": 37
+  },
+  "CONSTRUCTION_STORY_04": {
+   "prev": "CONSTRUCTION_STORY_03",
+   "price": 2200,
+   "hintStars": 42
+  },
+  "CONSTRUCTION_STORY_05": {
+   "prev": "CONSTRUCTION_STORY_04",
+   "price": 2200,
+   "hintStars": 45
+  },
+  "CONSTRUCTION_STORY_06": {
+   "prev": "CONSTRUCTION_STORY_05",
+   "price": 2000,
+   "hintStars": 50
+  },
+  "CONSTRUCTION_STORY_07": {
+   "prev": "CONSTRUCTION_STORY_06",
+   "price": 2200,
+   "hintStars": 53
+  },
+  "CONSTRUCTION_STORY_08": {
+   "prev": "CONSTRUCTION_STORY_07",
+   "price": 2100,
+   "hintStars": 60
+  },
+  "CONSTRUCTION_STORY_09": {
+   "prev": "CONSTRUCTION_STORY_08",
+   "price": 2200,
+   "hintStars": 63
+  },
+  "CONSTRUCTION_STORY_10": {
+   "prev": "CONSTRUCTION_STORY_09",
+   "price": 1900,
+   "hintStars": 70
+  },
+  "CONSTRUCTION_STORY_11": {
+   "prev": "CONSTRUCTION_STORY_10",
+   "price": 2100,
+   "hintStars": 73
+  },
+  "TECHPARK_STORY_01": {
+   "prev": "CONSTRUCTION_STORY_11",
+   "price": 2100,
+   "hintStars": 81
+  },
+  "TECHPARK_STORY_02": {
+   "prev": "TECHPARK_STORY_01",
+   "price": 2100,
+   "hintStars": 83
+  },
+  "TECHPARK_STORY_03": {
+   "prev": "TECHPARK_STORY_02",
+   "price": 2100,
+   "hintStars": 90
+  },
+  "TECHPARK_STORY_04": {
+   "prev": "TECHPARK_STORY_03",
+   "price": 2300,
+   "hintStars": 92
+  },
+  "TECHPARK_STORY_05": {
+   "prev": "TECHPARK_STORY_04",
+   "price": 2200,
+   "hintStars": 99
+  },
+  "TECHPARK_STORY_06": {
+   "prev": "TECHPARK_STORY_05",
+   "price": 2200,
+   "hintStars": 102
+  },
+  "TECHPARK_STORY_07": {
+   "prev": "TECHPARK_STORY_06",
+   "price": 2100,
+   "hintStars": 108
+  },
+  "TECHPARK_STORY_08": {
+   "prev": "TECHPARK_STORY_07",
+   "price": 2000,
+   "hintStars": 111
+  },
+  "TECHPARK_STORY_09": {
+   "prev": "TECHPARK_STORY_08",
+   "price": 2400,
+   "hintStars": 117
+  },
+  "TECHPARK_STORY_10": {
+   "prev": "TECHPARK_STORY_09",
+   "price": 2100,
+   "hintStars": 120
+  },
+  "TECHPARK_STORY_11": {
+   "prev": "TECHPARK_STORY_10",
+   "price": 2100,
+   "hintStars": 128
+  },
+  "DOWNTOWN_STORY_01_H": {
+   "prev": "DOWNTOWN_STORY_11",
+   "price": 0,
+   "hintStars": 32
+  },
+  "DOWNTOWN_STORY_02_H": {
+   "prev": "DOWNTOWN_STORY_01_H",
+   "price": 6900,
+   "hintStars": 40
+  },
+  "DOWNTOWN_STORY_03_H": {
+   "prev": "DOWNTOWN_STORY_02_H",
+   "price": 7800,
+   "hintStars": 48
+  },
+  "DOWNTOWN_STORY_04_H": {
+   "prev": "DOWNTOWN_STORY_03_H",
+   "price": 7400,
+   "hintStars": 56
+  },
+  "DOWNTOWN_STORY_05_H": {
+   "prev": "DOWNTOWN_STORY_04_H",
+   "price": 7300,
+   "hintStars": 66
+  },
+  "DOWNTOWN_STORY_06_H": {
+   "prev": "DOWNTOWN_STORY_05_H",
+   "price": 7000,
+   "hintStars": 76
+  },
+  "DOWNTOWN_STORY_07_H": {
+   "prev": "DOWNTOWN_STORY_06_H",
+   "price": 6900,
+   "hintStars": 87
+  },
+  "DOWNTOWN_STORY_08_H": {
+   "prev": "DOWNTOWN_STORY_07_H",
+   "price": 6900,
+   "hintStars": 96
+  },
+  "DOWNTOWN_STORY_09_H": {
+   "prev": "DOWNTOWN_STORY_08_H",
+   "price": 8100,
+   "hintStars": 105
+  },
+  "DOWNTOWN_STORY_10_H": {
+   "prev": "DOWNTOWN_STORY_09_H",
+   "price": 8100,
+   "hintStars": 114
+  },
+  "DOWNTOWN_STORY_11_H": {
+   "prev": "DOWNTOWN_STORY_10_H",
+   "price": 8500,
+   "hintStars": 123
+  },
+  "CONSTRUCTION_STORY_01_H": {
+   "prev": "DOWNTOWN_STORY_11_H",
+   "price": 7600,
+   "hintStars": 130
+  },
+  "CONSTRUCTION_STORY_02_H": {
+   "prev": "CONSTRUCTION_STORY_01_H",
+   "price": 7700,
+   "hintStars": 133
+  },
+  "CONSTRUCTION_STORY_03_H": {
+   "prev": "CONSTRUCTION_STORY_02_H",
+   "price": 8600,
+   "hintStars": 135
+  },
+  "CONSTRUCTION_STORY_04_H": {
+   "prev": "CONSTRUCTION_STORY_03_H",
+   "price": 8200,
+   "hintStars": 137
+  },
+  "CONSTRUCTION_STORY_05_H": {
+   "prev": "CONSTRUCTION_STORY_04_H",
+   "price": 8600,
+   "hintStars": 140
+  },
+  "CONSTRUCTION_STORY_06_H": {
+   "prev": "CONSTRUCTION_STORY_05_H",
+   "price": 7500,
+   "hintStars": 145
+  },
+  "CONSTRUCTION_STORY_07_H": {
+   "prev": "CONSTRUCTION_STORY_06_H",
+   "price": 7300,
+   "hintStars": 147
+  },
+  "CONSTRUCTION_STORY_08_H": {
+   "prev": "CONSTRUCTION_STORY_07_H",
+   "price": 7300,
+   "hintStars": 150
+  },
+  "CONSTRUCTION_STORY_09_H": {
+   "prev": "CONSTRUCTION_STORY_08_H",
+   "price": 7300,
+   "hintStars": 152
+  },
+  "CONSTRUCTION_STORY_10_H": {
+   "prev": "CONSTRUCTION_STORY_09_H",
+   "price": 7500,
+   "hintStars": 155
+  },
+  "CONSTRUCTION_STORY_11_H": {
+   "prev": "CONSTRUCTION_STORY_10_H",
+   "price": 7800,
+   "hintStars": 160
+  },
+  "TECHPARK_STORY_01_H": {
+   "prev": "CONSTRUCTION_STORY_11_H",
+   "price": 8700,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_02_H": {
+   "prev": "TECHPARK_STORY_01_H",
+   "price": 9100,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_03_H": {
+   "prev": "TECHPARK_STORY_02_H",
+   "price": 8800,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_04_H": {
+   "prev": "TECHPARK_STORY_03_H",
+   "price": 9100,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_05_H": {
+   "prev": "TECHPARK_STORY_04_H",
+   "price": 9000,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_06_H": {
+   "prev": "TECHPARK_STORY_05_H",
+   "price": 8700,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_07_H": {
+   "prev": "TECHPARK_STORY_06_H",
+   "price": 8700,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_08_H": {
+   "prev": "TECHPARK_STORY_07_H",
+   "price": 8600,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_09_H": {
+   "prev": "TECHPARK_STORY_08_H",
+   "price": 9900,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_10_H": {
+   "prev": "TECHPARK_STORY_09_H",
+   "price": 8600,
+   "hintStars": 0
+  },
+  "TECHPARK_STORY_11_H": {
+   "prev": "TECHPARK_STORY_10_H",
+   "price": 9800,
+   "hintStars": 0
+  }
+ },
+ "gates": {
+  "CONSTRUCTION": {
+   "feature": "SECOND_LOCATION",
+   "level": "DOWNTOWN_STORY_11"
+  },
+  "TECHPARK": {
+   "feature": "THIRD_LOCATION",
+   "level": "CONSTRUCTION_STORY_11"
+  }
+ },
+ "hardGates": {
+  "DOWNTOWN": {
+   "feature": "3",
+   "level": "DOWNTOWN_STORY_11"
+  },
+  "CONSTRUCTION": {
+   "feature": "6"
+  },
+  "TECHPARK": {
+   "feature": "8"
+  }
+ },
+ "features": {
+  "LEVEL_DAY": "DOWNTOWN_STORY_05",
+  "SECOND_LOCATION": "DOWNTOWN_STORY_11",
+  "HARDMODE": "DOWNTOWN_STORY_11",
+  "THIRD_LOCATION": "CONSTRUCTION_STORY_11",
+  "CHEST_IN_LOBBY": "DOWNTOWN_STORY_02",
+  "HARDMODE_SECOND": "DOWNTOWN_STORY_11_H",
+  "EVENTS": "DOWNTOWN_STORY_05"
+ },
+ "heroSource": "configs/scripts/features/hero-mod/hero-mod.ts"
+}

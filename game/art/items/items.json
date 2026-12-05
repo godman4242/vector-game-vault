@@ -1,0 +1,298 @@
+{
+ "fps": 20,
+ "use": {
+  "bonus": "bonus_Classic",
+  "coin": "coin_Silver"
+ },
+ "presets": {
+  "bonus_Classic": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Classic_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_26"
+   },
+   "pick": {
+    "file": "bonus_Classic_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_23_fast"
+   },
+   "fx": "VFX_pill_cube_OFF"
+  },
+  "coin_Silver": {
+   "kind": "sprite",
+   "idle": {
+    "file": "coin_Silver_idle.webp",
+    "frames": 46,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/credits"
+   },
+   "pick": {
+    "file": "coin_Silver_pick.webp",
+    "frames": 8,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/credits_off"
+   },
+   "fx": "VFX_coin_silver_OFF",
+   "sound": "coins"
+  },
+  "bonus_Hardmode": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Hardmode_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/DowntownNight/bonus_v4"
+   },
+   "pick": {
+    "file": "bonus_Hardmode_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/DowntownNight/bonus_v4_off"
+   },
+   "fx": "VFX_pill_triangel_OFF"
+  },
+  "bonus_Hardmode_2": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Hardmode_2_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/DowntownNight/bonus_v4_Green"
+   },
+   "pick": {
+    "file": "bonus_Hardmode_2_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/DowntownNight/bonus_v4_off_Green"
+   },
+   "fx": "VFX_pill_triangel_OFF_Green"
+  },
+  "bonus_Hardmode_3": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Hardmode_3_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/DowntownNight/bonus_v4_cian"
+   },
+   "pick": {
+    "file": "bonus_Hardmode_3_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/DowntownNight/bonus_v4_off_cian"
+   },
+   "fx": "VFX_pill_triangel_OFF_Cian"
+  },
+  "bonus_Event": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_blue"
+   },
+   "pick": {
+    "file": "bonus_Event_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_blue"
+   },
+   "fx": "VFX_pill_cube_OFF_blue"
+  },
+  "coin_Events_Base": {
+   "kind": "vfx",
+   "idleVfx": "VFX_Soda_Orange",
+   "fx": "VFX_SodaBurst_Orange",
+   "sound": "bonus_pickup_event"
+  },
+  "bonus_Event_Cyberspace": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_Cyberspace_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_purple"
+   },
+   "pick": {
+    "file": "bonus_Event_Cyberspace_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_purple"
+   },
+   "fx": "VFX_pill_cube_OFF_purple"
+  },
+  "coin_Events_DataCoin": {
+   "kind": "vfx",
+   "idleVfx": "VFX_DataCoin_Idle_Orange",
+   "fx": "VFX_DataCoin_Burst_Orange",
+   "sound": "bonus_pickup_event_cyberspace"
+  },
+  "bonus_Event_NickPro": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_NickPro_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_NickPro"
+   },
+   "pick": {
+    "file": "bonus_Event_NickPro_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_NickPro"
+   },
+   "fx": "VFX_pill_cube_OFF_NickPro"
+  },
+  "coin_Events_NickPro": {
+   "kind": "vfx",
+   "idleVfx": "VFX_LikeCoin_Idle",
+   "fx": "VFX_LikeCoin_Burst",
+   "sound": "bonus_pickup_event_NickPro"
+  },
+  "bonus_Event_Noir": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_Noir_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_Noir_yellow"
+   },
+   "pick": {
+    "file": "bonus_Event_Noir_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_Noir"
+   },
+   "fx": "VFX_pill_cube_OFF_Noir"
+  },
+  "coin_Events_Noir": {
+   "kind": "vfx",
+   "idleVfx": "VFX_NoirCoin_Idle",
+   "fx": "VFX_NoirCoin_Burst",
+   "sound": "coins_Noir"
+  },
+  "bonus_Event_SFMAY": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_SFMAY_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_SFMAY"
+   },
+   "pick": {
+    "file": "bonus_Event_SFMAY_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_SFMAY"
+   },
+   "fx": "VFX_pill_cube_OFF_SFMAY"
+  },
+  "coin_Event_SFMAY": {
+   "kind": "vfx",
+   "idleVfx": "VFX_SFMay_StoneLeaf_Idle",
+   "fx": "VFX_SFMay_StoneLeaf_Burst",
+   "sound": "coins_SFMAY"
+  },
+  "bonus_Event_NP": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_NP_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_NP"
+   },
+   "pick": {
+    "file": "bonus_Event_NP_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_NP"
+   },
+   "fx": "VFX_pill_cube_OFF_NP"
+  },
+  "coin_Event_NP": {
+   "kind": "vfx",
+   "idleVfx": "VFX_NP_Crown_Idle",
+   "fx": "VFX_NP_Crown_Burst",
+   "sound": "coins_NP"
+  },
+  "coin_Event_NekkiFest": {
+   "kind": "vfx",
+   "idleVfx": "VFX_Nekkifest_Ball_Idle",
+   "fx": "VFX_Nekkifest_Ball_Burst",
+   "sound": "coins_NekkiFest"
+  },
+  "bonus_Event_Pyramids": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_Pyramids_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_Pyramids"
+   },
+   "pick": {
+    "file": "bonus_Event_Pyramids_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_Pyramids"
+   },
+   "fx": "VFX_pill_cube_OFF_Pyramids"
+  },
+  "coin_Event_Pyramids": {
+   "kind": "vfx",
+   "idleVfx": "VFX_Pyramids_BagCoin_Idle",
+   "fx": "VFX_Pyramids_BagCoin_Burst",
+   "sound": "bonus_pickup_event_Pyramids"
+  },
+  "bonus_Event_SantaNY": {
+   "kind": "sprite",
+   "idle": {
+    "file": "bonus_Event_SantaNY_idle.webp",
+    "frames": 16,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_idle_event_SantaNY"
+   },
+   "pick": {
+    "file": "bonus_Event_SantaNY_pick.webp",
+    "frames": 11,
+    "w": 100,
+    "h": 100,
+    "from": "Assets/GameContent/Textures/LevelContent/Animations/cube_off_event_SantaNY"
+   },
+   "fx": "VFX_pill_cube_OFF_SantaNY"
+  },
+  "coin_Event_SantaNY": {
+   "kind": "vfx",
+   "idleVfx": "VFX_SantaNY_GiftBox_Idle",
+   "fx": "VFX_SantaNY_GiftBox_Burst",
+   "sound": "coins_SantaNY"
+  }
+ }
+}

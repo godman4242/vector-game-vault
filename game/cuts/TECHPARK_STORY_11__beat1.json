@@ -1,0 +1,245 @@
+{
+ "id": "TECHPARK_STORY_11/beat1",
+ "level": "TECHPARK_STORY_11",
+ "kind": "beat",
+ "fps": 60,
+ "start": {
+  "on": "enter",
+  "rect": [
+   120,
+   -250,
+   100,
+   250
+  ],
+  "node": "COM",
+  "ai": 0
+ },
+ "anchor": {
+  "x": 120,
+  "y": -250
+ },
+ "span": [
+  120,
+  120
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "DefaultSpawn",
+    "x": -50,
+    "y": -100,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     0,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   },
+   "at": 288
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     0,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   },
+   "at": 204
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.8,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     100,
+     -1930,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoom80",
+    "tmpl": "CameraZoom"
+   }
+  },
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "$",
+   "anim": "CSYardCS02GirlPart1",
+   "frame": 30,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     120,
+     -250,
+     100,
+     250
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "TriggerStartRunForward",
+    "tmpl": "ForcedAnimation"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp54814732812",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     930,
+     -300,
+     100,
+     300
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "OpenDoor"
+   },
+   "at": 88
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1280,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   },
+   "at": 288
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1280,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   },
+   "at": 204
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1280,
+     -400,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   },
+   "at": 204
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2120,
+     -606,
+     300,
+     620
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "Control",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2120,
+     -606,
+     300,
+     620
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 1,
+    "trigger": "Control",
+    "tmpl": "Control"
+   },
+   "at": 521
+  }
+ ]
+}

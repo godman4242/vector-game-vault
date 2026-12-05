@@ -1,0 +1,100 @@
+{
+ "id": "TECHPARK_STORY_01/opening",
+ "level": "TECHPARK_STORY_01",
+ "kind": "opening",
+ "fps": 60,
+ "start": {
+  "on": "birth",
+  "spawn": "SpawnTechnoCS01"
+ },
+ "anchor": {
+  "x": -13740,
+  "y": -3415
+ },
+ "span": [
+  -13740,
+  -13315
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "SpawnTechnoCS01",
+    "x": -13315,
+    "y": -3355,
+    "anim": "CSTechParkCS01Player",
+    "frame": 1
+   }
+  },
+  {
+   "id": "cs_techpark_cs01_main_glider_girl",
+   "kind": "prim",
+   "cls": "cs_techpark_cs01_main_glider_girl",
+   "o": 1,
+   "x": -13385,
+   "y": -4963
+  }
+ ],
+ "beats": [
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "Player",
+   "anim": "CSTechParkCS01Player",
+   "frame": 1,
+   "rev": false,
+   "cue": {
+    "on": "birth",
+    "spawn": "SpawnTechnoCS01",
+    "at": [
+     -13315,
+     -3355
+    ]
+   }
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "CSTechParkCS01MainGlider",
+   "frame": 1,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     -13740,
+     -3415,
+     500,
+     1000
+    ],
+    "node": "NPivot",
+    "ai": 0,
+    "o": 1,
+    "trigger": "TriggerCSTechnoCS01Glider",
+    "tmpl": "ModelAnimation"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -12713,
+     -3082,
+     160,
+     650
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 2,
+    "trigger": "CameraStart",
+    "tmpl": "CameraFollow"
+   },
+   "at": 47
+  }
+ ]
+}

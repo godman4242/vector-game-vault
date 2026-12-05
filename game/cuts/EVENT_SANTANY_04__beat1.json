@@ -1,0 +1,253 @@
+{
+ "id": "EVENT_SANTANY_04/beat1",
+ "level": "EVENT_SANTANY_04",
+ "kind": "beat",
+ "fps": 60,
+ "start": {
+  "on": "enter",
+  "rect": [
+   -1356,
+   -200,
+   150,
+   200
+  ],
+  "node": "COM",
+  "ai": -1
+ },
+ "anchor": {
+  "x": -1356,
+  "y": -200
+ },
+ "span": [
+  -1356,
+  -1356
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "PlayerSpawn",
+    "x": -3195,
+    "y": -71,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -3112,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -3112,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "vfx",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -3005,
+     -509,
+     100,
+     600
+    ],
+    "node": "COM",
+    "ai": -1
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp554921728",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -3005,
+     -509,
+     100,
+     600
+    ],
+    "node": "COM",
+    "ai": -1
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -2250,
+     -389,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   }
+  },
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "$",
+   "anim": "cs_Scaner",
+   "frame": 10,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -1356,
+     -200,
+     150,
+     200
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "TriggerScaner",
+    "tmpl": "ForcedAnimation"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp345",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -578,
+     -589,
+     50,
+     600
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "Up"
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp357",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -575,
+     -590,
+     50,
+     600
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "Up"
+   }
+  },
+  {
+   "t": null,
+   "do": "vfx",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -8,
+     -599,
+     100,
+     600
+    ],
+    "node": "COM",
+    "ai": -1
+   }
+  },
+  {
+   "t": null,
+   "do": "transform",
+   "name": "Transform_idp554921728",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -8,
+     -599,
+     100,
+     600
+    ],
+    "node": "COM",
+    "ai": -1
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -1,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -1,
+     -300,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   }
+  }
+ ]
+}

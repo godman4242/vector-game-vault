@@ -1,0 +1,27 @@
+{
+  "name": "Vector",
+  "short_name": "Vector",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#09171f",
+  "theme_color": "#09171f",
+  "icons": [
+    {
+      "src": "art/ui/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "art/ui/app-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

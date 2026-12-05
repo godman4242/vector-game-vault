@@ -1,0 +1,87 @@
+{
+ "id": "EVENT_SFMAY_10/opening",
+ "level": "EVENT_SFMAY_10",
+ "kind": "opening",
+ "fps": 60,
+ "start": {
+  "on": "birth",
+  "spawn": "PlayerSpawn"
+ },
+ "anchor": {
+  "x": 917,
+  "y": 88
+ },
+ "span": [
+  917,
+  917
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "PlayerSpawn",
+    "x": 917,
+    "y": 88,
+    "anim": "CS00RunFastFromRun",
+    "frame": 5
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "Player",
+   "anim": "CS00RunFastFromRun",
+   "frame": 5,
+   "rev": false,
+   "cue": {
+    "on": "birth",
+    "spawn": "PlayerSpawn",
+    "at": [
+     917,
+     88
+    ]
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1932,
+     -397,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     2233,
+     -3357,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   }
+  }
+ ]
+}

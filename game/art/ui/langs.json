@@ -1,0 +1,100 @@
+{
+ "langs": [
+  {
+   "lang": "English",
+   "code": "en",
+   "name": "ENGLISH",
+   "script": "latin"
+  },
+  {
+   "lang": "French",
+   "code": "fr",
+   "name": "FRANÇAIS",
+   "script": "latin"
+  },
+  {
+   "lang": "German",
+   "code": "de",
+   "name": "DEUTSCH",
+   "script": "latin"
+  },
+  {
+   "lang": "Italian",
+   "code": "it",
+   "name": "ITALIANO",
+   "script": "latin"
+  },
+  {
+   "lang": "Japanese",
+   "code": "ja",
+   "name": "日本語",
+   "script": "hieroglyphic"
+  },
+  {
+   "lang": "Korean",
+   "code": "ko",
+   "name": "한국어",
+   "script": "hieroglyphic"
+  },
+  {
+   "lang": "Portuguese",
+   "code": "pt",
+   "name": "PORTUGUÊS",
+   "script": "latin"
+  },
+  {
+   "lang": "Spanish",
+   "code": "es",
+   "name": "ESPAÑOL",
+   "script": "latin"
+  },
+  {
+   "lang": "Russian",
+   "code": "ru",
+   "name": "РУССКИЙ",
+   "script": "cyrillic"
+  },
+  {
+   "lang": "Turkish",
+   "code": "tr",
+   "name": "TÜRKÇE",
+   "script": "latin"
+  },
+  {
+   "lang": "ChineseSimplified",
+   "code": "zh-Hans",
+   "name": "汉语",
+   "script": "hieroglyphic"
+  },
+  {
+   "lang": "ChineseTraditional",
+   "code": "zh-Hant",
+   "name": "漢語",
+   "script": "hieroglyphic"
+  },
+  {
+   "lang": "Hindi",
+   "code": "hi",
+   "name": "HINDI",
+   "script": "devanagari"
+  },
+  {
+   "lang": "Thai",
+   "code": "th",
+   "name": "THAI",
+   "script": "abugida"
+  },
+  {
+   "lang": "Vietnamese",
+   "code": "vi",
+   "name": "VIETNAMESE",
+   "script": "latin"
+  }
+ ],
+ "default": "Russian",
+ "fallback": {
+  "Ukrainian": "Russian",
+  "Belarusian": "Russian",
+  "Chinese": "ChineseSimplified"
+ }
+}

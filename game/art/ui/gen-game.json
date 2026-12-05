@@ -1,0 +1,979 @@
+{
+ "gameplay-hud": {
+  ".bggradient": {
+   "_blendMode": 2.0,
+   "_gradientType": 1.0,
+   "_offset": 0.0,
+   "rect": {
+    "anchMax": [
+     1.0,
+     0.5
+    ],
+    "anchMin": [
+     0.0,
+     0.5
+    ],
+    "parent": [
+     2732.0,
+     128.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     952.00006,
+     416.0
+    ]
+   }
+  },
+  ".buttonexit > .touchzone": {
+   "_blendableTween": 0.0,
+   "_clickOnlyOnThisGO": 0.0,
+   "_disableImageOnNormal": 1.0,
+   "_disabled": 0.0,
+   "_highlightAlpha": 1.0,
+   "_id": 5.0,
+   "_normalAlpha": 0.0,
+   "_normalScale": 1.0,
+   "_pressedAlpha": 1.0,
+   "_pressedScale": 0.98,
+   "_transitionTime": 0.2,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     128.0,
+     128.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     205.0,
+     205.0
+    ]
+   }
+  },
+  ".buttonpause > .touchzone": {
+   "_blendableTween": 0.0,
+   "_clickOnlyOnThisGO": 0.0,
+   "_disableImageOnNormal": 1.0,
+   "_disabled": 0.0,
+   "_highlightAlpha": 1.0,
+   "_id": 5.0,
+   "_normalAlpha": 0.0,
+   "_normalScale": 1.0,
+   "_pressedAlpha": 1.0,
+   "_pressedScale": 0.98,
+   "_transitionTime": 0.2,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     128.0,
+     128.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     205.0,
+     205.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedbonuses": {
+   "ForceChangeState": 0.0,
+   "_breakOnModelUpdate": 0.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.0,
+     0.5
+    ],
+    "size": [
+     0.0,
+     100.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedbonuses > .lblcurrent": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     128.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedbonuses > .lbltotal": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     128.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedcoins > .icon": {
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     88.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedcoins > .lblcurrent": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     128.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedcoins > .lbltotal": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     1.0
+    ],
+    "anchMin": [
+     0.0,
+     1.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     37.236362,
+     128.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedtricks": {
+   "ForceChangeState": 0.0,
+   "_breakOnModelUpdate": 0.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.0,
+     0.5
+    ],
+    "size": [
+     0.0,
+     100.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedtricks > .lblcurrent": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     128.0
+    ]
+   }
+  },
+  ".currencygroup > .collectedtricks > .lbltotal": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     128.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint": {
+   "ForceChangeState": 0.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     1167.0,
+     184.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     218.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcount": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     485.6,
+     218.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     160.0,
+     100.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     485.6,
+     218.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     160.0,
+     100.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification": {
+   "ForceChangeState": 0.0,
+   "_breakOnModelUpdate": 0.0,
+   "_playIdleOnEnable": 1.0,
+   "_startDelay": 0.4,
+   "_startMovementDuration": 2.4,
+   "_transitionTime": 0.4,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     100.0,
+     100.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     144.0,
+     144.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .badgenew > .lblnew": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     1.0
+    ],
+    "anchMin": [
+     0.0,
+     1.0
+    ],
+    "parent": [
+     206.42,
+     125.5
+    ],
+    "piv": [
+     1.0,
+     0.5
+    ],
+    "size": [
+     97.422226,
+     97.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .badgenotificationprofit": {
+   "_duration": 1.2,
+   "_ease": 4.0,
+   "_interval": 0.0,
+   "_loopCount": -1.0,
+   "_loopYoyo": 1.0,
+   "_middleInterval": 0.0,
+   "_moveToStartFirst": 0.0,
+   "_onEnable": 0.0,
+   "_overrideXTransform": 1.0,
+   "_playIdleOnEnable": 0.0,
+   "_startDelay": 0.4,
+   "_startMovementDuration": 2.4,
+   "_stopOnDestroy": 1.0,
+   "_stopOnDisable": 1.0,
+   "_transitionTime": 0.4,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     152.0,
+     152.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     180.0,
+     180.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .badgenotificationprofit > .gloweffect": {
+   "_blendableTween": 0.0,
+   "_disableOnEnd": 0.0,
+   "_duration": 1.0,
+   "_ease": 8.0,
+   "_finishAlpha": 0.0,
+   "_finishScale": 1.2,
+   "_interval": 1.4,
+   "_loopCount": -1.0,
+   "_loopYoyo": 0.0,
+   "_middleInterval": 0.0,
+   "_onEnable": 1.0,
+   "_startAlpha": 0.18,
+   "_startDelay": 1.2,
+   "_startScale": 0.4,
+   "_stopOnDestroy": 1.0,
+   "_stopOnDisable": 1.0,
+   "rect": {
+    "anchMax": [
+     1.0,
+     1.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     180.0,
+     180.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .badgenotificationprofit > .lbltext": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     1.0,
+     1.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     180.0,
+     180.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     -114.577774,
+     -108.888885
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .bg": {
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     152.0,
+     152.0
+    ],
+    "piv": [
+     0.0,
+     0.5
+    ],
+    "size": [
+     0.0,
+     152.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .bg > .gloweffect": {
+   "_blendableTween": 0.0,
+   "_disableOnEnd": 0.0,
+   "_duration": 1.0,
+   "_ease": 8.0,
+   "_finishAlpha": 0.0,
+   "_finishScale": 1.2,
+   "_interval": 1.4,
+   "_loopCount": -1.0,
+   "_loopYoyo": 0.0,
+   "_middleInterval": 0.0,
+   "_onEnable": 1.0,
+   "_startAlpha": 0.18,
+   "_startDelay": 1.2,
+   "_startScale": 0.4,
+   "_stopOnDestroy": 1.0,
+   "_stopOnDisable": 1.0,
+   "rect": {
+    "anchMax": [
+     1.0,
+     1.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     0.0,
+     152.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     -36.0,
+     -24.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .bg > .lbltext": {
+   "VerticalImageAlignment": 1.0,
+   "_letterSpacing": -1.0,
+   "_localizationTextCase": 0.0,
+   "_maxHeightInLayout": -1.0,
+   "_maxLineLength": 0.0,
+   "_maxWidthInLayout": -1.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     1.0
+    ],
+    "anchMin": [
+     0.0,
+     1.0
+    ],
+    "parent": [
+     0.0,
+     152.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     25.0,
+     100.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .separator": {
+   "_blendMode": 2.0,
+   "_gradientType": 0.0,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     485.6,
+     218.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     132.0,
+     2.0
+    ]
+   }
+  },
+  ".layout > .buttoncheckpoint > .touchzone": {
+   "ForceChangeState": 0.0,
+   "_blendableTween": 0.0,
+   "_clickOnlyOnThisGO": 0.0,
+   "_disableImageOnNormal": 1.0,
+   "_disabled": 0.0,
+   "_highlightAlpha": 1.0,
+   "_id": 7.0,
+   "_normalAlpha": 0.0,
+   "_normalScale": 1.0,
+   "_pressedAlpha": 1.0,
+   "_pressedScale": 0.98,
+   "_transitionTime": 0.2,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     485.6,
+     218.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     434.66,
+     190.0
+    ]
+   }
+  },
+  ".layout > .buttonrefresh": {
+   "ForceChangeState": 0.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     1167.0,
+     184.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     218.0
+    ]
+   }
+  },
+  ".layout > .buttonrefresh > .touchzone": {
+   "_blendableTween": 0.0,
+   "_clickOnlyOnThisGO": 0.0,
+   "_disableImageOnNormal": 1.0,
+   "_disabled": 0.0,
+   "_highlightAlpha": 1.0,
+   "_id": 6.0,
+   "_normalAlpha": 0.0,
+   "_normalScale": 1.0,
+   "_pressedAlpha": 1.0,
+   "_pressedScale": 0.98,
+   "_transitionTime": 0.2,
+   "rect": {
+    "anchMax": [
+     0.5,
+     0.5
+    ],
+    "anchMin": [
+     0.5,
+     0.5
+    ],
+    "parent": [
+     290.0,
+     218.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     205.0,
+     205.0
+    ]
+   }
+  },
+  ".layout > .currencylabel": {
+   "_breakOnModelUpdate": 0.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     1167.0,
+     184.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     184.52
+    ]
+   }
+  },
+  ".layout > .currencylabel > .icon": {
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.0
+    ],
+    "anchMin": [
+     0.0,
+     0.0
+    ],
+    "parent": [
+     1167.0,
+     184.52
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     0.0,
+     88.0
+    ]
+   }
+  },
+  ".lblcurrentcoins > .icon": {
+   "rect": {
+    "anchMax": [
+     0.0,
+     1.0
+    ],
+    "anchMin": [
+     0.0,
+     1.0
+    ],
+    "parent": [
+     48.41,
+     128.0
+    ],
+    "piv": [
+     0.5,
+     0.5
+    ],
+    "size": [
+     128.0,
+     128.0
+    ]
+   }
+  },
+  ".separator > .boostergroup": {
+   "NotifyAboutTransformChanges": 0.0,
+   "_breakOnModelUpdate": 0.0,
+   "rect": {
+    "anchMax": [
+     0.0,
+     0.5
+    ],
+    "anchMin": [
+     0.0,
+     0.5
+    ],
+    "parent": [
+     128.0,
+     128.0
+    ],
+    "piv": [
+     0.0,
+     0.5
+    ],
+    "size": [
+     0.0,
+     128.0
+    ]
+   }
+  },
+  ":root": {
+   "ForceChangeState": 0.0,
+   "_breakOnModelUpdate": 0.0
+  },
+  "stateClass": {
+   "Checkpoint": "checkpoint",
+   "Disabled": "disabled",
+   "DontHaveBoosters": "donthaveboosters",
+   "Enabled": "enabled",
+   "Game": "game",
+   "Green": "green",
+   "HaveBoosters": "haveboosters",
+   "Hide": "hide",
+   "Max": "max",
+   "Multiplier": "multiplier",
+   "New": "new",
+   "Partially": "partially",
+   "Pause": "pause",
+   "Play": "play",
+   "Red": "red",
+   "Result": "result",
+   "Resurrection": "resurrection",
+   "UpgradeGreen": "upgradegreen",
+   "Yellow": "yellow"
+  },
+  "stateData": {
+   "> .layout > .buttoncheckpoint > .iconcheckpoint": {
+    "sprite": {
+     "checkpoint": "Icons/icon_Retry_checkpoint",
+     "resurrection": "Icons/icon_boost_firstaid"
+    }
+   },
+   "> .layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .bg": {
+    "sprite": {
+     "green": "Notifications/bg_notificator",
+     "new": "Notifications/bg_rhombus_notificator",
+     "play": "Notifications/bg_notificator_play",
+     "red": "Notifications/bg_notificator",
+     "upgradegreen": "Notifications/bg_rhombus_notificator",
+     "yellow": "Notifications/bg_notificator"
+    }
+   },
+   "> .layout > .buttoncheckpoint > .lblcountzero > .notificationholder > .badgenotification > .container > .bg > .gloweffect": {
+    "sprite": {
+     "green": "Notifications/glow_outline_round_54",
+     "new": "Notifications/glow_outline_rhombus_54",
+     "play": "Notifications/glow_outline_round_54",
+     "red": "Notifications/glow_outline_round_54",
+     "upgradegreen": "Notifications/glow_outline_rhombus_54",
+     "yellow": "Notifications/glow_outline_round_54"
+    }
+   }
+  }
+ }
+}

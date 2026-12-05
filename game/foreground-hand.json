@@ -1,0 +1,33 @@
+{
+  "DOWNTOWN_STORY_01": [
+    {"cls": "cons_prop", "x": 434, "h": 1.059},
+    {"cls": "v_billboard_1", "x": 1338, "h": 1.123, "flip": true},
+    {"cls": "v_billboard_1", "x": 6624, "h": 0.95, "flip": true},
+    {"cls": "v_billboard_1", "x": 8877, "h": 1.009},
+    {"cls": "v_billboard_2", "x": 9467, "h": 0.877, "flip": true},
+    {"cls": "v_water_tower", "x": 17198, "h": 1.114},
+    {"cls": "crane_hook", "x": 21907, "h": 0.972, "hang": true},
+    {"cls": "crane_hook", "x": 25590, "y": 1765, "hw": 1023, "hang": true},
+    {"cls": "crane_hook", "x": 27866, "h": 1.129, "flip": true, "hang": true},
+    {"cls": "v_billboard_2", "x": 33770, "h": 0.909, "flip": true},
+    {"cls": "v_crane_tile", "x": 36269, "h": 1.013},
+    {"cls": "v_crane_tile", "x": 36653, "h": 1.125, "flip": true},
+    {"cls": "cons_prop", "x": 37180, "h": 0.921, "flip": true},
+    {"cls": "cons_prop", "x": 3374, "y": -429, "hw": 808},
+    {"cls": "v_lamppost_1", "x": 5816, "y": 846, "hw": 558},
+    {"cls": "cons_columnwire", "x": 12959, "y": 1543, "hw": 863},
+    {"cls": "v_lamppost_1", "x": 13320, "y": 1475, "hw": 558},
+    {"cls": "construct_holder", "x": 14688, "y": 143, "hw": 747, "ext": "tile"},
+    {"cls": "v_billboard_2", "x": 16376, "y": 655, "hw": 595},
+    {"cls": "cons_columnwire", "x": 17532, "y": 1041, "hw": 1044},
+    {"cls": "park_prop_tile", "x": 18982, "y": 510, "hw": 601, "ext": "tile"},
+    {"cls": "cons_prop", "x": 23615, "y": 984, "hw": 1237},
+    {"cls": "cons_prop_tile", "x": 30490, "y": 2500, "hw": 954, "ext": "tile", "flip": true},
+    {"cls": "crane_hook", "x": 31242, "y": 3466, "hw": 1260, "hang": true},
+    {"cls": "cons_column", "x": 32960, "y": 3464, "hw": 909},
+    {"cls": "construct_holder", "x": 34106, "y": 3794, "hw": 607, "ext": "tile"},
+    {"cls": "construct_holder", "x": 34855, "y": 3792, "hw": 608, "ext": "tile"},
+    {"cls": "crane_full", "x": 26110, "y": 2142, "hw": 2198, "ext": "off", "flip": true},
+    {"cls": "v_billboard_2", "x": 11725, "y": 1447, "hw": 500}
+  ]
+}

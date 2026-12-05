@@ -1,0 +1,366 @@
+{
+ "src": "configs/scripts/features/heroes/heroes.ts",
+ "heroes": [
+  {
+   "id": 1,
+   "name": "Default",
+   "alias": "Runner",
+   "description": "Runner_description",
+   "shards": 0,
+   "dna": "dna_bottle_clerk_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "01_Default",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "01_Default_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "01_Default_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "hunter",
+   "alias": "Hunter",
+   "description": "Hunter_description",
+   "shards": 50,
+   "dna": "dna_bottle_hunter_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "02_Hunter",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "02_Hunter_FX",
+     "shards": 50
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Shadow",
+   "alias": "Shadow",
+   "description": "Shadow_description",
+   "shards": 1,
+   "paid": true,
+   "dna": "dna_bottle_shadow_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "03_Shadow",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "03_Shadow_FX",
+     "shards": 0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "AL",
+   "alias": "Android_Lady",
+   "description": "Android_Lady_description",
+   "shards": 50,
+   "dna": "dna_bottle_android_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "04_AndroidLady",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "04_AndroidLady_FX",
+     "shards": 50
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Miki",
+   "alias": "Micki",
+   "description": "Micki_description",
+   "shards": 50,
+   "dna": "dna_bottle_mickey_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "05_Mikki",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "05_Mikki_FX",
+     "shards": 50
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "GasMask",
+   "alias": "Mask",
+   "description": "Mask_description",
+   "shards": 50,
+   "dna": "dna_bottle_pyro_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "06_Mask",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "06_Mask_FX",
+     "shards": 50
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Sakura",
+   "alias": "Dancer",
+   "description": "Dancer_description",
+   "shards": 50,
+   "dna": "dna_bottle_sakura_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "07_Dancer",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "07_Dancer_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "07_Dancer_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Spirit",
+   "alias": "Spirit",
+   "description": "Spirit_description",
+   "shards": 50,
+   "dna": "dna_bottle_spirit_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "08_Spirit",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "08_Spirit_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "08_Spirit_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "NickPro",
+   "alias": "NickPro",
+   "description": "NickPro_description",
+   "shards": 50,
+   "dna": "dna_bottle_nickpro_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "09_NickPro",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "09_NickPro_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "09_NickPro_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Noir",
+   "alias": "noir",
+   "description": "noir_description",
+   "shards": 50,
+   "dna": "dna_bottle_noir_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "10_Noir",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "10_Noir_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "10_Noir_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "SFMAY",
+   "alias": "may",
+   "description": "may_description",
+   "shards": 50,
+   "dna": "dna_bottle_sfmay_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "11_SFMAY",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "11_SFMAY_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "11_SFMAY_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "NP",
+   "alias": "NP",
+   "description": "NP_description",
+   "shards": 50,
+   "dna": "dna_bottle_np_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "12_NP",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "12_NP_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "12_NP_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Nekkifest",
+   "alias": "Nekkifest",
+   "description": "nekkiFest_description",
+   "shards": 50,
+   "dna": "dna_bottle_nekkifest_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "13_Nekkifest",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "13_Nekkifest_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "13_Nekkifest_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Pyramids",
+   "alias": "Pyramidhero",
+   "description": "pyramidhero_description",
+   "shards": 50,
+   "dna": "dna_bottle_pyramids_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "14_Pyramids",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "14_Pyramids_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "14_Pyramids_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "HeroSantaNY",
+   "alias": "HeroSantaNY",
+   "description": "HeroSantaNY_description",
+   "shards": 50,
+   "dna": "dna_bottle_HeroSantaNY_1",
+   "vfxs": [
+    {
+     "id": 0,
+     "video": "15_SantaNY",
+     "shards": 0
+    },
+    {
+     "id": 1,
+     "video": "15_SantaNY_FX",
+     "shards": 50
+    },
+    {
+     "id": 2,
+     "video": "15_SantaNY_FX_HeroMode",
+     "shards": 0,
+     "obtainable": true
+    }
+   ]
+  }
+ ]
+}

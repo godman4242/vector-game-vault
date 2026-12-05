@@ -1,0 +1,134 @@
+{
+ "id": "TECHPARK_BONUS_05/entrance1",
+ "level": "TECHPARK_BONUS_05",
+ "kind": "entrance",
+ "fps": 60,
+ "start": {
+  "on": "timer",
+  "rect": [
+   13466,
+   -745,
+   150,
+   790
+  ],
+  "node": "COM",
+  "ai": 0
+ },
+ "anchor": {
+  "x": 13466,
+  "y": -745
+ },
+ "span": [
+  13466,
+  13466
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "DefaultSpawn",
+    "x": -40,
+    "y": -135,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  },
+  {
+   "id": "RevolutionGirl",
+   "kind": "extra",
+   "model": "RevolutionGirl",
+   "ai": 2,
+   "skins": [
+    "revolution_girl",
+    "tail"
+   ],
+   "spawn": {
+    "name": "GirlSpawn",
+    "o": 8,
+    "x": 14496,
+    "y": 1055,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     13040,
+     -2075,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   }
+  },
+  {
+   "t": 0,
+   "do": "spawn",
+   "model": "RevolutionGirl",
+   "spawn": "GirlSpawn",
+   "cue": {
+    "on": "timer",
+    "rect": [
+     13466,
+     -745,
+     150,
+     790
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 8,
+    "trigger": "TriggerGirlSpawn",
+    "tmpl": "Respawn_OnScreen"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "execute",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     14596,
+     630,
+     645,
+     85
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 5
+   },
+   "at": 150
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "glass_break",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     14596,
+     630,
+     645,
+     85
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 5
+   },
+   "at": 150
+  }
+ ]
+}

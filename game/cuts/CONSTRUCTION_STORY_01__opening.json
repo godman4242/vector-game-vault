@@ -1,0 +1,118 @@
+{
+ "id": "CONSTRUCTION_STORY_01/opening",
+ "level": "CONSTRUCTION_STORY_01",
+ "kind": "opening",
+ "fps": 60,
+ "start": {
+  "on": "birth",
+  "spawn": "SpawnCSyardcs01"
+ },
+ "anchor": {
+  "x": -8320,
+  "y": 1320
+ },
+ "span": [
+  -8320,
+  -8125
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "SpawnCSyardcs01",
+    "x": -8320,
+    "y": 1320,
+    "anim": "CSYardCS01PlayerPart1",
+    "frame": 5
+   }
+  },
+  {
+   "id": "cs02_truck2",
+   "kind": "prim",
+   "cls": "cs02_truck2",
+   "o": 2,
+   "x": -7725,
+   "y": 1390
+  }
+ ],
+ "beats": [
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "Player",
+   "anim": "CSYardCS01PlayerPart1",
+   "frame": 5,
+   "rev": false,
+   "cue": {
+    "on": "birth",
+    "spawn": "SpawnCSyardcs01",
+    "at": [
+     -8320,
+     1320
+    ]
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -8268,
+     -310,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   },
+   "at": 4
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "CSYardCS01Truck",
+   "frame": 8,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     -8125,
+     660,
+     500,
+     1000
+    ],
+    "node": "NPivot",
+    "ai": -1,
+    "o": 2,
+    "trigger": "TriggerCSYardCS01Truck",
+    "tmpl": "ModelAnimation"
+   },
+   "at": 6
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -7560,
+     1110,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   },
+   "at": 16
+  }
+ ]
+}

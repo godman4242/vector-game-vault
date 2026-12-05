@@ -1,0 +1,127 @@
+{
+ "id": "EVENT_CYBERSPACE_10/opening",
+ "level": "EVENT_CYBERSPACE_10",
+ "kind": "opening",
+ "fps": 60,
+ "start": {
+  "on": "birth",
+  "spawn": "PlayerSpawn"
+ },
+ "anchor": {
+  "x": -9,
+  "y": 81
+ },
+ "span": [
+  -9,
+  -9
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "PlayerSpawn",
+    "x": -9,
+    "y": 81,
+    "anim": "CS00RunFastFromRun",
+    "frame": 5
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "Player",
+   "anim": "CS00RunFastFromRun",
+   "frame": 5,
+   "rev": false,
+   "cue": {
+    "on": "birth",
+    "spawn": "PlayerSpawn",
+    "at": [
+     -9,
+     81
+    ]
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -22,
+     -588,
+     300,
+     620
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "Control",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     -22,
+     -588,
+     300,
+     620
+    ],
+    "node": "COM",
+    "ai": 0,
+    "o": 0,
+    "trigger": "Control",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "follow": "$",
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1000,
+     -406,
+     300,
+     400
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerStart",
+    "tmpl": "CameraFollow"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     1411.79,
+     -2097,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   }
+  }
+ ]
+}

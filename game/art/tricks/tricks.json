@@ -1,0 +1,566 @@
+{
+ "plate": {
+  "x": 0.5,
+  "y": 210.0,
+  "scale": 0.45,
+  "icon": {
+   "y": 193.0,
+   "scale": 1.6
+  },
+  "glow": {
+   "y": 255.0,
+   "scale": 1.96,
+   "alpha": 0.7216,
+   "speed": 0.4
+  },
+  "locked": {
+   "alpha": 0.64
+  },
+  "fade": 0.05,
+  "vfx": {
+   "x": 0.5,
+   "y": 170.0,
+   "name": "VFX_trick_OFF_blue"
+  },
+  "w": 384,
+  "h": 510
+ },
+ "modes": {
+  "CLASSIC": {
+   "body": "plate",
+   "vfx": "VFX_trick_OFF_blue"
+  },
+  "HARD_MODE": {
+   "body": "plate_hard",
+   "vfx": "VFX_trick_OFF_gold_2"
+  }
+ },
+ "caption": {
+  "rise": 150.0,
+  "time": 1.7,
+  "hold": 0.4
+ },
+ "locked": "Трюк не куплен",
+ "tricks": {
+  "TRICK_JUMPTUMBLE": {
+   "name": "Front Flip",
+   "icon": "TRACK_TRICK_JUMPTUMBLE",
+   "price": 0,
+   "stars": 0
+  },
+  "TRICK_SPINNINGVAULT": {
+   "name": "Reverse 360",
+   "icon": "TRACK_TRICK_SPINNINGVAULT",
+   "price": 0,
+   "stars": 0
+  },
+  "TRICK_THIEFVAULT": {
+   "name": "Thief Vault",
+   "icon": "TRACK_TRICK_THIEFVAULT",
+   "price": 300,
+   "stars": 1
+  },
+  "TRICK_REVERSEVAULT": {
+   "name": "Reverse Vault",
+   "icon": "TRACK_TRICK_REVERSEVAULT",
+   "price": 1500,
+   "stars": 4
+  },
+  "TRICK_BACKFLIP": {
+   "name": "Gainer",
+   "icon": "TRACK_TRICK_BACKFLIP",
+   "price": 2200,
+   "stars": 5
+  },
+  "TRICK_JUMPOBSTACLE": {
+   "name": "Box Jump",
+   "icon": "TRACK_TRICK_JUMPOBSTACLE",
+   "price": 3000,
+   "stars": 6
+  },
+  "TRICK_BARJUMPSALTOLESS": {
+   "name": "Lache",
+   "icon": "TRACK_TRICK_BARJUMPSALTOLESS",
+   "price": 3800,
+   "stars": 8
+  },
+  "TRICK_SCREWDRIVER": {
+   "name": "Kong 360 Dive Kong",
+   "icon": "TRACK_TRICK_SCREWDRIVER",
+   "price": 4600,
+   "stars": 10
+  },
+  "TRICK_RAILFLIP": {
+   "name": "Kong Front Hand Spring",
+   "icon": "TRACK_TRICK_RAILFLIP",
+   "price": 5400,
+   "stars": 15
+  },
+  "TRICK_BARRELVAULT": {
+   "name": "Reverse Pike",
+   "icon": "TRACK_TRICK_BARRELVAULT",
+   "price": 6200,
+   "stars": 19
+  },
+  "TRICK_OBSTACLEFRONTFLIP": {
+   "name": "Front Flip",
+   "icon": "TRACK_TRICK_OBSTACLEFRONTFLIP",
+   "price": 6700,
+   "stars": 22
+  },
+  "TRICK_MONKEYVAULT": {
+   "name": "Kong Vault",
+   "icon": "TRACK_TRICK_MONKEYVAULT",
+   "price": 7200,
+   "stars": 26
+  },
+  "TRICK_DOUBLEKONG": {
+   "name": "Double Kong",
+   "icon": "TRACK_TRICK_DOUBLEKONG",
+   "price": 5700,
+   "stars": 32
+  },
+  "TRICK_BARJUMP": {
+   "name": "Flyaway",
+   "icon": "TRACK_TRICK_BARJUMP",
+   "price": 6200,
+   "stars": 36
+  },
+  "TRICK_DASHVAULT": {
+   "name": "Dash Vault",
+   "icon": "TRACK_TRICK_DASHVAULT",
+   "price": 6700,
+   "stars": 39
+  },
+  "TRICK_AIRBOMB": {
+   "name": "Triple Side Flip",
+   "icon": "TRACK_TRICK_AIRBOMB",
+   "price": 7200,
+   "stars": 44
+  },
+  "TRICK_SPLITONE": {
+   "name": "Speed Vault Split Kick",
+   "icon": "TRACK_TRICK_SPLITONE",
+   "price": 7700,
+   "stars": 47
+  },
+  "TRICK_DESCENTVAULT": {
+   "name": "Descent",
+   "icon": "TRACK_TRICK_DESCENTVAULT",
+   "price": 8300,
+   "stars": 52
+  },
+  "TRICK_STRAIGHTLEGSFLIP": {
+   "name": "Webster",
+   "icon": "TRACK_TRICK_STRAIGHTLEGSFLIP",
+   "price": 8900,
+   "stars": 55
+  },
+  "TRICK_SWALLOW": {
+   "name": "Front Layout",
+   "icon": "TRACK_TRICK_SWALLOW",
+   "price": 9500,
+   "stars": 62
+  },
+  "TRICK_FOLDFLIP": {
+   "name": "High Box Jump",
+   "icon": "TRACK_TRICK_FOLDFLIP",
+   "price": 10100,
+   "stars": 65
+  },
+  "TRICK_FLIPANDROLL": {
+   "name": "Pike Jump",
+   "icon": "TRACK_TRICK_FLIPANDROLL",
+   "price": 10700,
+   "stars": 72
+  },
+  "TRICK_BOOMBOOMSHHUH": {
+   "name": "Webster pre x2",
+   "icon": "TRACK_TRICK_BOOMBOOMSHHUH",
+   "price": 11300,
+   "stars": 75
+  },
+  "TRICK_360WALLCLING": {
+   "name": "360 Cat Grab",
+   "icon": "TRACK_TRICK_360WALLCLING",
+   "price": 7500,
+   "stars": 83
+  },
+  "TRICK_SLOWSPIN": {
+   "name": "Layout Flyaway",
+   "icon": "TRACK_TRICK_SLOWSPIN",
+   "price": 12700,
+   "stars": 85
+  },
+  "TRICK_UNDERBAR": {
+   "name": "Underbar",
+   "icon": "TRACK_TRICK_UNDERBAR",
+   "price": 13400,
+   "stars": 92
+  },
+  "TRICK_JUMPDOWNROLL": {
+   "name": "Drop Reverse Vault",
+   "icon": "TRACK_TRICK_JUMPDOWNROLL",
+   "price": 14100,
+   "stars": 94
+  },
+  "TRICK_CHEATGAINER": {
+   "name": "Cheat Full",
+   "icon": "TRACK_TRICK_CHEATGAINER",
+   "price": 14800,
+   "stars": 101
+  },
+  "TRICK_FLYINGARROW": {
+   "name": "Kong + 360",
+   "icon": "TRACK_TRICK_FLYINGARROW",
+   "price": 9500,
+   "stars": 104
+  },
+  "TRICK_DOUBLESPINVAULT": {
+   "name": "360 Vault Kick Out",
+   "icon": "TRACK_TRICK_DOUBLESPINVAULT",
+   "price": 15700,
+   "stars": 110
+  },
+  "TRICK_SPIN360": {
+   "name": "360 Precision ",
+   "icon": "TRACK_TRICK_SPIN360",
+   "price": 16400,
+   "stars": 113
+  },
+  "TRICK_KINGKONGJUMP": {
+   "name": "Dive Kong",
+   "icon": "TRACK_TRICK_KINGKONGJUMP",
+   "price": 11000,
+   "stars": 119
+  },
+  "TRICK_SPINBICYCLE": {
+   "name": "Speed 360 Down",
+   "icon": "TRACK_TRICK_SPINBICYCLE",
+   "price": 11850,
+   "stars": 122
+  },
+  "TRICK_LONGCIRCLE": {
+   "name": "A-Twist Down",
+   "icon": "TRACK_TRICK_LONGCIRCLE",
+   "price": 20100,
+   "stars": 130
+  },
+  "TRICK_AIRSPIN": {
+   "name": "Double A-Twist",
+   "icon": "TRACK_TRICK_AIRSPIN",
+   "price": 7500,
+   "stars": 83
+  },
+  "TRICK_TRIPLEHIT": {
+   "name": "Front Fliip, Round Off, Side Flip",
+   "icon": "TRACK_TRICK_TRIPLEHIT",
+   "price": 11850,
+   "stars": 122
+  },
+  "TRICK_HANDSPRINGTOROLL": {
+   "name": "Roundoff Triple Pike Backflip",
+   "icon": "TRACK_TRICK_HANDSPRINGTOROLL",
+   "price": 9500,
+   "stars": 104
+  },
+  "TRICK_TRIPLESWING": {
+   "name": "Lache x3",
+   "icon": "TRACK_TRICK_TRIPLESWING",
+   "price": 11000,
+   "stars": 119
+  },
+  "TRICK_SPINNINGVAULT_HARD": {
+   "name": "Reverse 360",
+   "icon": "TRACK_TRICK_SPINNINGVAULT",
+   "price": 5400,
+   "stars": 42
+  },
+  "TRICK_THIEFVAULT_HARD": {
+   "name": "Thief Vault",
+   "icon": "TRACK_TRICK_THIEFVAULT",
+   "price": 5400,
+   "stars": 42
+  },
+  "TRICK_REVERSEVAULT_HARD": {
+   "name": "Reverse Vault",
+   "icon": "TRACK_TRICK_REVERSEVAULT",
+   "price": 12300,
+   "stars": 50
+  },
+  "TRICK_BACKFLIP_HARD": {
+   "name": "Gainer",
+   "icon": "TRACK_TRICK_BACKFLIP",
+   "price": 14100,
+   "stars": 58
+  },
+  "TRICK_JUMPOBSTACLE_HARD": {
+   "name": "Box Jump",
+   "icon": "TRACK_TRICK_JUMPOBSTACLE",
+   "price": 15900,
+   "stars": 68
+  },
+  "TRICK_BARJUMP_HARD": {
+   "name": "Flyaway",
+   "icon": "TRACK_TRICK_BARJUMP",
+   "price": 23000,
+   "stars": 135
+  },
+  "TRICK_SCREWDRIVER_HARD": {
+   "name": "Kong 360 Dive Kong",
+   "icon": "TRACK_TRICK_SCREWDRIVER",
+   "price": 19800,
+   "stars": 89
+  },
+  "TRICK_RAILFLIP_HARD": {
+   "name": "Kong Front Hand Spring",
+   "icon": "TRACK_TRICK_RAILFLIP",
+   "price": 21900,
+   "stars": 98
+  },
+  "TRICK_BARRELVAULT_HARD": {
+   "name": "Reverse Pike",
+   "icon": "TRACK_TRICK_BARRELVAULT",
+   "price": 22900,
+   "stars": 107
+  },
+  "TRICK_OBSTACLEFRONTFLIP_HARD": {
+   "name": "Front Flip",
+   "icon": "TRACK_TRICK_OBSTACLEFRONTFLIP",
+   "price": 26100,
+   "stars": 116
+  },
+  "TRICK_MONKEYVAULT_HARD": {
+   "name": "Kong Vault",
+   "icon": "TRACK_TRICK_MONKEYVAULT",
+   "price": 31700,
+   "stars": 125
+  },
+  "TRICK_JUMPTUMBLE_HARD": {
+   "name": "Front Flip",
+   "icon": "TRACK_TRICK_JUMPTUMBLE",
+   "price": 9200,
+   "stars": 34
+  },
+  "TRICK_BARJUMPSALTOLESS_HARD": {
+   "name": "Lache",
+   "icon": "TRACK_TRICK_BARJUMPSALTOLESS",
+   "price": 17700,
+   "stars": 78
+  },
+  "TRICK_VERTVAULT": {
+   "name": "Kong Dive Roll",
+   "icon": "TRACK_TRICK_VERTVAULT",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_ROCKETVAULT": {
+   "name": "Dash Vault",
+   "icon": "TRACK_TRICK_ROCKETVAULT",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_SIDEBOMB": {
+   "name": "Speed Vault to Gainer",
+   "icon": "TRACK_TRICK_SIDEBOMB",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_WEBSTERWITHSALTO": {
+   "name": "Webster Dub Front",
+   "icon": "TRACK_TRICK_WEBSTERWITHSALTO",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_DASHTOFRONTFLIP": {
+   "name": "Dash to Frontflip",
+   "icon": "TRACK_TRICK_DASHTOFRONTFLIP",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_TRIPLETRICKTOSWALLOW": {
+   "name": "Roundoff Back Handspring Back Layout",
+   "icon": "TRACK_TRICK_TRIPLETRICKTOSWALLOW",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_HANDSPRING": {
+   "name": "Roundoff Back Handspring",
+   "icon": "TRACK_TRICK_HANDSPRING",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_DIVEDOWN": {
+   "name": "Dive Roll",
+   "icon": "TRACK_TRICK_DIVEDOWN",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_SIDEFLIP": {
+   "name": "Side Flip",
+   "icon": "TRACK_TRICK_SIDEFLIP",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_MONKEYTOBOMB": {
+   "name": "Kong Gainer",
+   "icon": "TRACK_TRICK_MONKEYTOBOMB",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_JUMPWHEEL": {
+   "name": "Double Side Flip",
+   "icon": "TRACK_TRICK_JUMPWHEEL",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_GATEVAULT": {
+   "name": "Kong up Decent",
+   "icon": "TRACK_TRICK_GATEVAULT",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_DOUBLEBACK": {
+   "name": "Round Off Double Back",
+   "icon": "TRACK_TRICK_DOUBLEBACK",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_LONGJUMPTOBARREL": {
+   "name": "Running Cheat Gainer",
+   "icon": "TRACK_TRICK_LONGJUMPTOBARREL",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_COOLSWING": {
+   "name": "Lache to Leg Grab Lache",
+   "icon": "TRACK_TRICK_COOLSWING",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_JUMPSPINVAULT": {
+   "name": "360 + Kong",
+   "icon": "TRACK_TRICK_JUMPSPINVAULT",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_DOUBLEJUMPROLL": {
+   "name": "Double Front Hand Spring",
+   "icon": "TRACK_TRICK_DOUBLEJUMPROLL",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_ROLLTOSTRAIGHTLEGSFLIP": {
+   "name": "Dive Roll Kick Out",
+   "icon": "TRACK_TRICK_ROLLTOSTRAIGHTLEGSFLIP",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_MONKEYTOBACKFLIP": {
+   "name": "Kong to Scoot Backflip",
+   "icon": "TRACK_TRICK_MONKEYTOBACKFLIP",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_WALLBACKROLL": {
+   "name": "Climb up Roll to Back Roll",
+   "icon": "TRACK_TRICK_WALLBACKROLL",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_KINGKONGTOBEND": {
+   "name": "Kong Leg Grab",
+   "icon": "TRACK_TRICK_KINGKONGTOBEND",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_DOUBLESPINTOROLL": {
+   "name": "Double Front to Dive Roll",
+   "icon": "TRACK_TRICK_DOUBLESPINTOROLL",
+   "price": 1000,
+   "stars": 8
+  },
+  "TRICK_DOUBLEKONG_HARD": {
+   "name": "Double Kong",
+   "icon": "TRACK_TRICK_DOUBLEKONG",
+   "price": 20000,
+   "stars": 132
+  },
+  "TRICK_BARJUMP_HARD2": {
+   "name": "TRICK_BARJUMP_HARD2",
+   "icon": "TRACK_TRICK_BARJUMP",
+   "price": 23000,
+   "stars": 135
+  },
+  "TRICK_DASHVAULT_HARD": {
+   "name": "Dash Vault",
+   "icon": "TRACK_TRICK_DASHVAULT",
+   "price": 26000,
+   "stars": 137
+  },
+  "TRICK_AIRBOMB_HARD": {
+   "name": "Triple Side Flip",
+   "icon": "TRACK_TRICK_AIRBOMB",
+   "price": 29000,
+   "stars": 139
+  },
+  "TRICK_SPLITONE_HARD": {
+   "name": "Speed Vault Split Kick",
+   "icon": "TRACK_TRICK_SPLITONE",
+   "price": 32000,
+   "stars": 142
+  },
+  "TRICK_DESCENTVAULT_HARD": {
+   "name": "Descent",
+   "icon": "TRACK_TRICK_DESCENTVAULT",
+   "price": 35000,
+   "stars": 147
+  },
+  "TRICK_STRAIGHTLEGSFLIP_HARD": {
+   "name": "Webster",
+   "icon": "TRACK_TRICK_STRAIGHTLEGSFLIP",
+   "price": 38000,
+   "stars": 149
+  },
+  "TRICK_SWALLOW_HARD": {
+   "name": "Front Layout",
+   "icon": "TRACK_TRICK_SWALLOW",
+   "price": 41000,
+   "stars": 152
+  },
+  "TRICK_FOLDFLIP_HARD": {
+   "name": "High Box Jump",
+   "icon": "TRACK_TRICK_FOLDFLIP",
+   "price": 44000,
+   "stars": 154
+  },
+  "TRICK_FLIPANDROLL_HARD": {
+   "name": "Pike Jump",
+   "icon": "TRACK_TRICK_FLIPANDROLL",
+   "price": 47000,
+   "stars": 157
+  },
+  "TRICK_BOOMBOOMSHHUH_HARD": {
+   "name": "Webster pre x2",
+   "icon": "TRACK_TRICK_BOOMBOOMSHHUH",
+   "price": 50000,
+   "stars": 162
+  },
+  "TRICK_WEBSTER": {
+   "name": "Webster",
+   "icon": ""
+  },
+  "TRICK_SPINVAULT": {
+   "name": "Spin Vault",
+   "icon": "TRACK_TRICK_SPINVAULT"
+  },
+  "TRICK_WALLHOP360": {
+   "name": "360 Wall Hop",
+   "icon": "TRACK_TRICK_WALLHOP360"
+  },
+  "TRICK_FRONTFLIPLEGSUP": {
+   "name": "Frontflip Legs Up",
+   "icon": "TRACK_TRICK_FRONTFLIPLEGSUP"
+  }
+ }
+}

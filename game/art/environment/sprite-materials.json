@@ -1,0 +1,165 @@
+{
+ "materials": [
+  {
+   "guid": "62a9748c6cbe0a942bbb1b51a261a572",
+   "material": "Водопад SFMAY",
+   "uses": 10,
+   "places": [
+    "EVENT_SFMAY_09",
+    "EVENT_SFMAY_09",
+    "EVENT_SFMAY_10",
+    "EVENT_SFMAY_10",
+    "EVENT_SFMAY_11"
+   ],
+   "level": "EVENT_SFMAY_09",
+   "layer": 2,
+   "item": 769,
+   "x": 30755.6,
+   "y": 586,
+   "w": 300,
+   "h": 600,
+   "factor": 1
+  },
+  {
+   "guid": "9bb48df1d91e0754d9e4c9dd8748e8e1",
+   "material": "Жар огня Pyramids",
+   "uses": 456,
+   "places": [
+    "EVENT_PYRAMIDS_01",
+    "EVENT_PYRAMIDS_01",
+    "EVENT_PYRAMIDS_01",
+    "EVENT_PYRAMIDS_01",
+    "EVENT_PYRAMIDS_01"
+   ],
+   "level": "EVENT_PYRAMIDS_01",
+   "layer": 1,
+   "item": 710,
+   "x": 12779,
+   "y": 1679,
+   "w": 45,
+   "h": 74,
+   "factor": 1
+  },
+  {
+   "guid": "b317a30ecc1768d44863bf02d1f32114",
+   "material": "Искажение стены Cyberspace",
+   "uses": 1816,
+   "places": [
+    "EVENT_CYBERSPACE_01",
+    "EVENT_CYBERSPACE_01",
+    "EVENT_CYBERSPACE_01",
+    "EVENT_CYBERSPACE_01",
+    "EVENT_CYBERSPACE_01"
+   ],
+   "level": "EVENT_CYBERSPACE_05",
+   "layer": 2,
+   "item": 158,
+   "x": 15674,
+   "y": 470,
+   "w": 1024,
+   "h": 1024,
+   "factor": 1
+  },
+  {
+   "guid": "c971a38ffafbdec40917a1cea812c8cd",
+   "material": "Качание NP, большое",
+   "uses": 376,
+   "places": [
+    "EVENT_NP_01",
+    "EVENT_NP_01",
+    "EVENT_NP_01",
+    "EVENT_NP_01",
+    "EVENT_NP_01"
+   ],
+   "level": "EVENT_NP_01",
+   "layer": 2,
+   "item": 557,
+   "x": 23452,
+   "y": -1300,
+   "w": 506.25,
+   "h": 600,
+   "factor": 1
+  },
+  {
+   "guid": "dde383722f8d1ea4caa4d3b654b44ee4",
+   "material": "Качание NP, малое",
+   "uses": 12,
+   "places": [
+    "EVENT_NP_01",
+    "EVENT_NP_01",
+    "EVENT_NP_01",
+    "EVENT_NP_01",
+    "EVENT_NP_01"
+   ],
+   "level": "EVENT_NP_01",
+   "layer": 2,
+   "item": 569,
+   "x": 23676.6,
+   "y": -1084.4,
+   "w": 65,
+   "h": 90,
+   "factor": 1
+  },
+  {
+   "guid": "33fb28815653e334f93381f4c274de65",
+   "material": "Тёмная завеса Pyramids и SantaNY",
+   "uses": 28,
+   "places": [
+    "EVENT_PYRAMIDS_08",
+    "EVENT_PYRAMIDS_08",
+    "EVENT_PYRAMIDS_08",
+    "EVENT_PYRAMIDS_08",
+    "EVENT_PYRAMIDS_09"
+   ],
+   "level": "EVENT_PYRAMIDS_10",
+   "layer": 1,
+   "item": 353,
+   "x": 8405.5,
+   "y": 2000,
+   "w": 4350,
+   "h": 2000,
+   "factor": 1
+  },
+  {
+   "guid": "bf2b8dd3f7759034f8b0789b9ecdbcf0",
+   "material": "Точечная волна NP, обратная",
+   "uses": 58,
+   "places": [
+    "EVENT_NP_02",
+    "EVENT_NP_02",
+    "EVENT_NP_02",
+    "EVENT_NP_02",
+    "EVENT_NP_02"
+   ],
+   "level": "EVENT_NP_02",
+   "layer": 2,
+   "item": 329,
+   "x": 33291,
+   "y": -824,
+   "w": 321,
+   "h": 323,
+   "factor": 1
+  },
+  {
+   "guid": "e5a44ea809cced34b9a564bc13adf563",
+   "material": "Точечная волна NP, прямая",
+   "uses": 14,
+   "places": [
+    "EVENT_NP_03",
+    "EVENT_NP_03",
+    "EVENT_NP_03",
+    "EVENT_NP_03",
+    "EVENT_NP_03"
+   ],
+   "level": "EVENT_NP_03",
+   "layer": 2,
+   "item": 117,
+   "x": 798.62,
+   "y": 1444,
+   "w": 321,
+   "h": 323,
+   "factor": 1
+  }
+ ],
+ "missing": []
+}

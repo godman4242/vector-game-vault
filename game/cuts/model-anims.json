@@ -1,0 +1,33 @@
+{
+ "CS_yard_cs02_glider": [
+  "CSYardCS02Glider"
+ ],
+ "CS_yard_cs02_lift_new": [
+  "CSYardCS02LiftNew"
+ ],
+ "CS_yard_cs02_rope": [
+  "CSYardCS02Rope"
+ ],
+ "cs01_downtown_second": [
+  "CS01DownTownSecond"
+ ],
+ "cs01a_downtown_coil": [
+  "CS01aDownTownCoil"
+ ],
+ "cs02_downtown_flash_memory": [
+  "CS02DownTownFlashMemory"
+ ],
+ "cs02_truck2": [
+  "CS02DownTownTruck",
+  "CSYardCS01Truck"
+ ],
+ "cs_bike_starting_bike": [
+  "CSBikeStartingBike"
+ ],
+ "cs_techpark_cs01_main_glider_girl": [
+  "CSTechParkCS01MainGlider"
+ ],
+ "door_3": [
+  "Door"
+ ]
+}

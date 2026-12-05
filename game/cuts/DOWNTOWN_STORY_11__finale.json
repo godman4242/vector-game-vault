@@ -1,0 +1,466 @@
+{
+ "id": "DOWNTOWN_STORY_11/finale",
+ "level": "DOWNTOWN_STORY_11",
+ "kind": "finale",
+ "fps": 60,
+ "start": {
+  "on": "enter",
+  "rect": [
+   37516,
+   5471,
+   200,
+   210
+  ],
+  "node": "DetectorH",
+  "ai": 0
+ },
+ "anchor": {
+  "x": 37336,
+  "y": 5466
+ },
+ "span": [
+  37336,
+  47700
+ ],
+ "cast": [
+  {
+   "id": "player",
+   "kind": "model",
+   "model": "Player",
+   "ai": 0,
+   "spawn": {
+    "name": "DefaultSpawn",
+    "x": -78,
+    "y": 780,
+    "anim": "CS01aDownTownMain",
+    "frame": 1
+   }
+  },
+  {
+   "id": "cs02_downtown_flash_memory",
+   "kind": "prim",
+   "cls": "cs02_downtown_flash_memory",
+   "o": 35,
+   "x": 38762,
+   "y": 5686
+  },
+  {
+   "id": "cs02_truck2",
+   "kind": "prim",
+   "cls": "cs02_truck2",
+   "o": 37,
+   "x": 42024,
+   "y": 4858
+  },
+  {
+   "id": "Hunter",
+   "kind": "model",
+   "model": "Hunter",
+   "ai": 1,
+   "skins": [
+    "hunter"
+   ],
+   "spawn": {
+    "name": "HunterSpawn",
+    "o": 1,
+    "x": -630,
+    "y": -720,
+    "anim": "JumpOff",
+    "frame": 18
+   }
+  },
+  {
+   "id": "Helper",
+   "kind": "extra",
+   "model": "Helper",
+   "ai": 2,
+   "skins": [
+    "helper",
+    "shirt",
+    "cap"
+   ],
+   "spawn": {
+    "name": "SpawnHelper",
+    "o": 1,
+    "x": -78,
+    "y": 640,
+    "anim": "CS01aDownTownSecond",
+    "frame": 1
+   },
+   "preview": {
+    "dx": 1184.62,
+    "dy": -2.59,
+    "anim": "RunForward",
+    "frame": 3
+   }
+  }
+ ],
+ "beats": [
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": true,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36621,
+     5386,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   }
+  },
+  {
+   "t": null,
+   "do": "control",
+   "who": "$",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36621,
+     5386,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerCS01DowntownCtrlOut",
+    "tmpl": "Control"
+   },
+   "at": 914
+  },
+  {
+   "t": null,
+   "do": "hud",
+   "on": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36621,
+     5386,
+     200,
+     300
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "TriggerHideHUD"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 1.1,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     36786,
+     4251,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMax",
+    "tmpl": "CameraZoom"
+   },
+   "at": 726
+  },
+  {
+   "t": null,
+   "do": "anim",
+   "who": "$",
+   "anim": "CS02DownTownHunter",
+   "frame": 5,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     37336,
+     5466,
+     200,
+     210
+    ],
+    "node": "DetectorH",
+    "ai": 1,
+    "trigger": "TriggerCS02Hunter",
+    "tmpl": "ForcedAnimation"
+   },
+   "at": 284
+  },
+  {
+   "t": 0,
+   "do": "anim",
+   "who": "$",
+   "anim": "CS02DownTownPlayerPart1WithTruck",
+   "frame": 1,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     37516,
+     5471,
+     200,
+     210
+    ],
+    "node": "DetectorH",
+    "ai": 0,
+    "trigger": "TriggerCS02PlayerPart1WithTruck",
+    "tmpl": "ForcedAnimation"
+   },
+   "at": 0
+  },
+  {
+   "t": null,
+   "do": "anim",
+   "who": "$",
+   "anim": "CS02DownTownHelpBotPart1",
+   "frame": 1,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     37846,
+     5471,
+     2000,
+     210
+    ],
+    "node": "DetectorH",
+    "ai": 2,
+    "o": 34,
+    "trigger": "TriggerCS02HelpbotPart1",
+    "tmpl": "ForcedVariableAnimation"
+   }
+  },
+  {
+   "t": null,
+   "do": "anim",
+   "who": "$",
+   "anim": "CS02DownTownHelpBotPart2",
+   "frame": 42,
+   "rev": false,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     37846,
+     5471,
+     2000,
+     210
+    ],
+    "node": "DetectorH",
+    "ai": 2,
+    "o": 34,
+    "trigger": "TriggerCS02HelpbotPart1",
+    "tmpl": "ForcedVariableAnimation"
+   }
+  },
+  {
+   "t": null,
+   "do": "anim",
+   "who": "None",
+   "anim": "CS02DownTownHelpBotPart2",
+   "frame": 42,
+   "rev": false,
+   "cue": {
+    "on": "activate",
+    "rect": [
+     37846,
+     5471,
+     2000,
+     210
+    ],
+    "node": "DetectorH",
+    "ai": 2,
+    "o": 34,
+    "trigger": "TriggerCS02HelpbotPart1",
+    "tmpl": "ForcedVariableAnimation"
+   }
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.9,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     38016,
+     4256,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMinForCS02",
+    "tmpl": "CameraZoom"
+   },
+   "at": 50
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "CS02DownTownFlashMemory",
+   "frame": 73,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     38517,
+     4677,
+     500,
+     300
+    ],
+    "node": "NPivot",
+    "ai": -1,
+    "o": 35,
+    "trigger": "TriggerCS02DowntownFlashMemory",
+    "tmpl": "ModelAnimation"
+   },
+   "at": 256
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 0.65,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     39078,
+     3476,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMin",
+    "tmpl": "CameraZoom"
+   },
+   "at": 508
+  },
+  {
+   "t": null,
+   "do": "modelAnim",
+   "anim": "CS02DownTownTruck",
+   "frame": 5,
+   "cue": {
+    "on": "collision",
+    "rect": [
+     39639,
+     4144,
+     500,
+     1000
+    ],
+    "node": "NPivot",
+    "ai": -1,
+    "o": 37,
+    "trigger": "TriggerCS02DowntownTruck",
+    "tmpl": "ModelAnimation"
+   },
+   "at": 605
+  },
+  {
+   "t": 605,
+   "do": "anim",
+   "who": "$",
+   "anim": "CS02DownTownPlayerPart2WithTruck",
+   "frame": 5,
+   "rev": false,
+   "pairedWith": {
+    "o": 37,
+    "anim": "CS02DownTownTruck",
+    "frame": 5,
+    "contactFrame": 56,
+    "followPhase": true,
+    "bufferPhase": true
+   },
+   "at": 605
+  },
+  {
+   "t": null,
+   "do": "execute",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     40346,
+     4424,
+     1200,
+     600
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 38,
+    "trigger": "Birds"
+   },
+   "at": 675
+  },
+  {
+   "t": null,
+   "do": "sound",
+   "name": "birds1",
+   "cue": {
+    "on": "collision",
+    "rect": [
+     40346,
+     4424,
+     1200,
+     600
+    ],
+    "node": "COM",
+    "ai": -1,
+    "o": 38,
+    "trigger": "Birds"
+   },
+   "at": 366
+  },
+  {
+   "t": null,
+   "do": "camera",
+   "zoom": 1.1,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     40856,
+     3364,
+     100,
+     3500
+    ],
+    "node": "COM",
+    "ai": 0,
+    "trigger": "TriggerZoomMax",
+    "tmpl": "CameraZoom"
+   },
+   "at": 726
+  },
+  {
+   "t": null,
+   "do": "end",
+   "result": "Win",
+   "frames": 0,
+   "cue": {
+    "on": "enter",
+    "rect": [
+     47700,
+     4634,
+     100,
+     300
+    ],
+    "node": "COM",
+    "ai": -1,
+    "trigger": "TriggerVictoryCS02",
+    "tmpl": "TriggerVictory"
+   },
+   "at": 914
+  }
+ ],
+ "cameraGuard": {
+  "who": "Helper",
+  "node": "DetectorH",
+  "bottom": 15,
+  "fromX": 36621,
+  "untilX": 39078,
+  "untilT": 605
+ }
+}
